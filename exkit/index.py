@@ -19,5 +19,5 @@ def pages():
 
 def write_index():
     P = pages()
-    for f, t in P.items(): (ROOT/f).parent.mkdir(parents=True, exist_ok=True); (ROOT/f).write_text(t, encoding="utf-8", newline="\n")
+    for f, t in P.items(): (ROOT/f).parent.mkdir(parents=True, exist_ok=True); (ROOT/f).write_bytes(t.encode("utf-8"))
     print(len(P)-1, "components indexed")

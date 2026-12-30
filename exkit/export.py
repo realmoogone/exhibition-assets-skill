@@ -94,5 +94,5 @@ def write(m, fmt, path):
     elif fmt == "dwg":
         from .dwg import write_dwg
         write_dwg([(dxf(m, m.id), path)])
-    else: path.write_text({"dxf": lambda: dxf(m, m.id), "obj": lambda: obj(m), "rb": lambda: ruby(m), "json": lambda: json.dumps(scene(m), ensure_ascii=False)}[fmt](), encoding="utf-8", newline="\n")
+    else: path.write_bytes({"dxf": lambda: dxf(m, m.id), "obj": lambda: obj(m), "rb": lambda: ruby(m), "json": lambda: json.dumps(scene(m), ensure_ascii=False)}[fmt]().encode("utf-8"))
     return path

@@ -37,5 +37,5 @@ def page(code):
     s = "\n".join(o)
     return s if code != "ar" else s.replace("\n\n"+t["why"], '\n\n<div dir="rtl">\n\n'+t["why"], 1)+"\n</div>\n"
 if __name__ == "__main__":
-    for c in T: (R/("README.md" if c == "en" else f"docs/README.{c}.md")).write_text(page(c), encoding="utf-8", newline="\n")
+    for c in T: (R/("README.md" if c == "en" else f"docs/README.{c}.md")).write_bytes(page(c).encode("utf-8"))
     print(len(T), "languages")

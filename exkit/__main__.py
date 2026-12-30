@@ -42,7 +42,7 @@ def main():
     elif n.cmd == "ies":
         from . import ies
         t = ies.symmetric(n.lumens, n.beam, n.field, n.watts) if n.kind == "spot" else ies.wallwash(n.lumens, n.peak, watts=n.watts)
-        Path(n.out).parent.mkdir(parents=True, exist_ok=True); Path(n.out).write_text(t, encoding="ascii", newline="\r\n"); print(n.out)
+        Path(n.out).parent.mkdir(parents=True, exist_ok=True); Path(n.out).write_bytes(t.replace("\n", "\r\n").encode("ascii")); print(n.out)
     else:
         from .index import write_index
         write_index()

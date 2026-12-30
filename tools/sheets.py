@@ -58,7 +58,7 @@ def run(a):
     cid, FONT = a; t = time.time(); m = core.make(cid); A = core.load(cid).META; lo, hi = m.bbox(); S = [hi[i]-lo[i] for i in range(3)]
     axo = view_lines(m, "AXO_UP" if A["mount"] == "ceiling" else "AXO"); ti = f"{A['en']} / {A['zh']}"
     n = [f"{round(c)}" for c in S]; b = [lines(axo, (56, 48, 368, 330), 1.4)[0], rule(32, 416, 448, 416), text(cid, 32, 448, 21), text(" × ".join(n), 448, 448, 17, YELLOW, "end")]
-    (R/"drawings/thumbs").mkdir(parents=True, exist_ok=True); (R/f"drawings/thumbs/{cid}.svg").write_text(svg(480, 480, b, ti), encoding="utf-8", newline="\n")
+    (R/"drawings/thumbs").mkdir(parents=True, exist_ok=True); (R/f"drawings/thumbs/{cid}.svg").write_bytes(svg(480, 480, b, ti).encode("utf-8"))
     P, F, D = (view_lines(m, v) for v in ("PLAN", "FRONT", "SIDE")); W, H = 1600, 1000; b = []
     b += [text(A["en"], 64, 108, 46), text(A["zh"], 64, 154, 27), text(cid, W-64, 108, 27, WHITE, "end"), rule(64, 184, W-64, 184, 3), lines(axo, (84, 240, 600, 600), 1.8)[0], rule(740, 184, 740, 900)]
     k = min(400/S[0], 330/S[0] if S[1] > S[0]*4 else 9e9, 225/S[2], 215/S[1], 300/S[1]); cx, cy, sx = 1000, 490, 1400      # one scale for all three views
@@ -70,12 +70,12 @@ def run(a):
         y = 640+i*27; g = f"{v['min']}–{v['max']}" if "min" in v else " / ".join(v["options"]) if "options" in v else "on / off"; g = g if len(g) < 24 else g[:22]+"…"; b += [text(s, x, y, 15), text(g, W-64, y, 15, WHITE, "end")]
     b += [rule(64, 900, W-64, 900, 3), text("mm", 64, 940, 17), text("exhibition-design-assets", W-64, 940, 17, WHITE, "end")]
     for lab, xx, yy in (("FRONT", 780, 226), ("SIDE", 1270, 226), ("PLAN", 780, 612)): b.append(text(lab, xx, yy, 15))
-    (R/f"drawings/{cid}.svg").write_text(svg(W, H, b, ti), encoding="utf-8", newline="\n"); return cid, time.time()-t, len(axo)
+    (R/f"drawings/{cid}.svg").write_bytes(svg(W, H, b, ti).encode("utf-8")); return cid, time.time()-t, len(axo)
 
 def hero(font):
     global FONT
     FONT = font; m = core.make("set-exhibit", length=6000, frames=3); n = len(core.load_all()); b = [text("Exhibition", 64, 170, 84), text("Design Assets", 64, 262, 84), text("展陈设计 Assets 库", 64, 334, 44), rule(64, 560, 1536, 560, 3), text("SKP  DWG  DXF  GLB  IES", 64, 604, 21), text(f"{n} components", 1536, 604, 21, YELLOW, "end"), lines(view_lines(m, "AXO"), (760, 40, 776, 490), 1.5)[0]]
-    (R/"drawings/hero.svg").write_text(svg(1600, 640, b, "Exhibition Design Assets"), encoding="utf-8", newline="\n")
+    (R/"drawings/hero.svg").write_bytes(svg(1600, 640, b, "Exhibition Design Assets").encode("utf-8"))
 
 if __name__ == "__main__":
     hero(sys.argv[1]); ids = sys.argv[2:] or [m.META["id"] for m in core.load_all()]; t = time.time()

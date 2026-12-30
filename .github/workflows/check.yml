@@ -5,6 +5,10 @@ permissions:
 jobs:
   geometry:
     runs-on: ubuntu-24.04   # newer images no longer offer Python 3.9
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ["1/4", "2/4", "3/4", "4/4"]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -17,8 +21,24 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.9"
-      - run: cp template/component.py components/template-test.py && python tests/check.py template-test && rm components/template-test.py
-      - run: python tests/check.py
+      - run: python tests/check.py ${{ matrix.part }}
+  export:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            exkit
+            components
+            sketchup
+            template
+            tests
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.9"
       - run: python -m exkit build sofa-modular seats=4 -f glb,dxf,rb,obj,json -o out
+      - run: python -m exkit ies --beam 24 --lumens 1200 -o out/spot24.ies && python -m exkit search sofa
       - name: catalogue is up to date
         run: python -m exkit index && git diff --exit-code catalog.json
+      - name: template still works
+        run: cp template/component.py components/template-test.py && python tests/check.py template-test

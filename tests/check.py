@@ -58,7 +58,8 @@ def run(cid):
 def sig(m): return zlib.crc32(repr([(p.mat, p.verts) for p in m.parts]).encode())
 
 if __name__ == "__main__":
-    ids = sys.argv[1:] or [m.META["id"] for m in core.load_all()]; t = time.time(); fail = 0; tot = ref = 0
+    a = sys.argv[1:]; part = a.pop(0) if a and "/" in a[0] else "1/1"; k, n = map(int, part.split("/"))    # "2/4" checks the second quarter
+    ids = (a or [m.META["id"] for m in core.load_all()])[k-1::n]; t = time.time(); fail = 0; tot = ref = 0
     with ProcessPoolExecutor(8) as ex:
         for cid, n, r, bad, s in ex.map(run, ids):
             tot += n; ref += r; hard = [b for b in bad if "no effect" not in b[1]]; fail += len(hard)
