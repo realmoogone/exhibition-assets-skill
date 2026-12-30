@@ -20,4 +20,4 @@ def build(m, p):
             e = dot(d, v)*q
             if e > c: q *= 1-(1-c/e)*min(1, k*2.5)
         P.append((v[0]*q, v[1]*q, max(v[2]*q, -.55)))
-    lo = [min(v[i] for v in P) for i in range(3)]; hi = [max(v[i] for v in P) for i in range(3)]; S = (p.width, p.depth, p.height); m.mesh([tuple(((v[i]-lo[i])/(hi[i]-lo[i])-(.5 if i < 2 else 0))*S[i] for i in range(3)) for v in P], F, p.material, "rock"); m.parts[-1].pieces = [list(range(len(P)))]
+    lo = [min(v[i] for v in P) for i in range(3)]; hi = [max(v[i] for v in P) for i in range(3)]; S = (p.width, p.depth, p.height); m.mesh([tuple(((v[i]-lo[i])/(hi[i]-lo[i])-(.5 if i < 2 else 0))*S[i] for i in range(3)) for v in P], F, p.material, "rock"); m.parts[-1].crease = .99999

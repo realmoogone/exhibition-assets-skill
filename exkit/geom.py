@@ -103,7 +103,7 @@ class Part:
         s.verts = [tuple(float(c) for c in v) for v in verts]
         s.faces = faces                       # [[outer, hole, ...]] of vertex indices
         s.pieces = pieces or [list(range(len(verts)))]  # convex pieces as index lists
-        s.is_mesh = False
+        s.is_mesh = False; s.crease = None       # crease: draw edges whose face normals have a smaller dot product
         s.arcs = arcs or []                   # [(centre, radius, axis 0/1/2, [indices])]
     def tris(s):
         out = []
@@ -128,7 +128,7 @@ class Part:
         if s.volume() < 0: s.faces = [[l[::-1] for l in f] for f in s.faces]
         return s
     def moved(s, fn):
-        q = Part(s.name, s.mat, [fn(v) for v in s.verts], s.faces, s.pieces, []); q.is_mesh = s.is_mesh
+        q = Part(s.name, s.mat, [fn(v) for v in s.verts], s.faces, s.pieces, []); q.is_mesh, q.crease = s.is_mesh, s.crease
         for c, r, ax, idx in s.arcs:
             c2 = fn(c); p = [q.verts[i] for i in idx]
             if ax == 2 and all(abs(v[2]-c2[2]) < 1e-6 for v in p): q.arcs.append((c2, r, 2, idx))

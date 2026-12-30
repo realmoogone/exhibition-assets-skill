@@ -87,7 +87,7 @@ def view_lines(model, view):
             f = [dot(n, W) for n in ns]
             if len(ns) == 2:
                 if f[0] <= 1e-6 and f[1] <= 1e-6: continue
-                if min(f) > 1e-6 and dot(*ns) > (.99 if part.is_mesh else .75): continue   # smooth surface, not a drawn edge
+                if min(f) > 1e-6 and dot(*ns) > (part.crease or (.99 if part.is_mesh else .75)): continue   # smooth surface, not a drawn edge
             elif max(f) < -1e-6: continue
             a, b = P[i], P[j]
             if math.dist(a[:2], b[:2]) < .3: continue
@@ -100,8 +100,8 @@ def view_lines(model, view):
                 if dmax <= min(a[2], b[2])+.05 or max(a[0], b[0]) <= x0 or min(a[0], b[0]) >= x1 or max(a[1], b[1]) <= y0 or min(a[1], b[1]) >= y1: continue
                 t = _clip(a, b, H)
                 if not t: continue
-                m = (t[0]+t[1])/2; mz = a[2]+(b[2]-a[2])*m
-                if dmin <= mz+.05 and _front(pts, a[0]+(b[0]-a[0])*m, a[1]+(b[1]-a[1])*m) <= mz+.05: continue
+                if dmin <= max(a[2], b[2])+.05: t = _behind(pts, a, b, t)
+                if not t: continue
                 hidden.append(t)
             vis = []; t = 0.; gap = max(1e-4, .4/math.dist(a[:2], b[:2]))   # seams between touching pieces are not openings
             for h0, h1 in sorted(hidden):
@@ -129,6 +129,29 @@ def view_lines(model, view):
         else: k = (e[0],)+tuple(round(x, 1) for x in e[2:])
         if k not in seen: seen.add(k); res.append(e)
     return res
+
+def _behind(tris, a, b, t, eps=.05):
+    """Part of the interval t in which segment ab lies behind a convex piece.
+    The clearance is concave along the segment, so the answer is a single interval."""
+    g = lambda s: _front(tris, a[0]+(b[0]-a[0])*s, a[1]+(b[1]-a[1])*s)-(a[2]+(b[2]-a[2])*s)-eps
+    d = (t[1]-t[0])*1e-6; lo, hi = t[0]+d, t[1]-d; g0, g1 = g(lo), g(hi)
+    if g0 > 0 and g1 > 0: return t
+    x, y = lo, hi; top = lo if g0 > 0 else hi if g1 > 0 else None
+    for _ in range(24):
+        if top is not None: break
+        p, q = x+(y-x)*.382, x+(y-x)*.618; gp, gq = g(p), g(q)
+        if gp > 0: top = p
+        elif gq > 0: top = q
+        elif gp < gq: x = p
+        else: y = q
+    if top is None: return None
+    def cut(inside, outside):
+        for _ in range(18):
+            c = (inside+outside)/2
+            if g(c) > 0: inside = c
+            else: outside = c
+        return inside
+    return (t[0] if g0 > 0 else cut(top, lo)), (t[1] if g1 > 0 else cut(top, hi))
 
 def _front(tris, x, y):
     """Depth of a convex piece's nearest surface over (x, y)."""
