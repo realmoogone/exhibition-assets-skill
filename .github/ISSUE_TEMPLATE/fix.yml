@@ -1,0 +1,9 @@
+name: Correction / 纠错
+description: Wrong size, broken geometry, or a translation error
+body:
+  - type: input
+    attributes: {label: "Component id or page / 组件 id 或页面"}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: "What is wrong, and what it should be / 哪里不对，应该是什么"}
+    validations: {required: true}

@@ -1,0 +1,26 @@
+![gondola shelf](../../drawings/gondola-shelf.svg)
+
+# gondola shelf · 超市货架
+
+| | SKP | DWG | DXF | GLB |
+|---|---|---|---|---|
+| double | [skp](double.skp) | [dwg](double.dwg) | [dxf](double.dxf) | [glb](double.glb) |
+| wall | [skp](wall.skp) | [dwg](wall.dwg) | [dxf](wall.dxf) | [glb](wall.glb) |
+| low | [skp](low.skp) | [dwg](low.dwg) | [dxf](low.dxf) | [glb](low.glb) |
+
+```
+python -m exkit build gondola-shelf bays=2 bay_width=900 height=1500 -f skp,dwg,glb
+```
+
+| parameter | default | range | |
+|---|---|---|---|
+| `bays` | 2 | 1–12 | bays · 跨数 |
+| `bay_width` | 900 | 600–1200 | bay width · 单跨宽 |
+| `height` | 1500 | 900–2400 | height · 高 |
+| `depth` | 400 | 250–600 | depth per side · 单面深 |
+| `shelves` | 4 | 2–8 | shelves · 层数 |
+| `double` | true | true · false | double sided · 双面 |
+| `header` | false | true · false | header sign · 顶部灯箱 |
+| `material` | white | #rrggbb or a name | material · 材质 |
+
+Fixed: Sloped brackets, price rail on each shelf.

@@ -1,0 +1,9 @@
+name: Component request / 需要一个组件
+description: Ask for a new component or a new parameter
+body:
+  - type: input
+    attributes: {label: "Component / 组件"}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: "Usual sizes in mm, and what should be adjustable / 常用尺寸（毫米）和需要调的参数"}
+    validations: {required: true}

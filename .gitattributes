@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.skp binary
+*.dwg binary
+*.glb binary
+*.ies text eol=crlf
