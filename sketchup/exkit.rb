@@ -3,6 +3,7 @@
 #   ExKit.insert('sofa-modular', seats: 3)
 #   ExKit.update(seats: 4)            # changes the selected component in place
 #   ExKit.params                      # current values of the selected component
+#   ExKit.insert_file('D:/models/chair.skp')   # any SKP of your own, see: python -m exkit local
 require 'json'
 require 'open3'
 require 'sketchup'
@@ -25,6 +26,16 @@ module ExKit
       operation('ExKit insert') do |model|
         d = model.definitions.add(data['id'])
         fill(model, d, data)
+        t = Geom::Transformation.new(Geom::Point3d.new(*at.map { |c| c.to_f.mm })) * Geom::Transformation.rotation(ORIGIN, Z_AXIS, rot.degrees)
+        model.active_entities.add_instance(d, t)
+      end
+    end
+
+    # Place one of your own SKP files. Found with: python -m exkit local search
+    def insert_file(path, at: [0, 0, 0], rot: 0)
+      raise "File not found: #{path}" unless File.exist?(path)
+      operation('ExKit insert file') do |model|
+        d = model.definitions.load(path, allow_newer: true)
         t = Geom::Transformation.new(Geom::Point3d.new(*at.map { |c| c.to_f.mm })) * Geom::Transformation.rotation(ORIGIN, Z_AXIS, rot.degrees)
         model.active_entities.add_instance(d, t)
       end

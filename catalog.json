@@ -7,6 +7,227 @@
  "drawing": "drawings/{id}.svg",
  "components": [
   {
+   "id": "air-conditioner",
+   "zh": "空调",
+   "en": "air conditioner",
+   "category": "structure",
+   "tags": [
+    "空调",
+    "壁挂空调",
+    "室内机",
+    "出风口",
+    "电器",
+    "air conditioner"
+   ],
+   "mount": "wall",
+   "locked": "Wall unit hangs at the mounting height.",
+   "params": {
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 900,
+     "min": 600,
+     "max": 1300,
+     "zh": "宽",
+     "en": "width"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 2200,
+     "min": 0,
+     "max": 5000,
+     "zh": "底边高度",
+     "en": "height of underside"
+    },
+    "type": {
+     "type": "choice",
+     "default": "split",
+     "options": [
+      "split",
+      "outdoor",
+      "cassette-panel"
+     ],
+     "zh": "类型",
+     "en": "type"
+    },
+    "material": {
+     "type": "material",
+     "default": "white",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "split": {},
+    "outdoor": {
+     "type": "outdoor",
+     "height": 0,
+     "width": 850
+    },
+    "grille": {
+     "type": "cassette-panel",
+     "height": 2600,
+     "width": 1000
+    }
+   }
+  },
+  {
+   "id": "altar-table",
+   "zh": "条案",
+   "en": "chinese long table",
+   "category": "table",
+   "tags": [
+    "条案",
+    "翘头案",
+    "供桌",
+    "画案",
+    "中式家具",
+    "玄关",
+    "新中式",
+    "茶桌",
+    "altar table",
+    "console"
+   ],
+   "mount": "floor",
+   "locked": "Everted ends are optional; proportions follow the length.",
+   "params": {
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1800,
+     "min": 700,
+     "max": 4000,
+     "zh": "长",
+     "en": "length"
+    },
+    "depth": {
+     "type": "length",
+     "unit": "mm",
+     "default": 420,
+     "min": 280,
+     "max": 1000,
+     "zh": "深",
+     "en": "depth"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 850,
+     "min": 300,
+     "max": 1100,
+     "zh": "高",
+     "en": "height"
+    },
+    "ends": {
+     "type": "boolean",
+     "default": true,
+     "zh": "翘头",
+     "en": "everted ends"
+    },
+    "panels": {
+     "type": "boolean",
+     "default": true,
+     "zh": "侧板",
+     "en": "side panels"
+    },
+    "drawers": {
+     "type": "integer",
+     "default": 0,
+     "min": 0,
+     "max": 5,
+     "zh": "抽屉数",
+     "en": "drawers"
+    },
+    "material": {
+     "type": "material",
+     "default": "wood_dark",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "scroll": {},
+    "painting-table": {
+     "depth": 850,
+     "height": 800,
+     "ends": false,
+     "panels": false
+    },
+    "drawers": {
+     "drawers": 3,
+     "ends": false
+    },
+    "low": {
+     "height": 350,
+     "length": 1200,
+     "depth": 600,
+     "ends": false
+    }
+   }
+  },
+  {
+   "id": "anchor",
+   "zh": "船锚",
+   "en": "anchor",
+   "category": "props",
+   "tags": [
+    "船锚",
+    "航海",
+    "海洋",
+    "码头",
+    "船",
+    "海军",
+    "anchor",
+    "maritime"
+   ],
+   "mount": "floor",
+   "locked": "Stock turns across the arms as on a real anchor.",
+   "params": {
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1500,
+     "min": 200,
+     "max": 5000,
+     "zh": "高",
+     "en": "height"
+    },
+    "stand": {
+     "type": "boolean",
+     "default": true,
+     "zh": "支座",
+     "en": "stand"
+    },
+    "chain": {
+     "type": "integer",
+     "default": 0,
+     "min": 0,
+     "max": 12,
+     "zh": "锚链节数",
+     "en": "chain links"
+    },
+    "material": {
+     "type": "material",
+     "default": "metal_black",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "anchor": {},
+    "chain": {
+     "chain": 6
+    },
+    "small": {
+     "height": 400
+    },
+    "loose": {
+     "stand": false
+    }
+   }
+  },
+  {
    "id": "armchair-lounge",
    "zh": "休闲单椅",
    "en": "lounge armchair",
@@ -80,6 +301,258 @@
     "wide": {
      "width": 880,
      "depth": 850
+    }
+   }
+  },
+  {
+   "id": "balance-scale",
+   "zh": "天平",
+   "en": "balance scale",
+   "category": "lab",
+   "tags": [
+    "天平",
+    "天秤",
+    "秤",
+    "实验",
+    "公平",
+    "法律",
+    "balance",
+    "scale"
+   ],
+   "mount": "surface",
+   "locked": "Pans hang level at any beam angle.",
+   "params": {
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 420,
+     "min": 150,
+     "max": 2500,
+     "zh": "高",
+     "en": "height"
+    },
+    "span": {
+     "type": "length",
+     "unit": "mm",
+     "default": 400,
+     "min": 150,
+     "max": 2500,
+     "zh": "横梁长",
+     "en": "beam length"
+    },
+    "tilt": {
+     "type": "integer",
+     "default": 0,
+     "min": -20,
+     "max": 20,
+     "zh": "倾角（度）",
+     "en": "beam tilt"
+    },
+    "material": {
+     "type": "material",
+     "default": "brass",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "level": {},
+    "tipped": {
+     "tilt": 12
+    },
+    "giant": {
+     "height": 1800,
+     "span": 1700
+    }
+   }
+  },
+  {
+   "id": "balustrade",
+   "zh": "栏杆",
+   "en": "balustrade",
+   "category": "barrier",
+   "tags": [
+    "栏杆",
+    "护栏",
+    "楼梯扶手",
+    "阳台",
+    "石栏杆",
+    "围栏",
+    "balustrade",
+    "railing"
+   ],
+   "mount": "floor",
+   "locked": "Posts at both ends and at even bays.",
+   "params": {
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 3000,
+     "min": 500,
+     "max": 12000,
+     "zh": "长",
+     "en": "length"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1050,
+     "min": 500,
+     "max": 1500,
+     "zh": "高",
+     "en": "height"
+    },
+    "style": {
+     "type": "choice",
+     "default": "bars",
+     "options": [
+      "bars",
+      "lattice",
+      "stone",
+      "cable",
+      "panel"
+     ],
+     "zh": "样式",
+     "en": "style"
+    },
+    "bay": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1200,
+     "min": 500,
+     "max": 2400,
+     "zh": "柱距",
+     "en": "post spacing"
+    },
+    "material": {
+     "type": "material",
+     "default": "wood_dark",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "bars": {
+     "material": "metal_black"
+    },
+    "lattice": {
+     "style": "lattice"
+    },
+    "stone": {
+     "style": "stone",
+     "material": "stone",
+     "bay": 1500
+    },
+    "cable": {
+     "style": "cable",
+     "material": "metal"
+    },
+    "panel": {
+     "style": "panel",
+     "material": "white"
+    }
+   }
+  },
+  {
+   "id": "bamboo",
+   "zh": "竹子",
+   "en": "bamboo",
+   "category": "plant",
+   "tags": [
+    "竹子",
+    "竹林",
+    "中式",
+    "庭院",
+    "绿植",
+    "禅意",
+    "bamboo"
+   ],
+   "mount": "floor",
+   "locked": "Culms and leaves come from the seed.",
+   "params": {
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 3500,
+     "min": 800,
+     "max": 9000,
+     "zh": "高",
+     "en": "height"
+    },
+    "culms": {
+     "type": "integer",
+     "default": 9,
+     "min": 1,
+     "max": 40,
+     "zh": "竹竿数",
+     "en": "culms"
+    },
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1500,
+     "min": 100,
+     "max": 8000,
+     "zh": "种植长",
+     "en": "planting length"
+    },
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 500,
+     "min": 100,
+     "max": 3000,
+     "zh": "种植宽",
+     "en": "planting width"
+    },
+    "diameter": {
+     "type": "length",
+     "unit": "mm",
+     "default": 45,
+     "min": 10,
+     "max": 120,
+     "zh": "竿径",
+     "en": "culm diameter"
+    },
+    "leaves": {
+     "type": "integer",
+     "default": 10,
+     "min": 0,
+     "max": 24,
+     "zh": "每竿叶簇",
+     "en": "leaf clusters per culm"
+    },
+    "seed": {
+     "type": "integer",
+     "default": 1,
+     "min": 0,
+     "max": 9999,
+     "zh": "随机种子",
+     "en": "random seed"
+    },
+    "material": {
+     "type": "material",
+     "default": "leaf",
+     "zh": "竿色",
+     "en": "culm colour"
+    }
+   },
+   "presets": {
+    "screen": {},
+    "single": {
+     "culms": 1,
+     "length": 200,
+     "width": 200
+    },
+    "grove": {
+     "culms": 24,
+     "length": 3000,
+     "width": 1500,
+     "leaves": 6
+    },
+    "dry": {
+     "leaves": 0,
+     "material": "bamboo"
     }
    }
   },
@@ -240,6 +713,71 @@
    }
   },
   {
+   "id": "bean-bag",
+   "zh": "懒人沙发",
+   "en": "bean bag",
+   "category": "seating",
+   "tags": [
+    "懒人沙发",
+    "豆袋",
+    "沙发",
+    "休闲",
+    "儿童",
+    "坐垫",
+    "bean bag"
+   ],
+   "mount": "floor",
+   "locked": "Soft form; the dent follows the size.",
+   "params": {
+    "diameter": {
+     "type": "length",
+     "unit": "mm",
+     "default": 850,
+     "min": 400,
+     "max": 1600,
+     "zh": "直径",
+     "en": "diameter"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 700,
+     "min": 250,
+     "max": 1300,
+     "zh": "高",
+     "en": "height"
+    },
+    "type": {
+     "type": "choice",
+     "default": "seat",
+     "options": [
+      "seat",
+      "pouf"
+     ],
+     "zh": "形式",
+     "en": "form"
+    },
+    "material": {
+     "type": "material",
+     "default": "fabric",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "seat": {},
+    "pouf": {
+     "type": "pouf",
+     "height": 380
+    },
+    "kids": {
+     "diameter": 600,
+     "height": 480,
+     "material": "#e0a030"
+    }
+   }
+  },
+  {
    "id": "bed",
    "zh": "床",
    "en": "bed",
@@ -316,6 +854,159 @@
     },
     "with-tables": {
      "tables": true
+    }
+   }
+  },
+  {
+   "id": "beer-glass",
+   "zh": "啤酒杯",
+   "en": "beer glass",
+   "category": "props",
+   "tags": [
+    "啤酒",
+    "扎啤",
+    "酒杯",
+    "杯子",
+    "beer",
+    "mug",
+    "glass"
+   ],
+   "mount": "surface",
+   "locked": "Foam and level follow the glass.",
+   "params": {
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 160,
+     "min": 50,
+     "max": 1500,
+     "zh": "高",
+     "en": "height"
+    },
+    "diameter": {
+     "type": "length",
+     "unit": "mm",
+     "default": 90,
+     "min": 30,
+     "max": 900,
+     "zh": "口径",
+     "en": "rim diameter"
+    },
+    "type": {
+     "type": "choice",
+     "default": "mug",
+     "options": [
+      "mug",
+      "pint",
+      "wine",
+      "cup"
+     ],
+     "zh": "杯型",
+     "en": "type"
+    },
+    "foam": {
+     "type": "integer",
+     "default": 18,
+     "min": 0,
+     "max": 40,
+     "zh": "泡沫百分比",
+     "en": "foam percent"
+    },
+    "drink": {
+     "type": "material",
+     "default": "#d99a2b",
+     "zh": "饮料",
+     "en": "drink"
+    }
+   },
+   "presets": {
+    "mug": {},
+    "pint": {
+     "type": "pint"
+    },
+    "wine": {
+     "type": "wine",
+     "height": 210,
+     "diameter": 80,
+     "foam": 0,
+     "drink": "#7a1f2b"
+    },
+    "cup": {
+     "type": "cup",
+     "height": 95,
+     "diameter": 85,
+     "foam": 0,
+     "drink": "#5a3a22"
+    }
+   }
+  },
+  {
+   "id": "bell-jar",
+   "zh": "玻璃罩",
+   "en": "glass dome",
+   "category": "display",
+   "tags": [
+    "玻璃罩",
+    "钟形罩",
+    "文物",
+    "标本",
+    "展示罩",
+    "glass dome",
+    "cloche",
+    "bell jar"
+   ],
+   "mount": "surface",
+   "locked": "Glass 4 mm; dome is a half sphere.",
+   "params": {
+    "diameter": {
+     "type": "length",
+     "unit": "mm",
+     "default": 300,
+     "min": 60,
+     "max": 1500,
+     "zh": "直径",
+     "en": "diameter"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 450,
+     "min": 80,
+     "max": 2000,
+     "zh": "高",
+     "en": "height"
+    },
+    "base": {
+     "type": "length",
+     "unit": "mm",
+     "default": 30,
+     "min": 10,
+     "max": 200,
+     "zh": "座高",
+     "en": "base height"
+    },
+    "mount": {
+     "type": "boolean",
+     "default": false,
+     "zh": "内部托架",
+     "en": "object mount"
+    },
+    "material": {
+     "type": "material",
+     "default": "wood_dark",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "dome": {},
+    "specimen": {
+     "mount": true,
+     "height": 600
+    },
+    "low": {
+     "height": 260,
+     "diameter": 400
     }
    }
   },
@@ -502,6 +1193,88 @@
    }
   },
   {
+   "id": "bench-seating",
+   "zh": "影院座椅",
+   "en": "auditorium seating",
+   "category": "seating",
+   "tags": [
+    "影院座椅",
+    "报告厅",
+    "礼堂椅",
+    "剧场",
+    "阶梯座位",
+    "auditorium",
+    "cinema seat"
+   ],
+   "mount": "floor",
+   "locked": "Rows step up evenly; seats share arms.",
+   "params": {
+    "seats": {
+     "type": "integer",
+     "default": 6,
+     "min": 1,
+     "max": 20,
+     "zh": "每排座位",
+     "en": "seats per row"
+    },
+    "rows": {
+     "type": "integer",
+     "default": 2,
+     "min": 1,
+     "max": 8,
+     "zh": "排数",
+     "en": "rows"
+    },
+    "pitch": {
+     "type": "length",
+     "unit": "mm",
+     "default": 560,
+     "min": 480,
+     "max": 750,
+     "zh": "座距",
+     "en": "seat pitch"
+    },
+    "row_depth": {
+     "type": "length",
+     "unit": "mm",
+     "default": 950,
+     "min": 800,
+     "max": 1400,
+     "zh": "排距",
+     "en": "row depth"
+    },
+    "rise": {
+     "type": "length",
+     "unit": "mm",
+     "default": 160,
+     "min": 0,
+     "max": 500,
+     "zh": "每排升高",
+     "en": "rise per row"
+    },
+    "material": {
+     "type": "material",
+     "default": "red",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "two-rows": {},
+    "single": {
+     "rows": 1
+    },
+    "theatre": {
+     "rows": 5,
+     "seats": 10
+    },
+    "flat": {
+     "rise": 0,
+     "material": "fabric"
+    }
+   }
+  },
+  {
    "id": "bench-trestle",
    "zh": "中式条凳",
    "en": "trestle bench",
@@ -572,6 +1345,71 @@
      "length": 600,
      "height": 260,
      "splay": 40
+    }
+   }
+  },
+  {
+   "id": "bicycle",
+   "zh": "自行车",
+   "en": "bicycle",
+   "category": "vehicle",
+   "tags": [
+    "自行车",
+    "单车",
+    "复古",
+    "二八大杠",
+    "街景",
+    "bicycle",
+    "bike"
+   ],
+   "mount": "floor",
+   "locked": "Wheel size and frame scale together; faces left.",
+   "params": {
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1750,
+     "min": 600,
+     "max": 3000,
+     "zh": "全长",
+     "en": "overall length"
+    },
+    "spokes": {
+     "type": "integer",
+     "default": 20,
+     "min": 8,
+     "max": 40,
+     "zh": "辐条数",
+     "en": "spokes"
+    },
+    "basket": {
+     "type": "boolean",
+     "default": false,
+     "zh": "车筐",
+     "en": "basket"
+    },
+    "rack": {
+     "type": "boolean",
+     "default": true,
+     "zh": "后座",
+     "en": "rear rack"
+    },
+    "material": {
+     "type": "material",
+     "default": "metal_black",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "classic": {},
+    "basket": {
+     "basket": true,
+     "material": "#4f7f86"
+    },
+    "bare": {
+     "rack": false,
+     "spokes": 12
     }
    }
   },
@@ -671,6 +1509,166 @@
      "length": 7000,
      "beam": 2000,
      "depth": 800
+    }
+   }
+  },
+  {
+   "id": "bollard",
+   "zh": "隔离柱",
+   "en": "bollards",
+   "category": "barrier",
+   "tags": [
+    "隔离柱",
+    "路障",
+    "车挡",
+    "地灯",
+    "草坪灯",
+    "石墩",
+    "bollard"
+   ],
+   "mount": "floor",
+   "locked": "Posts are evenly spaced.",
+   "params": {
+    "count": {
+     "type": "integer",
+     "default": 4,
+     "min": 1,
+     "max": 20,
+     "zh": "数量",
+     "en": "count"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 900,
+     "min": 200,
+     "max": 1400,
+     "zh": "高",
+     "en": "height"
+    },
+    "diameter": {
+     "type": "length",
+     "unit": "mm",
+     "default": 140,
+     "min": 60,
+     "max": 600,
+     "zh": "直径",
+     "en": "diameter"
+    },
+    "spacing": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1200,
+     "min": 400,
+     "max": 3000,
+     "zh": "间距",
+     "en": "spacing"
+    },
+    "style": {
+     "type": "choice",
+     "default": "post",
+     "options": [
+      "post",
+      "light",
+      "sphere",
+      "chain"
+     ],
+     "zh": "样式",
+     "en": "style"
+    },
+    "material": {
+     "type": "material",
+     "default": "metal",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "posts": {},
+    "light": {
+     "style": "light",
+     "height": 700
+    },
+    "sphere": {
+     "style": "sphere",
+     "diameter": 450,
+     "material": "stone"
+    },
+    "chain": {
+     "style": "chain",
+     "material": "metal_black"
+    }
+   }
+  },
+  {
+   "id": "bonsai",
+   "zh": "盆景",
+   "en": "bonsai",
+   "category": "plant",
+   "tags": [
+    "盆景",
+    "松树",
+    "迎客松",
+    "盆栽",
+    "禅意",
+    "中式",
+    "bonsai",
+    "pine"
+   ],
+   "mount": "surface",
+   "locked": "Pads sit on the branch ends.",
+   "params": {
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 600,
+     "min": 150,
+     "max": 3000,
+     "zh": "总高",
+     "en": "overall height"
+    },
+    "pot_width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 480,
+     "min": 120,
+     "max": 2400,
+     "zh": "盆宽",
+     "en": "pot width"
+    },
+    "pads": {
+     "type": "integer",
+     "default": 5,
+     "min": 1,
+     "max": 9,
+     "zh": "叶片层数",
+     "en": "foliage pads"
+    },
+    "lean": {
+     "type": "integer",
+     "default": 25,
+     "min": 0,
+     "max": 45,
+     "zh": "斜度",
+     "en": "lean"
+    },
+    "pot": {
+     "type": "material",
+     "default": "ceramic",
+     "zh": "盆",
+     "en": "pot"
+    }
+   },
+   "presets": {
+    "bonsai": {},
+    "upright": {
+     "lean": 5,
+     "height": 800
+    },
+    "wide": {
+     "pads": 8,
+     "pot_width": 900,
+     "height": 750
     }
    }
   },
@@ -841,6 +1839,164 @@
    }
   },
   {
+   "id": "brew-tank",
+   "zh": "酿酒罐",
+   "en": "brewing tank",
+   "category": "props",
+   "tags": [
+    "酿酒设备",
+    "发酵罐",
+    "啤酒厂",
+    "工厂",
+    "储罐",
+    "反应釜",
+    "brewing",
+    "tank",
+    "fermenter"
+   ],
+   "mount": "floor",
+   "locked": "Cone, dome and legs follow the diameter.",
+   "params": {
+    "diameter": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1200,
+     "min": 300,
+     "max": 3500,
+     "zh": "直径",
+     "en": "diameter"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 3000,
+     "min": 800,
+     "max": 8000,
+     "zh": "总高",
+     "en": "overall height"
+    },
+    "count": {
+     "type": "integer",
+     "default": 1,
+     "min": 1,
+     "max": 8,
+     "zh": "数量",
+     "en": "tanks"
+    },
+    "type": {
+     "type": "choice",
+     "default": "fermenter",
+     "options": [
+      "fermenter",
+      "kettle"
+     ],
+     "zh": "类型",
+     "en": "type"
+    },
+    "material": {
+     "type": "material",
+     "default": "metal",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "fermenter": {},
+    "kettle": {
+     "type": "kettle",
+     "material": "brass",
+     "height": 2600,
+     "diameter": 1600
+    },
+    "row": {
+     "count": 4
+    }
+   }
+  },
+  {
+   "id": "brick-wall",
+   "zh": "砖墙",
+   "en": "brick wall",
+   "category": "partition",
+   "tags": [
+    "砖墙",
+    "残墙",
+    "破损墙",
+    "红砖",
+    "老墙",
+    "遗址",
+    "brick wall",
+    "ruin"
+   ],
+   "mount": "floor",
+   "locked": "Running bond; broken edge comes from the seed.",
+   "params": {
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 2400,
+     "min": 500,
+     "max": 6000,
+     "zh": "长",
+     "en": "length"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1500,
+     "min": 200,
+     "max": 3000,
+     "zh": "高",
+     "en": "height"
+    },
+    "brick": {
+     "type": "length",
+     "unit": "mm",
+     "default": 240,
+     "min": 150,
+     "max": 500,
+     "zh": "砖长",
+     "en": "brick length"
+    },
+    "ruin": {
+     "type": "integer",
+     "default": 0,
+     "min": 0,
+     "max": 90,
+     "zh": "破损百分比",
+     "en": "ruin percent"
+    },
+    "seed": {
+     "type": "integer",
+     "default": 1,
+     "min": 0,
+     "max": 9999,
+     "zh": "随机种子",
+     "en": "random seed"
+    },
+    "material": {
+     "type": "material",
+     "default": "brick",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "intact": {},
+    "ruin": {
+     "ruin": 60
+    },
+    "low": {
+     "height": 500
+    },
+    "blocks": {
+     "brick": 400,
+     "material": "stone",
+     "height": 1600
+    }
+   }
+  },
+  {
    "id": "cabinet",
    "zh": "柜子",
    "en": "cabinet",
@@ -971,6 +2127,156 @@
      "doors": 2,
      "material": "white",
      "front": "white"
+    }
+   }
+  },
+  {
+   "id": "camera",
+   "zh": "相机",
+   "en": "camera",
+   "category": "props",
+   "tags": [
+    "相机",
+    "单反",
+    "胶片",
+    "摄影",
+    "老相机",
+    "camera",
+    "photo"
+   ],
+   "mount": "surface",
+   "locked": "Generic body with no brand; lens length is adjustable.",
+   "params": {
+    "type": {
+     "type": "choice",
+     "default": "slr",
+     "options": [
+      "slr",
+      "rangefinder",
+      "box"
+     ],
+     "zh": "机型",
+     "en": "type"
+    },
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 140,
+     "min": 60,
+     "max": 1200,
+     "zh": "机身宽",
+     "en": "body width"
+    },
+    "lens": {
+     "type": "length",
+     "unit": "mm",
+     "default": 70,
+     "min": 10,
+     "max": 800,
+     "zh": "镜头长",
+     "en": "lens length"
+    },
+    "strap": {
+     "type": "boolean",
+     "default": false,
+     "zh": "背带环",
+     "en": "strap lugs"
+    },
+    "material": {
+     "type": "material",
+     "default": "metal_black",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "slr": {},
+    "rangefinder": {
+     "type": "rangefinder",
+     "lens": 35
+    },
+    "box": {
+     "type": "box",
+     "width": 160,
+     "lens": 40,
+     "material": "leather"
+    },
+    "telephoto": {
+     "lens": 280
+    },
+    "giant": {
+     "width": 1000,
+     "lens": 500
+    }
+   }
+  },
+  {
+   "id": "campfire",
+   "zh": "篝火",
+   "en": "campfire",
+   "category": "outdoor",
+   "tags": [
+    "篝火",
+    "柴火",
+    "火堆",
+    "露营",
+    "原始",
+    "campfire",
+    "firewood"
+   ],
+   "mount": "floor",
+   "locked": "Logs lean on one centre.",
+   "params": {
+    "diameter": {
+     "type": "length",
+     "unit": "mm",
+     "default": 900,
+     "min": 300,
+     "max": 3000,
+     "zh": "直径",
+     "en": "diameter"
+    },
+    "logs": {
+     "type": "integer",
+     "default": 8,
+     "min": 3,
+     "max": 20,
+     "zh": "木柴数",
+     "en": "logs"
+    },
+    "stones": {
+     "type": "integer",
+     "default": 12,
+     "min": 0,
+     "max": 30,
+     "zh": "石头数",
+     "en": "ring stones"
+    },
+    "flame": {
+     "type": "boolean",
+     "default": true,
+     "zh": "火焰",
+     "en": "flame"
+    },
+    "kettle": {
+     "type": "boolean",
+     "default": false,
+     "zh": "吊锅",
+     "en": "hanging pot"
+    }
+   },
+   "presets": {
+    "fire": {},
+    "cold": {
+     "flame": false
+    },
+    "kettle": {
+     "kettle": true
+    },
+    "large": {
+     "diameter": 2000,
+     "logs": 14,
+     "stones": 20
     }
    }
   },
@@ -1178,6 +2484,468 @@
    }
   },
   {
+   "id": "chair-official",
+   "zh": "官帽椅",
+   "en": "chinese official chair",
+   "category": "seating",
+   "tags": [
+    "官帽椅",
+    "太师椅",
+    "圈椅",
+    "中式椅",
+    "明式",
+    "新中式",
+    "chinese chair",
+    "ming"
+   ],
+   "mount": "floor",
+   "locked": "Joinery is simplified; seat frame 40 mm.",
+   "params": {
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 600,
+     "min": 450,
+     "max": 800,
+     "zh": "宽",
+     "en": "width"
+    },
+    "depth": {
+     "type": "length",
+     "unit": "mm",
+     "default": 480,
+     "min": 380,
+     "max": 650,
+     "zh": "深",
+     "en": "depth"
+    },
+    "seat": {
+     "type": "length",
+     "unit": "mm",
+     "default": 480,
+     "min": 380,
+     "max": 560,
+     "zh": "座高",
+     "en": "seat height"
+    },
+    "back": {
+     "type": "length",
+     "unit": "mm",
+     "default": 600,
+     "min": 250,
+     "max": 850,
+     "zh": "靠背高",
+     "en": "back height"
+    },
+    "type": {
+     "type": "choice",
+     "default": "yoke",
+     "options": [
+      "yoke",
+      "round",
+      "side"
+     ],
+     "zh": "形制：官帽、圈椅、靠背椅",
+     "en": "form"
+    },
+    "cushion": {
+     "type": "boolean",
+     "default": false,
+     "zh": "坐垫",
+     "en": "cushion"
+    },
+    "material": {
+     "type": "material",
+     "default": "wood_dark",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "yoke": {},
+    "round": {
+     "type": "round",
+     "back": 420
+    },
+    "side": {
+     "type": "side",
+     "width": 500
+    },
+    "cushion": {
+     "cushion": true,
+     "material": "wood"
+    }
+   }
+  },
+  {
+   "id": "chair-shell",
+   "zh": "壳体椅",
+   "en": "shell chair",
+   "category": "seating",
+   "tags": [
+    "椅子",
+    "洽谈椅",
+    "塑料椅",
+    "休闲椅",
+    "餐椅",
+    "会议椅",
+    "shell chair"
+   ],
+   "mount": "floor",
+   "locked": "Generic one-piece shell, not a copy of a named design.",
+   "params": {
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 480,
+     "min": 350,
+     "max": 700,
+     "zh": "宽",
+     "en": "width"
+    },
+    "seat": {
+     "type": "length",
+     "unit": "mm",
+     "default": 450,
+     "min": 300,
+     "max": 800,
+     "zh": "座高",
+     "en": "seat height"
+    },
+    "back": {
+     "type": "length",
+     "unit": "mm",
+     "default": 380,
+     "min": 200,
+     "max": 800,
+     "zh": "靠背高",
+     "en": "back height"
+    },
+    "arms": {
+     "type": "boolean",
+     "default": false,
+     "zh": "扶手翼",
+     "en": "raised sides"
+    },
+    "base": {
+     "type": "choice",
+     "default": "wood",
+     "options": [
+      "wood",
+      "wire",
+      "sled",
+      "pedestal",
+      "star"
+     ],
+     "zh": "椅脚",
+     "en": "base"
+    },
+    "pad": {
+     "type": "boolean",
+     "default": false,
+     "zh": "坐垫",
+     "en": "seat pad"
+    },
+    "shell": {
+     "type": "material",
+     "default": "white",
+     "zh": "壳体",
+     "en": "shell"
+    },
+    "material": {
+     "type": "material",
+     "default": "wood",
+     "zh": "椅脚材质",
+     "en": "base material"
+    }
+   },
+   "presets": {
+    "wood": {},
+    "wire": {
+     "base": "wire",
+     "material": "metal_black"
+    },
+    "sled": {
+     "base": "sled",
+     "material": "metal"
+    },
+    "pedestal": {
+     "base": "pedestal",
+     "arms": true,
+     "material": "white"
+    },
+    "bar": {
+     "seat": 750,
+     "back": 220,
+     "base": "wire",
+     "material": "metal_black"
+    },
+    "armchair": {
+     "arms": true,
+     "pad": true,
+     "shell": "dark"
+    },
+    "meeting": {
+     "base": "star",
+     "material": "metal",
+     "arms": true
+    }
+   }
+  },
+  {
+   "id": "chandelier",
+   "zh": "枝形吊灯",
+   "en": "chandelier",
+   "category": "lighting",
+   "tags": [
+    "水晶吊灯",
+    "欧式吊灯",
+    "枝形",
+    "吊灯",
+    "宴会",
+    "chandelier"
+   ],
+   "mount": "ceiling",
+   "locked": "Arms are evenly spaced; each tier is smaller.",
+   "params": {
+    "diameter": {
+     "type": "length",
+     "unit": "mm",
+     "default": 900,
+     "min": 250,
+     "max": 3500,
+     "zh": "直径",
+     "en": "diameter"
+    },
+    "arms": {
+     "type": "integer",
+     "default": 8,
+     "min": 3,
+     "max": 18,
+     "zh": "每层灯臂",
+     "en": "arms per tier"
+    },
+    "tiers": {
+     "type": "integer",
+     "default": 1,
+     "min": 1,
+     "max": 3,
+     "zh": "层数",
+     "en": "tiers"
+    },
+    "drop": {
+     "type": "length",
+     "unit": "mm",
+     "default": 500,
+     "min": 50,
+     "max": 5000,
+     "zh": "吊杆长",
+     "en": "stem length"
+    },
+    "crystals": {
+     "type": "boolean",
+     "default": true,
+     "zh": "水晶挂饰",
+     "en": "crystals"
+    },
+    "material": {
+     "type": "material",
+     "default": "brass",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "classic": {},
+    "two-tier": {
+     "tiers": 2,
+     "diameter": 1200,
+     "arms": 10
+    },
+    "plain": {
+     "crystals": false,
+     "material": "metal_black"
+    },
+    "grand": {
+     "tiers": 3,
+     "diameter": 2400,
+     "arms": 14,
+     "drop": 1500
+    }
+   }
+  },
+  {
+   "id": "classical-column",
+   "zh": "欧式柱",
+   "en": "classical column",
+   "category": "heritage",
+   "tags": [
+    "罗马柱",
+    "欧式柱",
+    "柱子",
+    "西洋",
+    "立柱",
+    "column",
+    "doric",
+    "ionic"
+   ],
+   "mount": "floor",
+   "locked": "Base and capital scale with the diameter.",
+   "params": {
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 3200,
+     "min": 600,
+     "max": 9000,
+     "zh": "总高",
+     "en": "height"
+    },
+    "diameter": {
+     "type": "length",
+     "unit": "mm",
+     "default": 360,
+     "min": 100,
+     "max": 1200,
+     "zh": "柱径",
+     "en": "shaft diameter"
+    },
+    "flutes": {
+     "type": "integer",
+     "default": 16,
+     "min": 0,
+     "max": 24,
+     "zh": "凹槽数",
+     "en": "flutes"
+    },
+    "taper": {
+     "type": "integer",
+     "default": 85,
+     "min": 60,
+     "max": 100,
+     "zh": "收分百分比",
+     "en": "top diameter percent"
+    },
+    "base": {
+     "type": "boolean",
+     "default": true,
+     "zh": "柱础",
+     "en": "base"
+    },
+    "broken": {
+     "type": "boolean",
+     "default": false,
+     "zh": "残柱",
+     "en": "broken top"
+    },
+    "material": {
+     "type": "material",
+     "default": "stone",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "fluted": {},
+    "smooth": {
+     "flutes": 0
+    },
+    "ruin": {
+     "broken": true,
+     "height": 1800
+    },
+    "pilaster-height": {
+     "height": 5000,
+     "diameter": 520
+    },
+    "short": {
+     "height": 900,
+     "diameter": 300
+    }
+   }
+  },
+  {
+   "id": "coat-rack",
+   "zh": "衣帽架与雨伞架",
+   "en": "coat and umbrella stand",
+   "category": "storage",
+   "tags": [
+    "衣帽架",
+    "雨伞架",
+    "挂衣架",
+    "玄关",
+    "寄存",
+    "coat rack",
+    "umbrella stand"
+   ],
+   "mount": "floor",
+   "locked": "Hooks are evenly spaced.",
+   "params": {
+    "type": {
+     "type": "choice",
+     "default": "tree",
+     "options": [
+      "tree",
+      "rail",
+      "umbrella"
+     ],
+     "zh": "类型",
+     "en": "type"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1700,
+     "min": 400,
+     "max": 2200,
+     "zh": "高",
+     "en": "height"
+    },
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 900,
+     "min": 200,
+     "max": 2400,
+     "zh": "宽",
+     "en": "width"
+    },
+    "hooks": {
+     "type": "integer",
+     "default": 8,
+     "min": 0,
+     "max": 24,
+     "zh": "挂钩数",
+     "en": "hooks"
+    },
+    "umbrellas": {
+     "type": "integer",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "zh": "雨伞数",
+     "en": "umbrellas"
+    },
+    "material": {
+     "type": "material",
+     "default": "metal_black",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "tree": {},
+    "rail": {
+     "type": "rail"
+    },
+    "umbrella": {
+     "type": "umbrella",
+     "height": 550,
+     "width": 300
+    }
+   }
+  },
+  {
    "id": "coffee-table",
    "zh": "茶几",
    "en": "coffee table",
@@ -1263,6 +3031,111 @@
    }
   },
   {
+   "id": "column-clad",
+   "zh": "包柱",
+   "en": "clad column",
+   "category": "structure",
+   "tags": [
+    "柱子",
+    "包柱",
+    "圆柱",
+    "方柱",
+    "展厅柱",
+    "装饰柱",
+    "column",
+    "cladding"
+   ],
+   "mount": "floor",
+   "locked": "Cladding joints are evenly spaced.",
+   "params": {
+    "size": {
+     "type": "length",
+     "unit": "mm",
+     "default": 700,
+     "min": 200,
+     "max": 2500,
+     "zh": "柱宽",
+     "en": "column size"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 3600,
+     "min": 1500,
+     "max": 9000,
+     "zh": "高",
+     "en": "height"
+    },
+    "shape": {
+     "type": "choice",
+     "default": "square",
+     "options": [
+      "square",
+      "round",
+      "octagon"
+     ],
+     "zh": "截面",
+     "en": "section"
+    },
+    "joints": {
+     "type": "integer",
+     "default": 3,
+     "min": 0,
+     "max": 12,
+     "zh": "横缝数",
+     "en": "horizontal joints"
+    },
+    "base": {
+     "type": "length",
+     "unit": "mm",
+     "default": 100,
+     "min": 0,
+     "max": 400,
+     "zh": "踢脚高",
+     "en": "base height"
+    },
+    "light": {
+     "type": "boolean",
+     "default": false,
+     "zh": "灯带",
+     "en": "light joints"
+    },
+    "bench": {
+     "type": "length",
+     "unit": "mm",
+     "default": 0,
+     "min": 0,
+     "max": 600,
+     "zh": "环形坐凳高，0 为无",
+     "en": "ring bench height, 0 for none"
+    },
+    "material": {
+     "type": "material",
+     "default": "white",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "square": {},
+    "round": {
+     "shape": "round",
+     "material": "wood"
+    },
+    "lit": {
+     "light": true,
+     "shape": "round"
+    },
+    "bench": {
+     "bench": 430
+    },
+    "octagon": {
+     "shape": "octagon",
+     "joints": 5
+    }
+   }
+  },
+  {
    "id": "container",
    "zh": "集装箱",
    "en": "shipping container",
@@ -1336,6 +3209,92 @@
      "size": "10",
      "window": true,
      "material": "#2f6f8f"
+    }
+   }
+  },
+  {
+   "id": "corridor",
+   "zh": "连廊",
+   "en": "covered walkway",
+   "category": "heritage",
+   "tags": [
+    "连廊",
+    "长廊",
+    "廊道",
+    "古建",
+    "园林",
+    "walkway",
+    "gallery"
+   ],
+   "mount": "floor",
+   "locked": "Bays repeat; roof runs the full length.",
+   "params": {
+    "bays": {
+     "type": "integer",
+     "default": 4,
+     "min": 1,
+     "max": 10,
+     "zh": "间数",
+     "en": "bays"
+    },
+    "bay": {
+     "type": "length",
+     "unit": "mm",
+     "default": 2400,
+     "min": 1500,
+     "max": 3600,
+     "zh": "每间宽",
+     "en": "bay width"
+    },
+    "depth": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1800,
+     "min": 1200,
+     "max": 4000,
+     "zh": "廊宽",
+     "en": "depth"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 2700,
+     "min": 2200,
+     "max": 4500,
+     "zh": "檐口高",
+     "en": "eaves height"
+    },
+    "bench": {
+     "type": "boolean",
+     "default": true,
+     "zh": "坐凳栏杆",
+     "en": "bench rail"
+    },
+    "back": {
+     "type": "boolean",
+     "default": false,
+     "zh": "后墙",
+     "en": "back wall"
+    },
+    "material": {
+     "type": "material",
+     "default": "wood_dark",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "open": {},
+    "wall-side": {
+     "back": true
+    },
+    "short": {
+     "bays": 2
+    },
+    "red": {
+     "material": "red",
+     "bays": 4,
+     "bay": 2700
     }
    }
   },
@@ -1520,6 +3479,89 @@
      "folds": 50,
      "fabric": "red",
      "fold_depth": 160
+    }
+   }
+  },
+  {
+   "id": "curved-screen",
+   "zh": "弧幕",
+   "en": "curved projection screen",
+   "category": "media",
+   "tags": [
+    "弧幕",
+    "环幕",
+    "沉浸式",
+    "投影",
+    "影院",
+    "多媒体",
+    "curved screen",
+    "immersive"
+   ],
+   "mount": "floor",
+   "locked": "Constant radius; seen from inside the curve.",
+   "params": {
+    "radius": {
+     "type": "length",
+     "unit": "mm",
+     "default": 4000,
+     "min": 1200,
+     "max": 15000,
+     "zh": "半径",
+     "en": "radius"
+    },
+    "angle": {
+     "type": "integer",
+     "default": 120,
+     "min": 30,
+     "max": 330,
+     "zh": "弧度（度）",
+     "en": "arc in degrees"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 3000,
+     "min": 800,
+     "max": 8000,
+     "zh": "幕高",
+     "en": "screen height"
+    },
+    "raise_": {
+     "type": "length",
+     "unit": "mm",
+     "default": 300,
+     "min": 0,
+     "max": 2000,
+     "zh": "离地高",
+     "en": "height off floor"
+    },
+    "projectors": {
+     "type": "integer",
+     "default": 0,
+     "min": 0,
+     "max": 8,
+     "zh": "投影机数",
+     "en": "projectors"
+    },
+    "material": {
+     "type": "material",
+     "default": "screen",
+     "zh": "幕面",
+     "en": "screen"
+    }
+   },
+   "presets": {
+    "arc": {},
+    "panorama": {
+     "angle": 300,
+     "radius": 3500
+    },
+    "shallow": {
+     "angle": 50,
+     "radius": 8000
+    },
+    "projected": {
+     "projectors": 3
     }
    }
   },
@@ -1874,6 +3916,84 @@
    }
   },
   {
+   "id": "dougong",
+   "zh": "斗拱",
+   "en": "bracket set",
+   "category": "heritage",
+   "tags": [
+    "斗拱",
+    "古建",
+    "门斗",
+    "牌坊",
+    "铺作",
+    "dougong",
+    "bracket"
+   ],
+   "mount": "surface",
+   "locked": "Block and arm sizes follow the module. A teaching form, not a survey of a real building.",
+   "params": {
+    "module": {
+     "type": "length",
+     "unit": "mm",
+     "default": 60,
+     "min": 20,
+     "max": 200,
+     "zh": "斗口",
+     "en": "module"
+    },
+    "tiers": {
+     "type": "integer",
+     "default": 3,
+     "min": 1,
+     "max": 7,
+     "zh": "层数",
+     "en": "tiers"
+    },
+    "arms": {
+     "type": "choice",
+     "default": "cross",
+     "options": [
+      "cross",
+      "front",
+      "corner"
+     ],
+     "zh": "出拱方向",
+     "en": "arm directions"
+    },
+    "beam": {
+     "type": "boolean",
+     "default": true,
+     "zh": "托枋",
+     "en": "top beam"
+    },
+    "material": {
+     "type": "material",
+     "default": "wood_dark",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "three": {},
+    "single": {
+     "tiers": 1
+    },
+    "five": {
+     "tiers": 5
+    },
+    "corner": {
+     "arms": "corner"
+    },
+    "wall": {
+     "arms": "front",
+     "tiers": 2
+    },
+    "painted": {
+     "material": "red"
+    }
+   }
+  },
+  {
    "id": "downlight",
    "zh": "筒灯",
    "en": "recessed downlight",
@@ -1946,6 +4066,112 @@
     },
     "large": {
      "diameter": 200
+    }
+   }
+  },
+  {
+   "id": "drawer-cabinet",
+   "zh": "抽屉展柜",
+   "en": "specimen drawer cabinet",
+   "category": "display",
+   "tags": [
+    "抽屉柜",
+    "标本柜",
+    "档案柜",
+    "中药柜",
+    "互动抽屉",
+    "展柜",
+    "drawer",
+    "cabinet",
+    "archive"
+   ],
+   "mount": "floor",
+   "locked": "Equal drawers with a label holder on each.",
+   "params": {
+    "columns": {
+     "type": "integer",
+     "default": 5,
+     "min": 1,
+     "max": 16,
+     "zh": "列数",
+     "en": "columns"
+    },
+    "rows": {
+     "type": "integer",
+     "default": 6,
+     "min": 1,
+     "max": 14,
+     "zh": "行数",
+     "en": "rows"
+    },
+    "drawer_width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 320,
+     "min": 120,
+     "max": 900,
+     "zh": "单抽宽",
+     "en": "drawer width"
+    },
+    "drawer_height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 160,
+     "min": 60,
+     "max": 400,
+     "zh": "单抽高",
+     "en": "drawer height"
+    },
+    "depth": {
+     "type": "length",
+     "unit": "mm",
+     "default": 500,
+     "min": 200,
+     "max": 1000,
+     "zh": "深",
+     "en": "depth"
+    },
+    "base": {
+     "type": "length",
+     "unit": "mm",
+     "default": 100,
+     "min": 0,
+     "max": 600,
+     "zh": "底高",
+     "en": "base height"
+    },
+    "open": {
+     "type": "integer",
+     "default": 0,
+     "min": 0,
+     "max": 80,
+     "zh": "首列拉开百分比",
+     "en": "first column pull-out percent"
+    },
+    "material": {
+     "type": "material",
+     "default": "wood_dark",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "medicine": {},
+    "plan-chest": {
+     "columns": 1,
+     "rows": 8,
+     "drawer_width": 900,
+     "drawer_height": 80,
+     "depth": 700
+    },
+    "open": {
+     "open": 60,
+     "rows": 5
+    },
+    "low": {
+     "rows": 3,
+     "columns": 6,
+     "base": 300
     }
    }
   },
@@ -2026,6 +4252,102 @@
    }
   },
   {
+   "id": "duct",
+   "zh": "风管",
+   "en": "air duct run",
+   "category": "ceiling",
+   "tags": [
+    "风管",
+    "空调管道",
+    "工业风",
+    "loft",
+    "吊顶",
+    "机电",
+    "通风",
+    "duct",
+    "hvac"
+   ],
+   "mount": "ceiling",
+   "locked": "Hangers and diffusers are evenly spaced.",
+   "params": {
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 4000,
+     "min": 800,
+     "max": 12000,
+     "zh": "长",
+     "en": "length"
+    },
+    "size": {
+     "type": "length",
+     "unit": "mm",
+     "default": 400,
+     "min": 120,
+     "max": 1200,
+     "zh": "管径或管宽",
+     "en": "duct size"
+    },
+    "shape": {
+     "type": "choice",
+     "default": "round",
+     "options": [
+      "round",
+      "rectangular"
+     ],
+     "zh": "截面",
+     "en": "section"
+    },
+    "drop": {
+     "type": "length",
+     "unit": "mm",
+     "default": 600,
+     "min": 100,
+     "max": 5000,
+     "zh": "管顶距顶",
+     "en": "drop to duct top"
+    },
+    "diffusers": {
+     "type": "integer",
+     "default": 3,
+     "min": 0,
+     "max": 12,
+     "zh": "风口数",
+     "en": "diffusers"
+    },
+    "branches": {
+     "type": "integer",
+     "default": 0,
+     "min": 0,
+     "max": 4,
+     "zh": "支管数",
+     "en": "branches"
+    },
+    "material": {
+     "type": "material",
+     "default": "metal",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "round": {},
+    "rectangular": {
+     "shape": "rectangular",
+     "size": 600
+    },
+    "branched": {
+     "branches": 2,
+     "length": 6000
+    },
+    "black": {
+     "material": "metal_black",
+     "diffusers": 5,
+     "length": 7000
+    }
+   }
+  },
+  {
    "id": "easel",
    "zh": "画架",
    "en": "easel",
@@ -2100,6 +4422,273 @@
      "height": 1500,
      "canvas_width": 500,
      "canvas_height": 700
+    }
+   }
+  },
+  {
+   "id": "electric-motor",
+   "zh": "电机",
+   "en": "electric motor",
+   "category": "props",
+   "tags": [
+    "电机",
+    "马达",
+    "机械",
+    "转子",
+    "工业",
+    "发电机",
+    "motor"
+   ],
+   "mount": "surface",
+   "locked": "Cooling fins are evenly spaced.",
+   "params": {
+    "diameter": {
+     "type": "length",
+     "unit": "mm",
+     "default": 300,
+     "min": 80,
+     "max": 1500,
+     "zh": "机座直径",
+     "en": "frame diameter"
+    },
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 420,
+     "min": 120,
+     "max": 2500,
+     "zh": "机身长",
+     "en": "body length"
+    },
+    "fins": {
+     "type": "integer",
+     "default": 24,
+     "min": 0,
+     "max": 60,
+     "zh": "散热筋数",
+     "en": "fins"
+    },
+    "cutaway": {
+     "type": "boolean",
+     "default": false,
+     "zh": "露出转子",
+     "en": "show rotor"
+    },
+    "material": {
+     "type": "material",
+     "default": "#3f5f78",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "motor": {},
+    "cutaway": {
+     "cutaway": true
+    },
+    "large": {
+     "diameter": 900,
+     "length": 1300,
+     "fins": 36
+    }
+   }
+  },
+  {
+   "id": "erhu",
+   "zh": "二胡",
+   "en": "erhu fiddle",
+   "category": "instrument",
+   "tags": [
+    "二胡",
+    "胡琴",
+    "乐器",
+    "民乐",
+    "拉弦",
+    "erhu",
+    "fiddle"
+   ],
+   "mount": "floor",
+   "locked": "Two strings; bow rests on the sound box.",
+   "params": {
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 820,
+     "min": 400,
+     "max": 2000,
+     "zh": "高",
+     "en": "height"
+    },
+    "bow": {
+     "type": "boolean",
+     "default": true,
+     "zh": "琴弓",
+     "en": "bow"
+    },
+    "base": {
+     "type": "boolean",
+     "default": true,
+     "zh": "展示座",
+     "en": "display base"
+    },
+    "box": {
+     "type": "choice",
+     "default": "hexagon",
+     "options": [
+      "hexagon",
+      "round"
+     ],
+     "zh": "琴筒",
+     "en": "sound box"
+    },
+    "material": {
+     "type": "material",
+     "default": "wood_dark",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "hexagon": {},
+    "round": {
+     "box": "round"
+    },
+    "loose": {
+     "base": false,
+     "bow": false
+    }
+   }
+  },
+  {
+   "id": "escalator",
+   "zh": "自动扶梯",
+   "en": "escalator",
+   "category": "structure",
+   "tags": [
+    "自动扶梯",
+    "扶梯",
+    "商场",
+    "电梯",
+    "交通",
+    "escalator"
+   ],
+   "mount": "floor",
+   "locked": "Fixed 30 degree incline.",
+   "params": {
+    "rise": {
+     "type": "length",
+     "unit": "mm",
+     "default": 3500,
+     "min": 1000,
+     "max": 7000,
+     "zh": "提升高度",
+     "en": "rise"
+    },
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1000,
+     "min": 600,
+     "max": 1200,
+     "zh": "梯级宽",
+     "en": "step width"
+    },
+    "glass": {
+     "type": "boolean",
+     "default": true,
+     "zh": "玻璃护板",
+     "en": "glass balustrade"
+    },
+    "material": {
+     "type": "material",
+     "default": "metal",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "single": {},
+    "narrow": {
+     "width": 600
+    },
+    "low": {
+     "rise": 1500
+    },
+    "solid": {
+     "glass": false
+    }
+   }
+  },
+  {
+   "id": "farm-tool",
+   "zh": "农具",
+   "en": "farm tools",
+   "category": "props",
+   "tags": [
+    "农具",
+    "锄头",
+    "镰刀",
+    "铁锹",
+    "耙子",
+    "木叉",
+    "农耕",
+    "乡村",
+    "hoe",
+    "rake",
+    "shovel"
+   ],
+   "mount": "floor",
+   "locked": "Tools lean on a simple rack.",
+   "params": {
+    "tools": {
+     "type": "integer",
+     "default": 4,
+     "min": 1,
+     "max": 6,
+     "zh": "数量",
+     "en": "tools"
+    },
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1500,
+     "min": 600,
+     "max": 2500,
+     "zh": "柄长",
+     "en": "handle length"
+    },
+    "rack": {
+     "type": "boolean",
+     "default": true,
+     "zh": "陈列架",
+     "en": "rack"
+    },
+    "spacing": {
+     "type": "length",
+     "unit": "mm",
+     "default": 260,
+     "min": 150,
+     "max": 600,
+     "zh": "间距",
+     "en": "spacing"
+    },
+    "material": {
+     "type": "material",
+     "default": "wood",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "rack": {},
+    "single": {
+     "tools": 1
+    },
+    "six": {
+     "tools": 6
+    },
+    "floor": {
+     "rack": false
     }
    }
   },
@@ -2234,6 +4823,91 @@
    }
   },
   {
+   "id": "fire-cabinet",
+   "zh": "消防箱",
+   "en": "fire hose cabinet",
+   "category": "structure",
+   "tags": [
+    "消防箱",
+    "消火栓",
+    "灭火器",
+    "安全出口",
+    "消防",
+    "fire hydrant",
+    "extinguisher"
+   ],
+   "mount": "wall",
+   "locked": "Blank door; add your local signs.",
+   "params": {
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 700,
+     "min": 400,
+     "max": 1200,
+     "zh": "宽",
+     "en": "width"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1000,
+     "min": 500,
+     "max": 1900,
+     "zh": "高",
+     "en": "height"
+    },
+    "depth": {
+     "type": "length",
+     "unit": "mm",
+     "default": 200,
+     "min": 120,
+     "max": 400,
+     "zh": "厚",
+     "en": "depth"
+    },
+    "bottom": {
+     "type": "length",
+     "unit": "mm",
+     "default": 700,
+     "min": 0,
+     "max": 1500,
+     "zh": "底边离地",
+     "en": "height of underside"
+    },
+    "glass": {
+     "type": "boolean",
+     "default": true,
+     "zh": "玻璃门",
+     "en": "glass door"
+    },
+    "extinguishers": {
+     "type": "integer",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "zh": "灭火器",
+     "en": "extinguishers"
+    },
+    "material": {
+     "type": "material",
+     "default": "red",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "hose": {},
+    "tall": {
+     "height": 1800,
+     "bottom": 100
+    },
+    "solid": {
+     "glass": false
+    }
+   }
+  },
+  {
    "id": "floor-lamp",
    "zh": "落地灯",
    "en": "floor lamp",
@@ -2310,6 +4984,66 @@
     "column": {
      "base": "column",
      "material": "metal_black"
+    }
+   }
+  },
+  {
+   "id": "flute-stand",
+   "zh": "笛箫架",
+   "en": "flute stand",
+   "category": "instrument",
+   "tags": [
+    "笛子",
+    "箫",
+    "竹笛",
+    "乐器架",
+    "乐器",
+    "flute"
+   ],
+   "mount": "floor",
+   "locked": "Flutes get shorter from left to right.",
+   "params": {
+    "flutes": {
+     "type": "integer",
+     "default": 6,
+     "min": 1,
+     "max": 16,
+     "zh": "数量",
+     "en": "flutes"
+    },
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 800,
+     "min": 200,
+     "max": 1200,
+     "zh": "最长笛长",
+     "en": "longest flute"
+    },
+    "spacing": {
+     "type": "length",
+     "unit": "mm",
+     "default": 90,
+     "min": 50,
+     "max": 250,
+     "zh": "间距",
+     "en": "spacing"
+    },
+    "material": {
+     "type": "material",
+     "default": "bamboo",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "six": {},
+    "single": {
+     "flutes": 1
+    },
+    "wide": {
+     "flutes": 10,
+     "spacing": 110
     }
    }
   },
@@ -2458,6 +5192,195 @@
     "fabric": {
      "infill": "fabric_warm",
      "frame": 20
+    }
+   }
+  },
+  {
+   "id": "fountain",
+   "zh": "水景喷泉",
+   "en": "fountain",
+   "category": "outdoor",
+   "tags": [
+    "喷泉",
+    "水景",
+    "水池",
+    "跌水",
+    "庭院",
+    "广场",
+    "fountain"
+   ],
+   "mount": "floor",
+   "locked": "Bowls shrink evenly upwards.",
+   "params": {
+    "diameter": {
+     "type": "length",
+     "unit": "mm",
+     "default": 2400,
+     "min": 500,
+     "max": 8000,
+     "zh": "水池直径",
+     "en": "basin diameter"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1800,
+     "min": 300,
+     "max": 5000,
+     "zh": "高",
+     "en": "height"
+    },
+    "tiers": {
+     "type": "integer",
+     "default": 2,
+     "min": 0,
+     "max": 4,
+     "zh": "层数",
+     "en": "tiers"
+    },
+    "jets": {
+     "type": "integer",
+     "default": 0,
+     "min": 0,
+     "max": 24,
+     "zh": "喷柱数",
+     "en": "jets"
+    },
+    "material": {
+     "type": "material",
+     "default": "stone",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "tiered": {},
+    "basin": {
+     "tiers": 0,
+     "height": 450,
+     "jets": 12
+    },
+    "single": {
+     "tiers": 1,
+     "height": 1200
+    }
+   }
+  },
+  {
+   "id": "garden-wall",
+   "zh": "中式景墙",
+   "en": "chinese garden wall",
+   "category": "heritage",
+   "tags": [
+    "围墙",
+    "景墙",
+    "瓦片墙",
+    "花窗",
+    "马头墙",
+    "徽派",
+    "garden wall"
+   ],
+   "mount": "floor",
+   "locked": "Coping follows the wall; windows are evenly spaced.",
+   "params": {
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 6000,
+     "min": 1500,
+     "max": 12000,
+     "zh": "长",
+     "en": "length"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 2400,
+     "min": 1200,
+     "max": 5000,
+     "zh": "高",
+     "en": "height"
+    },
+    "thickness": {
+     "type": "length",
+     "unit": "mm",
+     "default": 240,
+     "min": 150,
+     "max": 600,
+     "zh": "厚",
+     "en": "thickness"
+    },
+    "windows": {
+     "type": "integer",
+     "default": 3,
+     "min": 0,
+     "max": 12,
+     "zh": "漏窗数",
+     "en": "lattice windows"
+    },
+    "window": {
+     "type": "length",
+     "unit": "mm",
+     "default": 700,
+     "min": 300,
+     "max": 1500,
+     "zh": "窗宽",
+     "en": "window size"
+    },
+    "shape": {
+     "type": "choice",
+     "default": "square",
+     "options": [
+      "square",
+      "round",
+      "octagon"
+     ],
+     "zh": "窗形",
+     "en": "window shape"
+    },
+    "top": {
+     "type": "choice",
+     "default": "coping",
+     "options": [
+      "coping",
+      "stepped"
+     ],
+     "zh": "墙头：瓦顶、马头墙",
+     "en": "top: coping or stepped gable"
+    },
+    "base": {
+     "type": "length",
+     "unit": "mm",
+     "default": 300,
+     "min": 0,
+     "max": 800,
+     "zh": "勒脚高",
+     "en": "plinth height"
+    },
+    "material": {
+     "type": "material",
+     "default": "white",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "lattice": {},
+    "moon-windows": {
+     "shape": "round",
+     "window": 900
+    },
+    "octagon": {
+     "shape": "octagon",
+     "windows": 2
+    },
+    "horse-head": {
+     "top": "stepped",
+     "windows": 0,
+     "height": 3600
+    },
+    "plain": {
+     "windows": 0
     }
    }
   },
@@ -2624,6 +5547,186 @@
    }
   },
   {
+   "id": "glass-bottle",
+   "zh": "酒瓶",
+   "en": "bottle",
+   "category": "props",
+   "tags": [
+    "酒瓶",
+    "红酒",
+    "瓶子",
+    "香水瓶",
+    "玻璃瓶",
+    "葡萄酒",
+    "bottle",
+    "wine"
+   ],
+   "mount": "surface",
+   "locked": "Blank label for your own artwork.",
+   "params": {
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 300,
+     "min": 60,
+     "max": 2500,
+     "zh": "高",
+     "en": "height"
+    },
+    "diameter": {
+     "type": "length",
+     "unit": "mm",
+     "default": 76,
+     "min": 25,
+     "max": 700,
+     "zh": "直径",
+     "en": "diameter"
+    },
+    "type": {
+     "type": "choice",
+     "default": "wine",
+     "options": [
+      "wine",
+      "beer",
+      "spirits",
+      "perfume"
+     ],
+     "zh": "瓶型",
+     "en": "type"
+    },
+    "count": {
+     "type": "integer",
+     "default": 1,
+     "min": 1,
+     "max": 24,
+     "zh": "数量",
+     "en": "count"
+    },
+    "label": {
+     "type": "boolean",
+     "default": true,
+     "zh": "酒标",
+     "en": "label"
+    },
+    "material": {
+     "type": "material",
+     "default": "#2f4a38",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "wine": {},
+    "beer": {
+     "type": "beer",
+     "height": 230,
+     "diameter": 62,
+     "material": "#6b3f1c"
+    },
+    "spirits": {
+     "type": "spirits",
+     "height": 260,
+     "diameter": 90,
+     "material": "#c9d8d6"
+    },
+    "perfume": {
+     "type": "perfume",
+     "height": 110,
+     "diameter": 70,
+     "material": "#d9c9a8"
+    },
+    "row": {
+     "count": 8
+    },
+    "giant": {
+     "height": 2000,
+     "diameter": 520
+    }
+   }
+  },
+  {
+   "id": "globe",
+   "zh": "地球仪",
+   "en": "globe",
+   "category": "props",
+   "tags": [
+    "地球仪",
+    "地理",
+    "教育",
+    "科普",
+    "航海",
+    "globe",
+    "earth"
+   ],
+   "mount": "floor",
+   "locked": "Axis tilts 23.5 degrees; plain sphere with parallels and meridians.",
+   "params": {
+    "diameter": {
+     "type": "length",
+     "unit": "mm",
+     "default": 300,
+     "min": 100,
+     "max": 3000,
+     "zh": "球径",
+     "en": "sphere diameter"
+    },
+    "stand": {
+     "type": "choice",
+     "default": "desk",
+     "options": [
+      "desk",
+      "floor"
+     ],
+     "zh": "支架",
+     "en": "stand"
+    },
+    "meridians": {
+     "type": "integer",
+     "default": 8,
+     "min": 0,
+     "max": 24,
+     "zh": "经线数",
+     "en": "meridians"
+    },
+    "parallels": {
+     "type": "integer",
+     "default": 5,
+     "min": 0,
+     "max": 11,
+     "zh": "纬线数",
+     "en": "parallels"
+    },
+    "material": {
+     "type": "material",
+     "default": "#4a7fa8",
+     "zh": "球面",
+     "en": "sphere"
+    },
+    "frame": {
+     "type": "material",
+     "default": "brass",
+     "zh": "支架",
+     "en": "frame"
+    }
+   },
+   "presets": {
+    "desk": {},
+    "floor": {
+     "stand": "floor",
+     "diameter": 450,
+     "frame": "wood_dark"
+    },
+    "giant": {
+     "stand": "desk",
+     "diameter": 1800
+    },
+    "plain": {
+     "meridians": 0,
+     "parallels": 0
+    }
+   }
+  },
+  {
    "id": "gondola-shelf",
    "zh": "超市货架",
    "en": "gondola shelf",
@@ -2773,6 +5876,508 @@
     "large": {
      "diameter": 1100,
      "clearance": 350
+    }
+   }
+  },
+  {
+   "id": "grain-sack",
+   "zh": "麻袋",
+   "en": "sack",
+   "category": "props",
+   "tags": [
+    "麻袋",
+    "粮食",
+    "码头",
+    "仓库",
+    "货物",
+    "sack",
+    "bag"
+   ],
+   "mount": "floor",
+   "locked": "Stacks in a pyramid; each sack is slightly different by seed.",
+   "params": {
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 800,
+     "min": 200,
+     "max": 1500,
+     "zh": "袋长",
+     "en": "sack length"
+    },
+    "depth": {
+     "type": "length",
+     "unit": "mm",
+     "default": 450,
+     "min": 120,
+     "max": 900,
+     "zh": "袋宽",
+     "en": "sack width"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 230,
+     "min": 60,
+     "max": 500,
+     "zh": "袋厚",
+     "en": "sack thickness"
+    },
+    "base": {
+     "type": "integer",
+     "default": 1,
+     "min": 1,
+     "max": 6,
+     "zh": "底层数量",
+     "en": "sacks in bottom row"
+    },
+    "layers": {
+     "type": "integer",
+     "default": 1,
+     "min": 1,
+     "max": 6,
+     "zh": "层数",
+     "en": "layers"
+    },
+    "seed": {
+     "type": "integer",
+     "default": 1,
+     "min": 0,
+     "max": 9999,
+     "zh": "随机种子",
+     "en": "random seed"
+    },
+    "material": {
+     "type": "material",
+     "default": "fabric_warm",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "single": {},
+    "pile": {
+     "base": 4,
+     "layers": 3
+    },
+    "row": {
+     "base": 5
+    },
+    "small": {
+     "width": 400,
+     "depth": 260,
+     "height": 140,
+     "base": 3,
+     "layers": 2
+    }
+   }
+  },
+  {
+   "id": "guzheng",
+   "zh": "古筝",
+   "en": "guzheng zither",
+   "category": "instrument",
+   "tags": [
+    "古筝",
+    "古琴",
+    "乐器",
+    "民乐",
+    "弦乐",
+    "guzheng",
+    "zither"
+   ],
+   "mount": "floor",
+   "locked": "Bridges run on a diagonal; strings follow the count.",
+   "params": {
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1630,
+     "min": 700,
+     "max": 2500,
+     "zh": "琴长",
+     "en": "length"
+    },
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 340,
+     "min": 150,
+     "max": 600,
+     "zh": "琴宽",
+     "en": "width"
+    },
+    "strings": {
+     "type": "integer",
+     "default": 21,
+     "min": 5,
+     "max": 25,
+     "zh": "弦数",
+     "en": "strings"
+    },
+    "stand": {
+     "type": "length",
+     "unit": "mm",
+     "default": 620,
+     "min": 0,
+     "max": 900,
+     "zh": "架高，0 为无",
+     "en": "stand height, 0 for none"
+    },
+    "material": {
+     "type": "material",
+     "default": "wood_dark",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "guzheng": {},
+    "guqin": {
+     "length": 1250,
+     "width": 190,
+     "strings": 7,
+     "stand": 680
+    },
+    "flat": {
+     "stand": 0
+    }
+   }
+  },
+  {
+   "id": "hanging-banner",
+   "zh": "吊旗",
+   "en": "hanging banners",
+   "category": "signage",
+   "tags": [
+    "吊旗",
+    "挂幅",
+    "布幔",
+    "展览",
+    "悬挂",
+    "横幅",
+    "banner",
+    "hanging",
+    "textile"
+   ],
+   "mount": "ceiling",
+   "locked": "Banners share one size; drop to the top rail is adjustable.",
+   "params": {
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 900,
+     "min": 200,
+     "max": 6000,
+     "zh": "幅宽",
+     "en": "banner width"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 3000,
+     "min": 300,
+     "max": 9000,
+     "zh": "幅高",
+     "en": "banner height"
+    },
+    "count": {
+     "type": "integer",
+     "default": 1,
+     "min": 1,
+     "max": 16,
+     "zh": "数量",
+     "en": "count"
+    },
+    "spacing": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1200,
+     "min": 200,
+     "max": 4000,
+     "zh": "间距",
+     "en": "spacing"
+    },
+    "drop": {
+     "type": "length",
+     "unit": "mm",
+     "default": 500,
+     "min": 0,
+     "max": 6000,
+     "zh": "吊挂高差",
+     "en": "drop"
+    },
+    "layers": {
+     "type": "integer",
+     "default": 1,
+     "min": 1,
+     "max": 6,
+     "zh": "前后层数",
+     "en": "layers in depth"
+    },
+    "material": {
+     "type": "material",
+     "default": "paper",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "single": {},
+    "row": {
+     "count": 5
+    },
+    "layered": {
+     "layers": 4,
+     "spacing": 700
+    },
+    "wide": {
+     "width": 4000,
+     "height": 1500
+    }
+   }
+  },
+  {
+   "id": "hedge",
+   "zh": "绿篱",
+   "en": "hedge",
+   "category": "plant",
+   "tags": [
+    "绿篱",
+    "灌木",
+    "花坛",
+    "草坪",
+    "景观",
+    "绿植墙",
+    "hedge",
+    "shrub"
+   ],
+   "mount": "floor",
+   "locked": "Faceted top; planter box is optional.",
+   "params": {
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 2000,
+     "min": 300,
+     "max": 12000,
+     "zh": "长",
+     "en": "length"
+    },
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 450,
+     "min": 150,
+     "max": 2000,
+     "zh": "宽",
+     "en": "width"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 900,
+     "min": 150,
+     "max": 3500,
+     "zh": "高",
+     "en": "height"
+    },
+    "box": {
+     "type": "length",
+     "unit": "mm",
+     "default": 0,
+     "min": 0,
+     "max": 800,
+     "zh": "花箱高，0 为无",
+     "en": "planter box height, 0 for none"
+    },
+    "seed": {
+     "type": "integer",
+     "default": 1,
+     "min": 0,
+     "max": 9999,
+     "zh": "随机种子",
+     "en": "random seed"
+    },
+    "material": {
+     "type": "material",
+     "default": "leaf",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "hedge": {},
+    "planter": {
+     "box": 400,
+     "height": 800
+    },
+    "tall": {
+     "height": 2200,
+     "width": 600
+    },
+    "lawn-strip": {
+     "height": 150,
+     "width": 1500
+    }
+   }
+  },
+  {
+   "id": "hologram-case",
+   "zh": "全息展柜",
+   "en": "holographic display case",
+   "category": "media",
+   "tags": [
+    "全息",
+    "幻影成像",
+    "展柜",
+    "多媒体",
+    "金字塔",
+    "hologram",
+    "pepper ghost"
+   ],
+   "mount": "floor",
+   "locked": "Reflecting planes stand at 45 degrees.",
+   "params": {
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1200,
+     "min": 400,
+     "max": 3000,
+     "zh": "宽",
+     "en": "width"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 2100,
+     "min": 900,
+     "max": 3500,
+     "zh": "总高",
+     "en": "overall height"
+    },
+    "base": {
+     "type": "length",
+     "unit": "mm",
+     "default": 850,
+     "min": 200,
+     "max": 1300,
+     "zh": "台高",
+     "en": "base height"
+    },
+    "sides": {
+     "type": "choice",
+     "default": "three",
+     "options": [
+      "three",
+      "four",
+      "one"
+     ],
+     "zh": "观看面",
+     "en": "viewing sides"
+    },
+    "material": {
+     "type": "material",
+     "default": "metal_black",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "three-sided": {},
+    "pyramid": {
+     "sides": "four",
+     "width": 900
+    },
+    "front": {
+     "sides": "one",
+     "width": 1600
+    }
+   }
+  },
+  {
+   "id": "interactive-table",
+   "zh": "互动触控桌",
+   "en": "interactive touch table",
+   "category": "media",
+   "tags": [
+    "互动桌",
+    "触摸桌",
+    "多媒体",
+    "魔墙",
+    "查询机",
+    "interactive table",
+    "touch"
+   ],
+   "mount": "floor",
+   "locked": "Screen keeps a 16:9 ratio per tile.",
+   "params": {
+    "diagonal": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1650,
+     "min": 600,
+     "max": 2800,
+     "zh": "屏幕对角线",
+     "en": "screen diagonal"
+    },
+    "tiles": {
+     "type": "integer",
+     "default": 1,
+     "min": 1,
+     "max": 4,
+     "zh": "拼屏数",
+     "en": "screens"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 800,
+     "min": 450,
+     "max": 1100,
+     "zh": "台高",
+     "en": "height"
+    },
+    "tilt": {
+     "type": "integer",
+     "default": 0,
+     "min": 0,
+     "max": 30,
+     "zh": "倾角（度）",
+     "en": "tilt"
+    },
+    "base": {
+     "type": "choice",
+     "default": "box",
+     "options": [
+      "box",
+      "slab",
+      "column"
+     ],
+     "zh": "底座",
+     "en": "base"
+    },
+    "material": {
+     "type": "material",
+     "default": "white",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "single": {},
+    "long": {
+     "tiles": 3,
+     "diagonal": 1400
+    },
+    "tilted": {
+     "tilt": 20,
+     "base": "slab"
+    },
+    "column": {
+     "base": "column",
+     "diagonal": 1100
     }
    }
   },
@@ -2939,6 +6544,264 @@
    }
   },
   {
+   "id": "kitchen",
+   "zh": "厨房橱柜",
+   "en": "kitchen unit",
+   "category": "storage",
+   "tags": [
+    "厨房",
+    "橱柜",
+    "吧台",
+    "水槽",
+    "灶台",
+    "操作台",
+    "茶水间",
+    "kitchen",
+    "pantry"
+   ],
+   "mount": "floor",
+   "locked": "Units repeat at one width; wall cupboards are optional.",
+   "params": {
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 3000,
+     "min": 1200,
+     "max": 6000,
+     "zh": "长",
+     "en": "length"
+    },
+    "depth": {
+     "type": "length",
+     "unit": "mm",
+     "default": 600,
+     "min": 500,
+     "max": 900,
+     "zh": "深",
+     "en": "depth"
+    },
+    "modules": {
+     "type": "integer",
+     "default": 5,
+     "min": 2,
+     "max": 10,
+     "zh": "柜数",
+     "en": "units"
+    },
+    "uppers": {
+     "type": "boolean",
+     "default": true,
+     "zh": "吊柜",
+     "en": "wall cupboards"
+    },
+    "hob": {
+     "type": "boolean",
+     "default": true,
+     "zh": "灶台",
+     "en": "hob"
+    },
+    "island": {
+     "type": "boolean",
+     "default": false,
+     "zh": "岛台",
+     "en": "island"
+    },
+    "material": {
+     "type": "material",
+     "default": "white",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "wall": {},
+    "pantry": {
+     "length": 1800,
+     "modules": 3,
+     "hob": false
+    },
+    "island": {
+     "island": true
+    },
+    "base-only": {
+     "uppers": false
+    }
+   }
+  },
+  {
+   "id": "lab-bench",
+   "zh": "实验台",
+   "en": "laboratory bench",
+   "category": "lab",
+   "tags": [
+    "实验台",
+    "实验室",
+    "操作台",
+    "通风",
+    "教学",
+    "lab bench"
+   ],
+   "mount": "floor",
+   "locked": "Cupboards repeat; reagent shelf is optional.",
+   "params": {
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 2400,
+     "min": 1200,
+     "max": 6000,
+     "zh": "长",
+     "en": "length"
+    },
+    "depth": {
+     "type": "length",
+     "unit": "mm",
+     "default": 750,
+     "min": 600,
+     "max": 1500,
+     "zh": "深",
+     "en": "depth"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 850,
+     "min": 700,
+     "max": 950,
+     "zh": "台面高",
+     "en": "worktop height"
+    },
+    "modules": {
+     "type": "integer",
+     "default": 4,
+     "min": 1,
+     "max": 12,
+     "zh": "柜数",
+     "en": "cupboards"
+    },
+    "shelf": {
+     "type": "boolean",
+     "default": true,
+     "zh": "试剂架",
+     "en": "reagent shelf"
+    },
+    "sink": {
+     "type": "boolean",
+     "default": true,
+     "zh": "水槽",
+     "en": "sink"
+    },
+    "glassware": {
+     "type": "boolean",
+     "default": true,
+     "zh": "摆放器皿",
+     "en": "with glassware"
+    },
+    "material": {
+     "type": "material",
+     "default": "white",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "equipped": {},
+    "plain": {
+     "shelf": false,
+     "sink": false,
+     "glassware": false
+    },
+    "island": {
+     "depth": 1500,
+     "length": 3600,
+     "modules": 6
+    }
+   }
+  },
+  {
+   "id": "lab-glassware",
+   "zh": "实验室玻璃器皿",
+   "en": "laboratory glassware",
+   "category": "lab",
+   "tags": [
+    "烧杯",
+    "试剂瓶",
+    "锥形瓶",
+    "试管",
+    "实验室",
+    "化学",
+    "beaker",
+    "flask",
+    "test tube"
+   ],
+   "mount": "surface",
+   "locked": "Wall thickness 2 mm; liquid level is a percentage.",
+   "params": {
+    "type": {
+     "type": "choice",
+     "default": "beaker",
+     "options": [
+      "beaker",
+      "erlenmeyer",
+      "round",
+      "bottle",
+      "tubes",
+      "cylinder"
+     ],
+     "zh": "器皿",
+     "en": "vessel"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 150,
+     "min": 40,
+     "max": 1500,
+     "zh": "高",
+     "en": "height"
+    },
+    "fill": {
+     "type": "integer",
+     "default": 40,
+     "min": 0,
+     "max": 80,
+     "zh": "液面百分比",
+     "en": "fill percent"
+    },
+    "liquid": {
+     "type": "material",
+     "default": "#3b7bbf",
+     "zh": "液体",
+     "en": "liquid"
+    }
+   },
+   "presets": {
+    "beaker": {},
+    "erlenmeyer": {
+     "type": "erlenmeyer",
+     "liquid": "#c94f3d"
+    },
+    "round": {
+     "type": "round",
+     "height": 200,
+     "liquid": "#4f9a5b"
+    },
+    "bottle": {
+     "type": "bottle",
+     "height": 180,
+     "liquid": "#8a5a2b"
+    },
+    "tubes": {
+     "type": "tubes",
+     "liquid": "#d9a13b"
+    },
+    "cylinder": {
+     "type": "cylinder",
+     "height": 300
+    }
+   }
+  },
+  {
    "id": "label-stand",
    "zh": "说明牌",
    "en": "label stand",
@@ -3019,6 +6882,74 @@
     "upright": {
      "tilt": 70,
      "height": 1100
+    }
+   }
+  },
+  {
+   "id": "laptop",
+   "zh": "笔记本电脑",
+   "en": "laptop",
+   "category": "media",
+   "tags": [
+    "笔记本",
+    "电脑",
+    "办公",
+    "显示器",
+    "一体机",
+    "computer",
+    "laptop",
+    "monitor"
+   ],
+   "mount": "surface",
+   "locked": "Lid opens to the set angle.",
+   "params": {
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 340,
+     "min": 200,
+     "max": 900,
+     "zh": "宽",
+     "en": "width"
+    },
+    "angle": {
+     "type": "integer",
+     "default": 105,
+     "min": 5,
+     "max": 135,
+     "zh": "开合角（度）",
+     "en": "opening angle"
+    },
+    "type": {
+     "type": "choice",
+     "default": "laptop",
+     "options": [
+      "laptop",
+      "monitor",
+      "tablet"
+     ],
+     "zh": "类型",
+     "en": "type"
+    },
+    "material": {
+     "type": "material",
+     "default": "metal",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "laptop": {},
+    "monitor": {
+     "type": "monitor",
+     "width": 610
+    },
+    "tablet": {
+     "type": "tablet",
+     "width": 260
+    },
+    "closed": {
+     "angle": 5
     }
    }
   },
@@ -3143,6 +7074,265 @@
      "panels": 2,
      "height": 1200,
      "skirt": 0
+    }
+   }
+  },
+  {
+   "id": "letters-block",
+   "zh": "立体字",
+   "en": "block letters",
+   "category": "signage",
+   "tags": [
+    "立体字",
+    "发光字",
+    "标题字",
+    "logo",
+    "展览标题",
+    "前言",
+    "letters",
+    "3d text",
+    "sign"
+   ],
+   "mount": "floor",
+   "locked": "Built-in block alphabet, A to Z and 0 to 9.",
+   "params": {
+    "text": {
+     "type": "choice",
+     "default": "EXHIBITION",
+     "options": [
+      "EXHIBITION",
+      "MUSEUM",
+      "GALLERY",
+      "WELCOME",
+      "OPEN",
+      "ART"
+     ],
+     "zh": "文字",
+     "en": "text"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 600,
+     "min": 60,
+     "max": 3000,
+     "zh": "字高",
+     "en": "letter height"
+    },
+    "depth": {
+     "type": "length",
+     "unit": "mm",
+     "default": 120,
+     "min": 10,
+     "max": 800,
+     "zh": "字厚",
+     "en": "letter depth"
+    },
+    "stroke": {
+     "type": "integer",
+     "default": 20,
+     "min": 10,
+     "max": 26,
+     "zh": "笔画占字高百分比",
+     "en": "stroke percent"
+    },
+    "plinth": {
+     "type": "boolean",
+     "default": false,
+     "zh": "底座",
+     "en": "plinth"
+    },
+    "material": {
+     "type": "material",
+     "default": "red",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "exhibition": {},
+    "museum": {
+     "text": "MUSEUM",
+     "material": "white",
+     "plinth": true
+    },
+    "art": {
+     "text": "ART",
+     "height": 1800,
+     "depth": 500
+    },
+    "open": {
+     "text": "OPEN",
+     "material": "light"
+    }
+   }
+  },
+  {
+   "id": "lift",
+   "zh": "电梯",
+   "en": "lift shaft and car",
+   "category": "structure",
+   "tags": [
+    "电梯",
+    "观光电梯",
+    "升降电梯",
+    "无障碍",
+    "轿厢",
+    "lift",
+    "elevator"
+   ],
+   "mount": "floor",
+   "locked": "Panorama version has glass on three sides.",
+   "params": {
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1600,
+     "min": 1000,
+     "max": 3000,
+     "zh": "井道宽",
+     "en": "width"
+    },
+    "depth": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1700,
+     "min": 1000,
+     "max": 3500,
+     "zh": "井道深",
+     "en": "depth"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 4500,
+     "min": 2400,
+     "max": 12000,
+     "zh": "井道高",
+     "en": "shaft height"
+    },
+    "door": {
+     "type": "length",
+     "unit": "mm",
+     "default": 900,
+     "min": 700,
+     "max": 1500,
+     "zh": "门宽",
+     "en": "door width"
+    },
+    "type": {
+     "type": "choice",
+     "default": "panorama",
+     "options": [
+      "panorama",
+      "solid",
+      "front"
+     ],
+     "zh": "类型",
+     "en": "type"
+    },
+    "car": {
+     "type": "length",
+     "unit": "mm",
+     "default": 0,
+     "min": 0,
+     "max": 9000,
+     "zh": "轿厢位置",
+     "en": "car position"
+    },
+    "material": {
+     "type": "material",
+     "default": "metal",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "panorama": {},
+    "solid": {
+     "type": "solid"
+    },
+    "front": {
+     "type": "front",
+     "height": 2800
+    },
+    "upper": {
+     "height": 8000,
+     "car": 3600
+    }
+   }
+  },
+  {
+   "id": "light-bulb",
+   "zh": "灯泡",
+   "en": "light bulb",
+   "category": "lighting",
+   "tags": [
+    "灯泡",
+    "白炽灯",
+    "爱迪生",
+    "工业灯",
+    "钨丝灯",
+    "bulb",
+    "edison"
+   ],
+   "mount": "ceiling",
+   "locked": "Screw base and filament scale with the bulb.",
+   "params": {
+    "diameter": {
+     "type": "length",
+     "unit": "mm",
+     "default": 60,
+     "min": 25,
+     "max": 1000,
+     "zh": "泡径",
+     "en": "bulb diameter"
+    },
+    "shape": {
+     "type": "choice",
+     "default": "classic",
+     "options": [
+      "classic",
+      "globe",
+      "tube",
+      "pear"
+     ],
+     "zh": "灯泡形状",
+     "en": "shape"
+    },
+    "cord": {
+     "type": "length",
+     "unit": "mm",
+     "default": 150,
+     "min": 0,
+     "max": 5000,
+     "zh": "吊线长",
+     "en": "cord length"
+    },
+    "filament": {
+     "type": "boolean",
+     "default": true,
+     "zh": "灯丝",
+     "en": "filament"
+    }
+   },
+   "presets": {
+    "classic": {},
+    "globe": {
+     "shape": "globe",
+     "diameter": 95
+    },
+    "tube": {
+     "shape": "tube",
+     "diameter": 32
+    },
+    "pear": {
+     "shape": "pear",
+     "diameter": 64
+    },
+    "giant": {
+     "diameter": 600,
+     "cord": 1000
     }
    }
   },
@@ -3398,6 +7588,82 @@
    }
   },
   {
+   "id": "mannequin",
+   "zh": "展示人台",
+   "en": "display mannequin",
+   "category": "display",
+   "tags": [
+    "人台",
+    "模特",
+    "服装",
+    "服饰展",
+    "民族服饰",
+    "mannequin",
+    "dress form"
+   ],
+   "mount": "floor",
+   "locked": "Abstract torso with no head detail.",
+   "params": {
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1650,
+     "min": 600,
+     "max": 2200,
+     "zh": "高",
+     "en": "height"
+    },
+    "type": {
+     "type": "choice",
+     "default": "torso",
+     "options": [
+      "torso",
+      "head",
+      "full"
+     ],
+     "zh": "类型",
+     "en": "type"
+    },
+    "arms": {
+     "type": "boolean",
+     "default": false,
+     "zh": "手臂",
+     "en": "arms"
+    },
+    "stand": {
+     "type": "choice",
+     "default": "round",
+     "options": [
+      "round",
+      "tripod"
+     ],
+     "zh": "底座",
+     "en": "base"
+    },
+    "material": {
+     "type": "material",
+     "default": "paper",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "dress-form": {},
+    "with-head": {
+     "type": "head",
+     "arms": true
+    },
+    "full": {
+     "type": "full",
+     "arms": true,
+     "material": "white"
+    },
+    "tripod": {
+     "stand": "tripod"
+    }
+   }
+  },
+  {
    "id": "market-stall",
    "zh": "小吃摊",
    "en": "market stall",
@@ -3489,6 +7755,67 @@
      "stripes": 1,
      "cloth": "bamboo",
      "shelf": false
+    }
+   }
+  },
+  {
+   "id": "microscope",
+   "zh": "显微镜",
+   "en": "microscope",
+   "category": "lab",
+   "tags": [
+    "显微镜",
+    "实验室",
+    "实验设备",
+    "科普",
+    "仪器",
+    "microscope",
+    "laboratory"
+   ],
+   "mount": "surface",
+   "locked": "One optical axis; the arm follows the height.",
+   "params": {
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 380,
+     "min": 200,
+     "max": 2000,
+     "zh": "高",
+     "en": "height"
+    },
+    "objectives": {
+     "type": "integer",
+     "default": 3,
+     "min": 1,
+     "max": 5,
+     "zh": "物镜数",
+     "en": "objectives"
+    },
+    "tilt": {
+     "type": "integer",
+     "default": 30,
+     "min": 0,
+     "max": 60,
+     "zh": "目镜倾角（度）",
+     "en": "eyepiece tilt"
+    },
+    "material": {
+     "type": "material",
+     "default": "white",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "lab": {},
+    "brass": {
+     "material": "brass",
+     "tilt": 0,
+     "objectives": 1
+    },
+    "giant": {
+     "height": 1600
     }
    }
   },
@@ -3719,6 +8046,84 @@
    }
   },
   {
+   "id": "object-mount",
+   "zh": "文物托架",
+   "en": "artefact mount",
+   "category": "display",
+   "tags": [
+    "文物支架",
+    "托架",
+    "盘架",
+    "书架",
+    "瓷盘",
+    "展具",
+    "mount",
+    "plate stand",
+    "bracket"
+   ],
+   "mount": "surface",
+   "locked": "Arms hold the object at the set angle.",
+   "params": {
+    "type": {
+     "type": "choice",
+     "default": "plate",
+     "options": [
+      "plate",
+      "book",
+      "post",
+      "ring"
+     ],
+     "zh": "支架类型",
+     "en": "type"
+    },
+    "size": {
+     "type": "length",
+     "unit": "mm",
+     "default": 250,
+     "min": 40,
+     "max": 1200,
+     "zh": "展品尺寸",
+     "en": "object size"
+    },
+    "angle": {
+     "type": "integer",
+     "default": 70,
+     "min": 20,
+     "max": 85,
+     "zh": "倾角（度）",
+     "en": "angle"
+    },
+    "object": {
+     "type": "boolean",
+     "default": true,
+     "zh": "示意展品",
+     "en": "placeholder object"
+    },
+    "material": {
+     "type": "material",
+     "default": "brass",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "plate": {},
+    "book": {
+     "type": "book",
+     "angle": 35,
+     "size": 300
+    },
+    "post": {
+     "type": "post",
+     "size": 180
+    },
+    "ring": {
+     "type": "ring",
+     "size": 220
+    }
+   }
+  },
+  {
    "id": "office-chair",
    "zh": "办公椅",
    "en": "task chair",
@@ -3791,6 +8196,101 @@
      "back": 760,
      "fabric": "leather",
      "width": 540
+    }
+   }
+  },
+  {
+   "id": "opera-stage",
+   "zh": "戏台",
+   "en": "opera stage",
+   "category": "heritage",
+   "tags": [
+    "戏台",
+    "古戏台",
+    "乡村",
+    "民俗",
+    "舞台",
+    "古建",
+    "opera stage"
+   ],
+   "mount": "floor",
+   "locked": "Open on the audience side; roof follows the platform.",
+   "params": {
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 7000,
+     "min": 3000,
+     "max": 12000,
+     "zh": "宽",
+     "en": "width"
+    },
+    "depth": {
+     "type": "length",
+     "unit": "mm",
+     "default": 5000,
+     "min": 2500,
+     "max": 9000,
+     "zh": "深",
+     "en": "depth"
+    },
+    "platform": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1000,
+     "min": 200,
+     "max": 2200,
+     "zh": "台高",
+     "en": "platform height"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 4200,
+     "min": 2800,
+     "max": 7000,
+     "zh": "台面到檐口",
+     "en": "platform to eaves"
+    },
+    "backdrop": {
+     "type": "boolean",
+     "default": true,
+     "zh": "屏风",
+     "en": "backdrop screen"
+    },
+    "rail": {
+     "type": "boolean",
+     "default": true,
+     "zh": "栏杆",
+     "en": "side railings"
+    },
+    "steps": {
+     "type": "boolean",
+     "default": true,
+     "zh": "侧台阶",
+     "en": "side steps"
+    },
+    "material": {
+     "type": "material",
+     "default": "red",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "village": {},
+    "low": {
+     "platform": 400,
+     "rail": false
+    },
+    "large": {
+     "width": 11000,
+     "depth": 8000,
+     "height": 5500
+    },
+    "plain": {
+     "material": "wood_dark",
+     "backdrop": false
     }
    }
   },
@@ -3982,6 +8482,106 @@
    }
   },
   {
+   "id": "paper-lantern",
+   "zh": "灯笼",
+   "en": "paper lantern",
+   "category": "lighting",
+   "tags": [
+    "灯笼",
+    "红灯笼",
+    "宫灯",
+    "中式吊灯",
+    "节庆",
+    "竹编灯",
+    "藤编灯",
+    "lantern"
+   ],
+   "mount": "ceiling",
+   "locked": "Ribs follow the profile.",
+   "params": {
+    "diameter": {
+     "type": "length",
+     "unit": "mm",
+     "default": 500,
+     "min": 100,
+     "max": 2500,
+     "zh": "直径",
+     "en": "diameter"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 420,
+     "min": 100,
+     "max": 3000,
+     "zh": "灯身高",
+     "en": "body height"
+    },
+    "shape": {
+     "type": "choice",
+     "default": "round",
+     "options": [
+      "round",
+      "cylinder",
+      "palace",
+      "drop"
+     ],
+     "zh": "灯形",
+     "en": "shape"
+    },
+    "ribs": {
+     "type": "integer",
+     "default": 16,
+     "min": 6,
+     "max": 36,
+     "zh": "骨架数",
+     "en": "ribs"
+    },
+    "drop_height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 400,
+     "min": 0,
+     "max": 6000,
+     "zh": "吊线长",
+     "en": "cord length"
+    },
+    "tassel": {
+     "type": "boolean",
+     "default": true,
+     "zh": "流苏",
+     "en": "tassel"
+    },
+    "material": {
+     "type": "material",
+     "default": "red",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "round": {},
+    "cylinder": {
+     "shape": "cylinder",
+     "diameter": 320,
+     "height": 700,
+     "material": "paper",
+     "tassel": false
+    },
+    "palace": {
+     "shape": "palace",
+     "ribs": 6,
+     "height": 600
+    },
+    "bamboo": {
+     "shape": "drop",
+     "material": "bamboo",
+     "tassel": false,
+     "diameter": 700
+    }
+   }
+  },
+  {
    "id": "parasol",
    "zh": "遮阳伞",
    "en": "parasol",
@@ -4072,6 +8672,110 @@
     "market": {
      "valance": 200,
      "fabric": "red"
+    }
+   }
+  },
+  {
+   "id": "pavilion",
+   "zh": "亭子",
+   "en": "garden pavilion",
+   "category": "heritage",
+   "tags": [
+    "亭子",
+    "凉亭",
+    "古建",
+    "园林",
+    "攒尖顶",
+    "连廊",
+    "pavilion",
+    "gazebo"
+   ],
+   "mount": "floor",
+   "locked": "Regular plan; roof planes meet at the finial.",
+   "params": {
+    "sides": {
+     "type": "integer",
+     "default": 6,
+     "min": 4,
+     "max": 8,
+     "zh": "边数",
+     "en": "sides"
+    },
+    "span": {
+     "type": "length",
+     "unit": "mm",
+     "default": 3600,
+     "min": 1800,
+     "max": 9000,
+     "zh": "柱网直径",
+     "en": "column circle diameter"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 3000,
+     "min": 2200,
+     "max": 5000,
+     "zh": "檐口高",
+     "en": "eaves height"
+    },
+    "rise": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1500,
+     "min": 500,
+     "max": 4000,
+     "zh": "屋顶高",
+     "en": "roof height"
+    },
+    "seats": {
+     "type": "boolean",
+     "default": true,
+     "zh": "美人靠",
+     "en": "bench seats"
+    },
+    "base": {
+     "type": "length",
+     "unit": "mm",
+     "default": 300,
+     "min": 0,
+     "max": 900,
+     "zh": "台基高",
+     "en": "base height"
+    },
+    "tiers": {
+     "type": "integer",
+     "default": 1,
+     "min": 1,
+     "max": 2,
+     "zh": "重檐数",
+     "en": "roof tiers"
+    },
+    "material": {
+     "type": "material",
+     "default": "red",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "hexagonal": {},
+    "square": {
+     "sides": 4
+    },
+    "octagonal": {
+     "sides": 8,
+     "span": 4800
+    },
+    "double": {
+     "tiers": 2,
+     "sides": 8,
+     "span": 5000,
+     "height": 3600
+    },
+    "plain": {
+     "material": "wood_dark",
+     "base": 150
     }
    }
   },
@@ -4256,6 +8960,92 @@
    }
   },
   {
+   "id": "picnic-table",
+   "zh": "户外连体桌椅",
+   "en": "picnic table",
+   "category": "table",
+   "tags": [
+    "户外桌椅",
+    "野餐桌",
+    "连体桌椅",
+    "花园",
+    "公园",
+    "picnic table"
+   ],
+   "mount": "floor",
+   "locked": "Benches are fixed to the frame.",
+   "params": {
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1800,
+     "min": 900,
+     "max": 4000,
+     "zh": "长",
+     "en": "length"
+    },
+    "table_width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 750,
+     "min": 500,
+     "max": 1100,
+     "zh": "桌宽",
+     "en": "table width"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 740,
+     "min": 450,
+     "max": 1050,
+     "zh": "桌高",
+     "en": "table height"
+    },
+    "bench": {
+     "type": "length",
+     "unit": "mm",
+     "default": 440,
+     "min": 250,
+     "max": 650,
+     "zh": "凳高",
+     "en": "bench height"
+    },
+    "slats": {
+     "type": "integer",
+     "default": 5,
+     "min": 2,
+     "max": 9,
+     "zh": "桌面板数",
+     "en": "table slats"
+    },
+    "umbrella": {
+     "type": "boolean",
+     "default": false,
+     "zh": "遮阳伞",
+     "en": "parasol"
+    },
+    "material": {
+     "type": "material",
+     "default": "wood",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "park": {},
+    "kids": {
+     "length": 1200,
+     "height": 520,
+     "bench": 300,
+     "table_width": 600
+    },
+    "umbrella": {
+     "umbrella": true
+    }
+   }
+  },
+  {
    "id": "picture-frame",
    "zh": "画框",
    "en": "picture frame",
@@ -4366,6 +9156,63 @@
     "large": {
      "width": 2000,
      "height": 1500
+    }
+   }
+  },
+  {
+   "id": "pipa",
+   "zh": "琵琶",
+   "en": "pipa lute",
+   "category": "instrument",
+   "tags": [
+    "琵琶",
+    "乐器",
+    "古代乐器",
+    "民乐",
+    "弹拨",
+    "pipa",
+    "lute"
+   ],
+   "mount": "floor",
+   "locked": "Pear outline; four strings; stands upright on its stand.",
+   "params": {
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1000,
+     "min": 400,
+     "max": 2500,
+     "zh": "琴长",
+     "en": "instrument length"
+    },
+    "frets": {
+     "type": "integer",
+     "default": 12,
+     "min": 0,
+     "max": 24,
+     "zh": "品数",
+     "en": "frets"
+    },
+    "stand": {
+     "type": "boolean",
+     "default": true,
+     "zh": "琴架",
+     "en": "stand"
+    },
+    "material": {
+     "type": "material",
+     "default": "wood",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "display": {},
+    "loose": {
+     "stand": false
+    },
+    "giant": {
+     "height": 2200
     }
    }
   },
@@ -4485,6 +9332,96 @@
     },
     "black": {
      "duct_material": "metal_black"
+    }
+   }
+  },
+  {
+   "id": "pipe-valve",
+   "zh": "管道阀门",
+   "en": "pipe with valve",
+   "category": "props",
+   "tags": [
+    "管件",
+    "止水阀",
+    "水管",
+    "阀门",
+    "工业",
+    "水龙头",
+    "法兰",
+    "valve",
+    "pipe"
+   ],
+   "mount": "floor",
+   "locked": "Flanges and handwheel follow the pipe size.",
+   "params": {
+    "diameter": {
+     "type": "length",
+     "unit": "mm",
+     "default": 100,
+     "min": 20,
+     "max": 600,
+     "zh": "管径",
+     "en": "pipe diameter"
+    },
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1200,
+     "min": 300,
+     "max": 6000,
+     "zh": "长",
+     "en": "length"
+    },
+    "valves": {
+     "type": "integer",
+     "default": 1,
+     "min": 0,
+     "max": 6,
+     "zh": "阀门数",
+     "en": "valves"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 600,
+     "min": 0,
+     "max": 3000,
+     "zh": "离地高",
+     "en": "centre height"
+    },
+    "elbows": {
+     "type": "boolean",
+     "default": true,
+     "zh": "两端弯头",
+     "en": "end elbows"
+    },
+    "material": {
+     "type": "material",
+     "default": "metal",
+     "zh": "材质",
+     "en": "material"
+    },
+    "wheel": {
+     "type": "material",
+     "default": "red",
+     "zh": "手轮",
+     "en": "handwheel"
+    }
+   },
+   "presets": {
+    "single": {},
+    "manifold": {
+     "valves": 4,
+     "length": 3200
+    },
+    "straight": {
+     "elbows": false,
+     "valves": 0
+    },
+    "large": {
+     "diameter": 300,
+     "length": 2500,
+     "height": 700
     }
    }
   },
@@ -4792,6 +9729,80 @@
    }
   },
   {
+   "id": "poly-animal",
+   "zh": "几何动物",
+   "en": "low-poly animal",
+   "category": "props",
+   "tags": [
+    "动物",
+    "长颈鹿",
+    "鹿",
+    "鲸鱼",
+    "晶格化",
+    "几何",
+    "雕塑",
+    "户外",
+    "deer",
+    "giraffe",
+    "whale",
+    "low poly"
+   ],
+   "mount": "floor",
+   "locked": "Original faceted forms, built from simple blocks.",
+   "params": {
+    "animal": {
+     "type": "choice",
+     "default": "deer",
+     "options": [
+      "deer",
+      "giraffe",
+      "whale",
+      "horse"
+     ],
+     "zh": "动物",
+     "en": "animal"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1500,
+     "min": 200,
+     "max": 6000,
+     "zh": "高",
+     "en": "height"
+    },
+    "base": {
+     "type": "boolean",
+     "default": false,
+     "zh": "底座",
+     "en": "base"
+    },
+    "material": {
+     "type": "material",
+     "default": "white",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "deer": {},
+    "giraffe": {
+     "animal": "giraffe",
+     "height": 3500,
+     "material": "#d9a441"
+    },
+    "whale": {
+     "animal": "whale",
+     "height": 700,
+     "material": "#4a7fa8"
+    },
+    "horse": {
+     "animal": "horse",
+     "material": "wood_dark"
+    }
+   }
+  },
+  {
    "id": "pouf",
    "zh": "软凳墩",
    "en": "pouf",
@@ -4858,6 +9869,57 @@
     },
     "round-large": {
      "size": 900
+    }
+   }
+  },
+  {
+   "id": "printer",
+   "zh": "打印机",
+   "en": "office printer",
+   "category": "props",
+   "tags": [
+    "打印机",
+    "复印机",
+    "办公设备",
+    "办公室",
+    "printer",
+    "copier"
+   ],
+   "mount": "floor",
+   "locked": "Generic office machine with no brand.",
+   "params": {
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 600,
+     "min": 350,
+     "max": 1200,
+     "zh": "宽",
+     "en": "width"
+    },
+    "trays": {
+     "type": "integer",
+     "default": 3,
+     "min": 0,
+     "max": 5,
+     "zh": "纸盒数",
+     "en": "paper trays"
+    },
+    "material": {
+     "type": "material",
+     "default": "white",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "copier": {},
+    "desktop": {
+     "trays": 0,
+     "width": 420
+    },
+    "two-tray": {
+     "trays": 2
     }
    }
   },
@@ -5121,6 +10183,106 @@
    }
   },
   {
+   "id": "reed",
+   "zh": "芦苇",
+   "en": "reeds",
+   "category": "plant",
+   "tags": [
+    "芦苇",
+    "芦苇荡",
+    "蒲苇",
+    "小麦",
+    "麦子",
+    "干花",
+    "湿地",
+    "reed",
+    "pampas",
+    "wheat"
+   ],
+   "mount": "floor",
+   "locked": "Stems lean by seed; plume shape by type.",
+   "params": {
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1600,
+     "min": 300,
+     "max": 3500,
+     "zh": "高",
+     "en": "height"
+    },
+    "stems": {
+     "type": "integer",
+     "default": 24,
+     "min": 1,
+     "max": 120,
+     "zh": "株数",
+     "en": "stems"
+    },
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 900,
+     "min": 50,
+     "max": 6000,
+     "zh": "长",
+     "en": "length"
+    },
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 400,
+     "min": 50,
+     "max": 2000,
+     "zh": "宽",
+     "en": "width"
+    },
+    "type": {
+     "type": "choice",
+     "default": "reed",
+     "options": [
+      "reed",
+      "wheat",
+      "cattail"
+     ],
+     "zh": "穗形",
+     "en": "type"
+    },
+    "leaves": {
+     "type": "integer",
+     "default": 3,
+     "min": 0,
+     "max": 6,
+     "zh": "每株叶片",
+     "en": "leaves per stem"
+    },
+    "seed": {
+     "type": "integer",
+     "default": 1,
+     "min": 0,
+     "max": 9999,
+     "zh": "随机种子",
+     "en": "random seed"
+    }
+   },
+   "presets": {
+    "reeds": {},
+    "wheat": {
+     "type": "wheat",
+     "height": 900,
+     "stems": 40
+    },
+    "cattail": {
+     "type": "cattail"
+    },
+    "strip": {
+     "length": 3000,
+     "stems": 60,
+     "leaves": 2
+    }
+   }
+  },
+  {
    "id": "rock",
    "zh": "景石",
    "en": "landscape rock",
@@ -5211,6 +10373,402 @@
     },
     "smooth": {
      "rough": 10
+    }
+   }
+  },
+  {
+   "id": "rocket",
+   "zh": "火箭",
+   "en": "rocket",
+   "category": "props",
+   "tags": [
+    "火箭",
+    "航天",
+    "太空",
+    "科普",
+    "导弹",
+    "发射",
+    "rocket",
+    "space"
+   ],
+   "mount": "floor",
+   "locked": "Generic staged form, not a scale model of a real vehicle.",
+   "params": {
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 4000,
+     "min": 300,
+     "max": 15000,
+     "zh": "高",
+     "en": "height"
+    },
+    "stages": {
+     "type": "integer",
+     "default": 2,
+     "min": 1,
+     "max": 4,
+     "zh": "级数",
+     "en": "stages"
+    },
+    "boosters": {
+     "type": "integer",
+     "default": 4,
+     "min": 0,
+     "max": 6,
+     "zh": "助推器数",
+     "en": "boosters"
+    },
+    "fins": {
+     "type": "integer",
+     "default": 4,
+     "min": 0,
+     "max": 6,
+     "zh": "尾翼数",
+     "en": "fins"
+    },
+    "stand": {
+     "type": "boolean",
+     "default": true,
+     "zh": "展台",
+     "en": "stand"
+    },
+    "material": {
+     "type": "material",
+     "default": "white",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "boosters": {},
+    "classic": {
+     "boosters": 0,
+     "fins": 3,
+     "stages": 1
+    },
+    "tall": {
+     "stages": 3,
+     "height": 9000
+    },
+    "model": {
+     "height": 600
+    }
+   }
+  },
+  {
+   "id": "rollup-banner",
+   "zh": "易拉宝",
+   "en": "roll-up banner",
+   "category": "signage",
+   "tags": [
+    "易拉宝",
+    "展架",
+    "海报架",
+    "X展架",
+    "展会",
+    "banner",
+    "roll-up"
+   ],
+   "mount": "floor",
+   "locked": "Print area equals width by height.",
+   "params": {
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 800,
+     "min": 400,
+     "max": 2000,
+     "zh": "画面宽",
+     "en": "print width"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 2000,
+     "min": 800,
+     "max": 3000,
+     "zh": "画面高",
+     "en": "print height"
+    },
+    "type": {
+     "type": "choice",
+     "default": "rollup",
+     "options": [
+      "rollup",
+      "x-stand",
+      "frame"
+     ],
+     "zh": "形式",
+     "en": "type"
+    },
+    "double": {
+     "type": "boolean",
+     "default": false,
+     "zh": "双面",
+     "en": "double sided"
+    },
+    "material": {
+     "type": "material",
+     "default": "paper",
+     "zh": "画面",
+     "en": "print"
+    }
+   },
+   "presets": {
+    "rollup": {},
+    "x-stand": {
+     "type": "x-stand",
+     "height": 1800
+    },
+    "frame": {
+     "type": "frame",
+     "width": 1000
+    },
+    "double": {
+     "double": true
+    }
+   }
+  },
+  {
+   "id": "sand-table",
+   "zh": "沙盘",
+   "en": "model table",
+   "category": "display",
+   "tags": [
+    "沙盘",
+    "模型台",
+    "城市模型",
+    "地形",
+    "数字沙盘",
+    "规划馆",
+    "sand table",
+    "model"
+   ],
+   "mount": "floor",
+   "locked": "Blocks or terrain come from the seed.",
+   "params": {
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 4000,
+     "min": 1000,
+     "max": 12000,
+     "zh": "长",
+     "en": "length"
+    },
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 2500,
+     "min": 800,
+     "max": 9000,
+     "zh": "宽",
+     "en": "width"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 700,
+     "min": 250,
+     "max": 1100,
+     "zh": "台高",
+     "en": "table height"
+    },
+    "content": {
+     "type": "choice",
+     "default": "city",
+     "options": [
+      "city",
+      "terrain",
+      "blank"
+     ],
+     "zh": "内容",
+     "en": "content"
+    },
+    "glass": {
+     "type": "length",
+     "unit": "mm",
+     "default": 0,
+     "min": 0,
+     "max": 900,
+     "zh": "玻璃围挡高，0 为无",
+     "en": "glass guard height"
+    },
+    "seed": {
+     "type": "integer",
+     "default": 1,
+     "min": 0,
+     "max": 9999,
+     "zh": "随机种子",
+     "en": "random seed"
+    },
+    "material": {
+     "type": "material",
+     "default": "dark",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "city": {},
+    "terrain": {
+     "content": "terrain"
+    },
+    "guarded": {
+     "glass": 300,
+     "length": 6000,
+     "width": 4000
+    },
+    "blank": {
+     "content": "blank"
+    }
+   }
+  },
+  {
+   "id": "satellite",
+   "zh": "卫星",
+   "en": "satellite",
+   "category": "props",
+   "tags": [
+    "卫星",
+    "航天",
+    "太空",
+    "科技",
+    "科普",
+    "satellite",
+    "space"
+   ],
+   "mount": "floor",
+   "locked": "Generic form; panels mirror each other.",
+   "params": {
+    "size": {
+     "type": "length",
+     "unit": "mm",
+     "default": 800,
+     "min": 200,
+     "max": 3000,
+     "zh": "星体边长",
+     "en": "body size"
+    },
+    "panels": {
+     "type": "integer",
+     "default": 3,
+     "min": 1,
+     "max": 6,
+     "zh": "单侧帆板数",
+     "en": "panels per side"
+    },
+    "dish": {
+     "type": "boolean",
+     "default": true,
+     "zh": "天线",
+     "en": "dish antenna"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1600,
+     "min": 0,
+     "max": 6000,
+     "zh": "离地高",
+     "en": "centre height"
+    },
+    "stand": {
+     "type": "boolean",
+     "default": true,
+     "zh": "支架",
+     "en": "stand"
+    }
+   },
+   "presets": {
+    "display": {},
+    "small": {
+     "size": 300,
+     "height": 700,
+     "panels": 2
+    },
+    "long": {
+     "panels": 5
+    },
+    "no-dish": {
+     "dish": false
+    }
+   }
+  },
+  {
+   "id": "sculpture-abstract",
+   "zh": "抽象雕塑",
+   "en": "abstract sculpture",
+   "category": "props",
+   "tags": [
+    "雕塑",
+    "抽象",
+    "摆件",
+    "户外雕塑",
+    "艺术装置",
+    "小品",
+    "sculpture",
+    "art"
+   ],
+   "mount": "floor",
+   "locked": "Original generated forms.",
+   "params": {
+    "form": {
+     "type": "choice",
+     "default": "ring",
+     "options": [
+      "ring",
+      "twist",
+      "stack",
+      "knot"
+     ],
+     "zh": "造型",
+     "en": "form"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 2000,
+     "min": 200,
+     "max": 8000,
+     "zh": "高",
+     "en": "height"
+    },
+    "steps": {
+     "type": "integer",
+     "default": 12,
+     "min": 3,
+     "max": 40,
+     "zh": "段数",
+     "en": "steps"
+    },
+    "base": {
+     "type": "boolean",
+     "default": true,
+     "zh": "底座",
+     "en": "base"
+    },
+    "material": {
+     "type": "material",
+     "default": "white",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "ring": {},
+    "twist": {
+     "form": "twist"
+    },
+    "stones": {
+     "form": "stack",
+     "steps": 6,
+     "material": "stone"
+    },
+    "knot": {
+     "form": "knot",
+     "material": "brass"
     }
    }
   },
@@ -6420,6 +11978,177 @@
    }
   },
   {
+   "id": "spiral-stair",
+   "zh": "旋转楼梯",
+   "en": "spiral stair",
+   "category": "structure",
+   "tags": [
+    "旋转楼梯",
+    "螺旋楼梯",
+    "楼梯",
+    "阁楼",
+    "spiral stair",
+    "staircase"
+   ],
+   "mount": "floor",
+   "locked": "Equal risers; rail follows the treads.",
+   "params": {
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 3000,
+     "min": 600,
+     "max": 6000,
+     "zh": "总高",
+     "en": "total rise"
+    },
+    "diameter": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1800,
+     "min": 1200,
+     "max": 4000,
+     "zh": "直径",
+     "en": "diameter"
+    },
+    "turn": {
+     "type": "integer",
+     "default": 360,
+     "min": 90,
+     "max": 720,
+     "zh": "旋转角度",
+     "en": "turn in degrees"
+    },
+    "max_riser": {
+     "type": "length",
+     "unit": "mm",
+     "default": 200,
+     "min": 140,
+     "max": 240,
+     "zh": "踏步高上限",
+     "en": "maximum riser"
+    },
+    "rail": {
+     "type": "boolean",
+     "default": true,
+     "zh": "栏杆",
+     "en": "rail"
+    },
+    "clockwise": {
+     "type": "boolean",
+     "default": true,
+     "zh": "顺时针上行",
+     "en": "clockwise going up"
+    },
+    "material": {
+     "type": "material",
+     "default": "metal_black",
+     "zh": "材质",
+     "en": "material"
+    },
+    "tread": {
+     "type": "material",
+     "default": "wood",
+     "zh": "踏板",
+     "en": "treads"
+    }
+   },
+   "presets": {
+    "full": {},
+    "quarter": {
+     "turn": 180,
+     "height": 2000
+    },
+    "wide": {
+     "diameter": 2800,
+     "turn": 300
+    },
+    "no-rail": {
+     "rail": false
+    }
+   }
+  },
+  {
+   "id": "stage-light",
+   "zh": "舞台灯",
+   "en": "stage light",
+   "category": "lighting",
+   "tags": [
+    "舞台灯",
+    "聚光灯",
+    "摄影灯",
+    "影视灯",
+    "电影灯",
+    "摇头灯",
+    "stage light",
+    "spotlight"
+   ],
+   "mount": "floor",
+   "locked": "Lamp head aims with the tilt; barn doors follow the lens.",
+   "params": {
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1800,
+     "min": 500,
+     "max": 4000,
+     "zh": "灯高",
+     "en": "lamp height"
+    },
+    "diameter": {
+     "type": "length",
+     "unit": "mm",
+     "default": 260,
+     "min": 100,
+     "max": 800,
+     "zh": "灯径",
+     "en": "lamp diameter"
+    },
+    "tilt": {
+     "type": "integer",
+     "default": 15,
+     "min": -45,
+     "max": 90,
+     "zh": "俯角（度）",
+     "en": "downward tilt"
+    },
+    "doors": {
+     "type": "boolean",
+     "default": true,
+     "zh": "遮光板",
+     "en": "barn doors"
+    },
+    "stand": {
+     "type": "choice",
+     "default": "tripod",
+     "options": [
+      "tripod",
+      "floor"
+     ],
+     "zh": "支架",
+     "en": "stand"
+    },
+    "material": {
+     "type": "material",
+     "default": "metal_black",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "film": {},
+    "floor": {
+     "stand": "floor",
+     "height": 500,
+     "tilt": -30
+    },
+    "plain": {
+     "doors": false,
+     "tilt": 30
+    }
+   }
+  },
+  {
    "id": "stairs",
    "zh": "台阶 / 楼梯",
    "en": "steps",
@@ -6621,6 +12350,735 @@
    }
   },
   {
+   "id": "steam-train",
+   "zh": "蒸汽火车头",
+   "en": "steam locomotive",
+   "category": "vehicle",
+   "tags": [
+    "蒸汽火车",
+    "火车头",
+    "工业革命",
+    "铁路",
+    "工业遗产",
+    "locomotive",
+    "train"
+   ],
+   "mount": "floor",
+   "locked": "Generic engine, not a scale model of a real class.",
+   "params": {
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 8000,
+     "min": 1500,
+     "max": 14000,
+     "zh": "车长",
+     "en": "length"
+    },
+    "drivers": {
+     "type": "integer",
+     "default": 3,
+     "min": 2,
+     "max": 5,
+     "zh": "动轮对数",
+     "en": "driving axles"
+    },
+    "rails": {
+     "type": "boolean",
+     "default": true,
+     "zh": "轨道",
+     "en": "rails"
+    },
+    "material": {
+     "type": "material",
+     "default": "metal_black",
+     "zh": "材质",
+     "en": "material"
+    },
+    "accent": {
+     "type": "material",
+     "default": "red",
+     "zh": "轮",
+     "en": "wheels"
+    }
+   },
+   "presets": {
+    "engine": {},
+    "small": {
+     "length": 2400
+    },
+    "five": {
+     "drivers": 5,
+     "length": 11000
+    },
+    "no-rails": {
+     "rails": false
+    }
+   }
+  },
+  {
+   "id": "stele",
+   "zh": "石碑",
+   "en": "stele",
+   "category": "heritage",
+   "tags": [
+    "石碑",
+    "碑刻",
+    "碑文",
+    "文物",
+    "历史",
+    "stele",
+    "monument"
+   ],
+   "mount": "floor",
+   "locked": "Blank faces for your own text.",
+   "params": {
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 2200,
+     "min": 500,
+     "max": 5000,
+     "zh": "碑高",
+     "en": "height"
+    },
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 800,
+     "min": 250,
+     "max": 2000,
+     "zh": "碑宽",
+     "en": "width"
+    },
+    "thickness": {
+     "type": "length",
+     "unit": "mm",
+     "default": 220,
+     "min": 60,
+     "max": 600,
+     "zh": "厚",
+     "en": "thickness"
+    },
+    "top": {
+     "type": "choice",
+     "default": "round",
+     "options": [
+      "round",
+      "square",
+      "point"
+     ],
+     "zh": "碑首",
+     "en": "top shape"
+    },
+    "base": {
+     "type": "choice",
+     "default": "block",
+     "options": [
+      "block",
+      "tortoise",
+      "none"
+     ],
+     "zh": "碑座",
+     "en": "base"
+    },
+    "frame": {
+     "type": "boolean",
+     "default": true,
+     "zh": "边框",
+     "en": "raised frame"
+    },
+    "material": {
+     "type": "material",
+     "default": "stone",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "round": {},
+    "square": {
+     "top": "square"
+    },
+    "tortoise": {
+     "base": "tortoise",
+     "height": 2800
+    },
+    "slab": {
+     "base": "none",
+     "frame": false,
+     "height": 1400
+    },
+    "obelisk": {
+     "top": "point"
+    }
+   }
+  },
+  {
+   "id": "stepping-stones",
+   "zh": "汀步",
+   "en": "stepping stones",
+   "category": "outdoor",
+   "tags": [
+    "汀步",
+    "石板路",
+    "庭院",
+    "枯山水",
+    "鹅卵石",
+    "小径",
+    "stepping stones",
+    "path"
+   ],
+   "mount": "floor",
+   "locked": "Stones follow a gentle curve.",
+   "params": {
+    "stones": {
+     "type": "integer",
+     "default": 7,
+     "min": 2,
+     "max": 30,
+     "zh": "石数",
+     "en": "stones"
+    },
+    "size": {
+     "type": "length",
+     "unit": "mm",
+     "default": 420,
+     "min": 150,
+     "max": 1200,
+     "zh": "石径",
+     "en": "stone size"
+    },
+    "gap": {
+     "type": "length",
+     "unit": "mm",
+     "default": 160,
+     "min": 20,
+     "max": 600,
+     "zh": "间距",
+     "en": "gap"
+    },
+    "curve": {
+     "type": "length",
+     "unit": "mm",
+     "default": 300,
+     "min": 0,
+     "max": 2000,
+     "zh": "弯曲",
+     "en": "curve"
+    },
+    "thickness": {
+     "type": "length",
+     "unit": "mm",
+     "default": 60,
+     "min": 20,
+     "max": 300,
+     "zh": "厚",
+     "en": "thickness"
+    },
+    "shape": {
+     "type": "choice",
+     "default": "natural",
+     "options": [
+      "natural",
+      "round",
+      "slab"
+     ],
+     "zh": "石形",
+     "en": "shape"
+    },
+    "gravel": {
+     "type": "boolean",
+     "default": false,
+     "zh": "碎石底",
+     "en": "gravel bed"
+    },
+    "material": {
+     "type": "material",
+     "default": "stone",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "natural": {},
+    "slabs": {
+     "shape": "slab",
+     "size": 600
+    },
+    "gravel": {
+     "gravel": true
+    },
+    "straight": {
+     "curve": 0,
+     "shape": "round"
+    }
+   }
+  },
+  {
+   "id": "stone-arch",
+   "zh": "石拱门",
+   "en": "stone arch",
+   "category": "heritage",
+   "tags": [
+    "石拱门",
+    "门洞",
+    "城门",
+    "拱券",
+    "城墙",
+    "arch",
+    "gateway"
+   ],
+   "mount": "floor",
+   "locked": "Voussoirs are evenly divided.",
+   "params": {
+    "span": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1800,
+     "min": 600,
+     "max": 6000,
+     "zh": "净跨",
+     "en": "clear span"
+    },
+    "springing": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1500,
+     "min": 0,
+     "max": 5000,
+     "zh": "起拱高",
+     "en": "springing height"
+    },
+    "depth": {
+     "type": "length",
+     "unit": "mm",
+     "default": 600,
+     "min": 200,
+     "max": 3000,
+     "zh": "厚",
+     "en": "depth"
+    },
+    "ring": {
+     "type": "length",
+     "unit": "mm",
+     "default": 320,
+     "min": 100,
+     "max": 900,
+     "zh": "拱圈厚",
+     "en": "ring thickness"
+    },
+    "stones": {
+     "type": "integer",
+     "default": 13,
+     "min": 5,
+     "max": 31,
+     "zh": "拱石数",
+     "en": "voussoirs"
+    },
+    "wall": {
+     "type": "boolean",
+     "default": false,
+     "zh": "上部墙体",
+     "en": "wall above"
+    },
+    "material": {
+     "type": "material",
+     "default": "stone",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "free": {},
+    "city-gate": {
+     "wall": true,
+     "span": 3200,
+     "springing": 2200,
+     "depth": 2000
+    },
+    "low": {
+     "springing": 300,
+     "span": 2600
+    },
+    "doorway": {
+     "span": 1000,
+     "springing": 1700,
+     "ring": 220
+    }
+   }
+  },
+  {
+   "id": "stone-bridge",
+   "zh": "石拱桥",
+   "en": "arched bridge",
+   "category": "outdoor",
+   "tags": [
+    "石桥",
+    "拱桥",
+    "小桥",
+    "庭院",
+    "园林",
+    "水乡",
+    "bridge"
+   ],
+   "mount": "floor",
+   "locked": "Deck, arch and railings share one curve.",
+   "params": {
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 5000,
+     "min": 1500,
+     "max": 12000,
+     "zh": "长",
+     "en": "length"
+    },
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1600,
+     "min": 600,
+     "max": 5000,
+     "zh": "宽",
+     "en": "width"
+    },
+    "rise": {
+     "type": "length",
+     "unit": "mm",
+     "default": 900,
+     "min": 200,
+     "max": 3000,
+     "zh": "拱高",
+     "en": "rise"
+    },
+    "arch": {
+     "type": "boolean",
+     "default": true,
+     "zh": "桥洞",
+     "en": "arch opening"
+    },
+    "rail": {
+     "type": "boolean",
+     "default": true,
+     "zh": "栏杆",
+     "en": "railings"
+    },
+    "material": {
+     "type": "material",
+     "default": "stone",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "garden": {},
+    "wooden": {
+     "material": "red"
+    },
+    "flat": {
+     "rise": 400,
+     "arch": false
+    },
+    "no-rail": {
+     "rail": false,
+     "length": 3000
+    }
+   }
+  },
+  {
+   "id": "stone-chimes",
+   "zh": "编磬",
+   "en": "stone chimes",
+   "category": "instrument",
+   "tags": [
+    "编磬",
+    "磬",
+    "礼乐",
+    "编钟",
+    "出土文物",
+    "古代乐器",
+    "chimes"
+   ],
+   "mount": "floor",
+   "locked": "Stones shrink evenly from left to right.",
+   "params": {
+    "stones": {
+     "type": "integer",
+     "default": 8,
+     "min": 1,
+     "max": 16,
+     "zh": "每排磬数",
+     "en": "stones per row"
+    },
+    "rows": {
+     "type": "integer",
+     "default": 2,
+     "min": 1,
+     "max": 3,
+     "zh": "排数",
+     "en": "rows"
+    },
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 2600,
+     "min": 800,
+     "max": 6000,
+     "zh": "架长",
+     "en": "frame length"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1700,
+     "min": 700,
+     "max": 3000,
+     "zh": "架高",
+     "en": "frame height"
+    },
+    "material": {
+     "type": "material",
+     "default": "wood_dark",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "double": {},
+    "single": {
+     "rows": 1,
+     "height": 1100
+    },
+    "long": {
+     "stones": 12,
+     "length": 4200
+    },
+    "one": {
+     "stones": 1,
+     "rows": 1,
+     "length": 900,
+     "height": 1100
+    }
+   }
+  },
+  {
+   "id": "stone-lantern",
+   "zh": "石灯笼",
+   "en": "stone lantern",
+   "category": "heritage",
+   "tags": [
+    "石灯",
+    "石灯笼",
+    "日式",
+    "枯山水",
+    "庭院",
+    "禅意",
+    "stone lantern",
+    "garden"
+   ],
+   "mount": "floor",
+   "locked": "Parts keep their proportions.",
+   "params": {
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1500,
+     "min": 400,
+     "max": 3500,
+     "zh": "高",
+     "en": "height"
+    },
+    "sides": {
+     "type": "integer",
+     "default": 6,
+     "min": 4,
+     "max": 8,
+     "zh": "边数",
+     "en": "sides"
+    },
+    "light": {
+     "type": "boolean",
+     "default": true,
+     "zh": "灯光",
+     "en": "light"
+    },
+    "material": {
+     "type": "material",
+     "default": "stone",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "hexagonal": {},
+    "square": {
+     "sides": 4
+    },
+    "small": {
+     "height": 600
+    },
+    "dark": {
+     "light": false,
+     "sides": 8
+    }
+   }
+  },
+  {
+   "id": "stone-mill",
+   "zh": "石磨",
+   "en": "stone mill",
+   "category": "props",
+   "tags": [
+    "石磨",
+    "磨盘",
+    "磨坊",
+    "农具",
+    "碾子",
+    "豆腐",
+    "mill",
+    "millstone"
+   ],
+   "mount": "floor",
+   "locked": "Grooves are evenly spaced.",
+   "params": {
+    "diameter": {
+     "type": "length",
+     "unit": "mm",
+     "default": 600,
+     "min": 250,
+     "max": 2000,
+     "zh": "磨盘直径",
+     "en": "stone diameter"
+    },
+    "stone": {
+     "type": "length",
+     "unit": "mm",
+     "default": 140,
+     "min": 50,
+     "max": 500,
+     "zh": "单层厚",
+     "en": "stone thickness"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 600,
+     "min": 0,
+     "max": 1000,
+     "zh": "底座高",
+     "en": "base height"
+    },
+    "trough": {
+     "type": "boolean",
+     "default": true,
+     "zh": "接料盘",
+     "en": "trough"
+    },
+    "handle": {
+     "type": "boolean",
+     "default": true,
+     "zh": "推杆",
+     "en": "handle"
+    },
+    "material": {
+     "type": "material",
+     "default": "stone",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "hand": {},
+    "floor": {
+     "height": 0,
+     "trough": false
+    },
+    "large": {
+     "diameter": 1200,
+     "stone": 260,
+     "height": 650
+    }
+   }
+  },
+  {
+   "id": "stone-ring",
+   "zh": "石阵",
+   "en": "stone circle",
+   "category": "heritage",
+   "tags": [
+    "石头阵",
+    "遗迹",
+    "巨石阵",
+    "史前",
+    "仪式",
+    "stone circle",
+    "megalith"
+   ],
+   "mount": "floor",
+   "locked": "Stones are seeded, not copied from a site.",
+   "params": {
+    "diameter": {
+     "type": "length",
+     "unit": "mm",
+     "default": 6000,
+     "min": 2000,
+     "max": 20000,
+     "zh": "直径",
+     "en": "diameter"
+    },
+    "stones": {
+     "type": "integer",
+     "default": 12,
+     "min": 3,
+     "max": 40,
+     "zh": "石柱数",
+     "en": "stones"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 2400,
+     "min": 500,
+     "max": 6000,
+     "zh": "石高",
+     "en": "stone height"
+    },
+    "lintels": {
+     "type": "boolean",
+     "default": true,
+     "zh": "横石",
+     "en": "lintels"
+    },
+    "seed": {
+     "type": "integer",
+     "default": 1,
+     "min": 0,
+     "max": 9999,
+     "zh": "随机种子",
+     "en": "random seed"
+    },
+    "material": {
+     "type": "material",
+     "default": "stone",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "circle": {},
+    "standing": {
+     "lintels": false,
+     "seed": 5
+    },
+    "low": {
+     "height": 900,
+     "lintels": false,
+     "diameter": 4000
+    }
+   }
+  },
+  {
    "id": "stool-round",
    "zh": "圆凳",
    "en": "round stool",
@@ -6701,6 +13159,239 @@
     "counter": {
      "height": 650,
      "ring": true
+    }
+   }
+  },
+  {
+   "id": "street-lamp",
+   "zh": "路灯",
+   "en": "street lamp",
+   "category": "lighting",
+   "tags": [
+    "路灯",
+    "街灯",
+    "庭院灯",
+    "户外灯",
+    "广场",
+    "老街",
+    "street lamp",
+    "lantern"
+   ],
+   "mount": "floor",
+   "locked": "Arm count and lantern style are independent.",
+   "params": {
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 3600,
+     "min": 800,
+     "max": 9000,
+     "zh": "高",
+     "en": "height"
+    },
+    "arms": {
+     "type": "integer",
+     "default": 2,
+     "min": 1,
+     "max": 4,
+     "zh": "灯臂数",
+     "en": "arms"
+    },
+    "style": {
+     "type": "choice",
+     "default": "lantern",
+     "options": [
+      "lantern",
+      "globe",
+      "modern"
+     ],
+     "zh": "样式",
+     "en": "style"
+    },
+    "material": {
+     "type": "material",
+     "default": "metal_black",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "lantern": {},
+    "single": {
+     "arms": 1
+    },
+    "globe": {
+     "style": "globe",
+     "arms": 3
+    },
+    "modern": {
+     "style": "modern",
+     "arms": 1,
+     "height": 5000
+    }
+   }
+  },
+  {
+   "id": "string-lights",
+   "zh": "串灯",
+   "en": "string lights",
+   "category": "lighting",
+   "tags": [
+    "串灯",
+    "灯串",
+    "氛围",
+    "集市",
+    "露营",
+    "节日",
+    "户外",
+    "string lights",
+    "festoon"
+   ],
+   "mount": "ceiling",
+   "locked": "Cable sags as a parabola; bulbs are evenly spaced.",
+   "params": {
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 5000,
+     "min": 800,
+     "max": 12000,
+     "zh": "跨度",
+     "en": "span"
+    },
+    "bulbs": {
+     "type": "integer",
+     "default": 12,
+     "min": 2,
+     "max": 60,
+     "zh": "灯泡数",
+     "en": "bulbs"
+    },
+    "sag": {
+     "type": "length",
+     "unit": "mm",
+     "default": 400,
+     "min": 0,
+     "max": 2500,
+     "zh": "下垂",
+     "en": "sag"
+    },
+    "bulb": {
+     "type": "length",
+     "unit": "mm",
+     "default": 95,
+     "min": 25,
+     "max": 250,
+     "zh": "灯泡直径",
+     "en": "bulb diameter"
+    },
+    "rows": {
+     "type": "integer",
+     "default": 1,
+     "min": 1,
+     "max": 8,
+     "zh": "排数",
+     "en": "rows"
+    },
+    "spacing": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1000,
+     "min": 200,
+     "max": 3000,
+     "zh": "排距",
+     "en": "row spacing"
+    }
+   },
+   "presets": {
+    "single": {},
+    "canopy": {
+     "rows": 4
+    },
+    "tight": {
+     "sag": 80,
+     "bulbs": 24
+    }
+   }
+  },
+  {
+   "id": "suitcase",
+   "zh": "皮箱",
+   "en": "vintage suitcase",
+   "category": "props",
+   "tags": [
+    "皮箱",
+    "行李箱",
+    "复古",
+    "旅行",
+    "民国",
+    "箱子",
+    "suitcase",
+    "luggage"
+   ],
+   "mount": "floor",
+   "locked": "Corners, straps and lock follow the case.",
+   "params": {
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 650,
+     "min": 200,
+     "max": 1500,
+     "zh": "宽",
+     "en": "width"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 450,
+     "min": 150,
+     "max": 1000,
+     "zh": "高",
+     "en": "height"
+    },
+    "depth": {
+     "type": "length",
+     "unit": "mm",
+     "default": 200,
+     "min": 80,
+     "max": 600,
+     "zh": "厚",
+     "en": "depth"
+    },
+    "stack": {
+     "type": "integer",
+     "default": 1,
+     "min": 1,
+     "max": 5,
+     "zh": "叠放数",
+     "en": "stacked cases"
+    },
+    "straps": {
+     "type": "boolean",
+     "default": true,
+     "zh": "皮带",
+     "en": "straps"
+    },
+    "material": {
+     "type": "material",
+     "default": "leather",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "upright": {},
+    "stack": {
+     "stack": 3
+    },
+    "trunk": {
+     "width": 900,
+     "height": 520,
+     "depth": 480
+    },
+    "plain": {
+     "straps": false
     }
    }
   },
@@ -6921,6 +13612,340 @@
    }
   },
   {
+   "id": "tea-room",
+   "zh": "茶席",
+   "en": "tea table set",
+   "category": "set",
+   "tags": [
+    "茶室",
+    "茶席",
+    "茶桌",
+    "禅意",
+    "侘寂",
+    "新中式",
+    "会客",
+    "tea room"
+   ],
+   "mount": "floor",
+   "locked": "Table, seats and tea ware scale together.",
+   "params": {
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1800,
+     "min": 1200,
+     "max": 3600,
+     "zh": "桌长",
+     "en": "table length"
+    },
+    "seats": {
+     "type": "integer",
+     "default": 4,
+     "min": 1,
+     "max": 8,
+     "zh": "座位数",
+     "en": "seats"
+    },
+    "low": {
+     "type": "boolean",
+     "default": false,
+     "zh": "榻榻米低席",
+     "en": "low seating"
+    },
+    "ware": {
+     "type": "boolean",
+     "default": true,
+     "zh": "茶具",
+     "en": "tea ware"
+    },
+    "branch": {
+     "type": "boolean",
+     "default": true,
+     "zh": "插花",
+     "en": "vase"
+    },
+    "material": {
+     "type": "material",
+     "default": "wood_dark",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "set": {},
+    "low": {
+     "low": true
+    },
+    "long": {
+     "length": 3200,
+     "seats": 6
+    },
+    "bare": {
+     "ware": false,
+     "branch": false
+    }
+   }
+  },
+  {
+   "id": "teapot",
+   "zh": "茶壶",
+   "en": "teapot",
+   "category": "props",
+   "tags": [
+    "茶壶",
+    "紫砂",
+    "茶具",
+    "茶",
+    "陶瓷",
+    "teapot"
+   ],
+   "mount": "surface",
+   "locked": "Spout tip is level with the rim.",
+   "params": {
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 150,
+     "min": 60,
+     "max": 1200,
+     "zh": "壶身直径",
+     "en": "body diameter"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 100,
+     "min": 40,
+     "max": 900,
+     "zh": "壶身高",
+     "en": "body height"
+    },
+    "handle": {
+     "type": "choice",
+     "default": "side",
+     "options": [
+      "side",
+      "top"
+     ],
+     "zh": "壶把：侧把、提梁",
+     "en": "handle: side or overhead"
+    },
+    "cups": {
+     "type": "integer",
+     "default": 0,
+     "min": 0,
+     "max": 8,
+     "zh": "茶杯数",
+     "en": "cups"
+    },
+    "tray": {
+     "type": "boolean",
+     "default": false,
+     "zh": "茶盘",
+     "en": "tray"
+    },
+    "material": {
+     "type": "material",
+     "default": "ceramic",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "side": {},
+    "overhead": {
+     "handle": "top",
+     "height": 120
+    },
+    "set": {
+     "cups": 4,
+     "tray": true
+    },
+    "giant": {
+     "width": 900,
+     "height": 650
+    }
+   }
+  },
+  {
+   "id": "tent",
+   "zh": "帐篷",
+   "en": "tent",
+   "category": "outdoor",
+   "tags": [
+    "帐篷",
+    "露营",
+    "户外",
+    "天幕",
+    "探险",
+    "考察",
+    "tent",
+    "camping"
+   ],
+   "mount": "floor",
+   "locked": "Fabric is one closed skin.",
+   "params": {
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 2200,
+     "min": 800,
+     "max": 6000,
+     "zh": "宽",
+     "en": "width"
+    },
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 2800,
+     "min": 800,
+     "max": 9000,
+     "zh": "长",
+     "en": "length"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1800,
+     "min": 600,
+     "max": 4500,
+     "zh": "高",
+     "en": "height"
+    },
+    "type": {
+     "type": "choice",
+     "default": "ridge",
+     "options": [
+      "ridge",
+      "dome",
+      "bell"
+     ],
+     "zh": "形式",
+     "en": "type"
+    },
+    "open": {
+     "type": "boolean",
+     "default": true,
+     "zh": "门帘打开",
+     "en": "open door"
+    },
+    "material": {
+     "type": "material",
+     "default": "fabric_warm",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "ridge": {},
+    "dome": {
+     "type": "dome",
+     "height": 1300,
+     "material": "#d9772b"
+    },
+    "bell": {
+     "type": "bell",
+     "width": 4000,
+     "height": 2700,
+     "material": "paper"
+    },
+    "expedition": {
+     "length": 5000,
+     "height": 2400,
+     "width": 3200
+    }
+   }
+  },
+  {
+   "id": "thatched-hut",
+   "zh": "茅草屋",
+   "en": "thatched hut",
+   "category": "heritage",
+   "tags": [
+    "茅草屋",
+    "原始人",
+    "史前",
+    "考古",
+    "聚落",
+    "窝棚",
+    "hut",
+    "neolithic"
+   ],
+   "mount": "floor",
+   "locked": "Round plan; a schematic reconstruction, not a dated find.",
+   "params": {
+    "diameter": {
+     "type": "length",
+     "unit": "mm",
+     "default": 4000,
+     "min": 1800,
+     "max": 9000,
+     "zh": "直径",
+     "en": "diameter"
+    },
+    "wall": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1300,
+     "min": 300,
+     "max": 2500,
+     "zh": "墙高",
+     "en": "wall height"
+    },
+    "roof": {
+     "type": "length",
+     "unit": "mm",
+     "default": 2400,
+     "min": 800,
+     "max": 5000,
+     "zh": "屋顶高",
+     "en": "roof height"
+    },
+    "layers": {
+     "type": "integer",
+     "default": 4,
+     "min": 1,
+     "max": 9,
+     "zh": "草层数",
+     "en": "thatch layers"
+    },
+    "door": {
+     "type": "length",
+     "unit": "mm",
+     "default": 900,
+     "min": 500,
+     "max": 1600,
+     "zh": "门宽",
+     "en": "door width"
+    },
+    "cutaway": {
+     "type": "boolean",
+     "default": false,
+     "zh": "剖开展示",
+     "en": "cutaway"
+    },
+    "material": {
+     "type": "material",
+     "default": "bamboo",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "round": {},
+    "cutaway": {
+     "cutaway": true
+    },
+    "low": {
+     "wall": 500,
+     "roof": 2600
+    },
+    "layered": {
+     "layers": 7
+    }
+   }
+  },
+  {
    "id": "tile-roof",
    "zh": "瓦屋顶",
    "en": "tiled roof",
@@ -7014,6 +14039,118 @@
     "wall-coping": {
      "span": 600,
      "tile": 160
+    }
+   }
+  },
+  {
+   "id": "timber-gate",
+   "zh": "中式大门",
+   "en": "timber gatehouse",
+   "category": "heritage",
+   "tags": [
+    "中式大门",
+    "门头",
+    "门楼",
+    "垂花门",
+    "苏式",
+    "徽派",
+    "寺庙山门",
+    "gatehouse",
+    "chinese gate"
+   ],
+   "mount": "floor",
+   "locked": "Doors, studs and roof follow the opening. Not a survey of a real gate.",
+   "params": {
+    "opening": {
+     "type": "length",
+     "unit": "mm",
+     "default": 2400,
+     "min": 1200,
+     "max": 6000,
+     "zh": "门洞宽",
+     "en": "opening width"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 3000,
+     "min": 2200,
+     "max": 6000,
+     "zh": "檐柱高",
+     "en": "column height"
+    },
+    "depth": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1600,
+     "min": 600,
+     "max": 4000,
+     "zh": "进深",
+     "en": "depth"
+    },
+    "walls": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1200,
+     "min": 0,
+     "max": 6000,
+     "zh": "两侧墙长",
+     "en": "side wall length"
+    },
+    "studs": {
+     "type": "integer",
+     "default": 5,
+     "min": 0,
+     "max": 9,
+     "zh": "门钉路数",
+     "en": "door stud rows"
+    },
+    "drums": {
+     "type": "boolean",
+     "default": true,
+     "zh": "门枕石",
+     "en": "drum stones"
+    },
+    "open": {
+     "type": "integer",
+     "default": 0,
+     "min": 0,
+     "max": 90,
+     "zh": "开启角（度）",
+     "en": "door angle in degrees"
+    },
+    "wall": {
+     "type": "material",
+     "default": "white",
+     "zh": "墙",
+     "en": "wall"
+    },
+    "material": {
+     "type": "material",
+     "default": "wood_dark",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "courtyard": {},
+    "village": {
+     "walls": 600,
+     "studs": 0,
+     "wall": "grey"
+    },
+    "grand": {
+     "opening": 3600,
+     "height": 4200,
+     "depth": 2600,
+     "studs": 9,
+     "material": "red"
+    },
+    "open": {
+     "open": 80
+    },
+    "pavilion-gate": {
+     "walls": 0
     }
    }
   },
@@ -7269,6 +14406,310 @@
    }
   },
   {
+   "id": "traffic-light",
+   "zh": "红绿灯",
+   "en": "traffic light",
+   "category": "outdoor",
+   "tags": [
+    "红绿灯",
+    "信号灯",
+    "交通",
+    "街道",
+    "安全教育",
+    "traffic light",
+    "signal"
+   ],
+   "mount": "floor",
+   "locked": "Three lamps on one or more heads.",
+   "params": {
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 3000,
+     "min": 600,
+     "max": 6000,
+     "zh": "总高",
+     "en": "height"
+    },
+    "heads": {
+     "type": "integer",
+     "default": 1,
+     "min": 1,
+     "max": 4,
+     "zh": "灯组数",
+     "en": "heads"
+    },
+    "diameter": {
+     "type": "length",
+     "unit": "mm",
+     "default": 220,
+     "min": 60,
+     "max": 400,
+     "zh": "灯径",
+     "en": "lamp diameter"
+    },
+    "pedestrian": {
+     "type": "boolean",
+     "default": false,
+     "zh": "行人灯",
+     "en": "pedestrian signal"
+    },
+    "material": {
+     "type": "material",
+     "default": "metal_black",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "single": {},
+    "cross": {
+     "heads": 4
+    },
+    "pedestrian": {
+     "pedestrian": true
+    },
+    "model": {
+     "height": 700,
+     "diameter": 70
+    }
+   }
+  },
+  {
+   "id": "tram",
+   "zh": "老式电车",
+   "en": "vintage tram",
+   "category": "vehicle",
+   "tags": [
+    "电车",
+    "有轨电车",
+    "老上海",
+    "民国",
+    "街景",
+    "铛铛车",
+    "tram",
+    "streetcar"
+   ],
+   "mount": "floor",
+   "locked": "Generic body; window bays follow the length.",
+   "params": {
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 8000,
+     "min": 2500,
+     "max": 15000,
+     "zh": "车长",
+     "en": "length"
+    },
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 2200,
+     "min": 900,
+     "max": 3000,
+     "zh": "车宽",
+     "en": "width"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 3200,
+     "min": 1200,
+     "max": 4000,
+     "zh": "车高",
+     "en": "height"
+    },
+    "windows": {
+     "type": "integer",
+     "default": 6,
+     "min": 2,
+     "max": 14,
+     "zh": "侧窗数",
+     "en": "side windows"
+    },
+    "rails": {
+     "type": "boolean",
+     "default": true,
+     "zh": "轨道",
+     "en": "rails"
+    },
+    "material": {
+     "type": "material",
+     "default": "#2f5d50",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "street": {},
+    "short": {
+     "length": 5000,
+     "windows": 4
+    },
+    "photo-prop": {
+     "length": 3500,
+     "width": 1200,
+     "height": 2300,
+     "windows": 3,
+     "rails": false
+    },
+    "red": {
+     "material": "red"
+    }
+   }
+  },
+  {
+   "id": "tree",
+   "zh": "树",
+   "en": "tree",
+   "category": "plant",
+   "tags": [
+    "树",
+    "乔木",
+    "行道树",
+    "绿植",
+    "景观",
+    "庭院",
+    "枯树",
+    "tree"
+   ],
+   "mount": "floor",
+   "locked": "Branching comes from the seed; faceted crown.",
+   "params": {
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 5000,
+     "min": 800,
+     "max": 15000,
+     "zh": "高",
+     "en": "height"
+    },
+    "spread": {
+     "type": "length",
+     "unit": "mm",
+     "default": 3200,
+     "min": 300,
+     "max": 10000,
+     "zh": "冠幅",
+     "en": "crown spread"
+    },
+    "type": {
+     "type": "choice",
+     "default": "broadleaf",
+     "options": [
+      "broadleaf",
+      "conifer",
+      "bare",
+      "columnar"
+     ],
+     "zh": "树形",
+     "en": "type"
+    },
+    "branches_": {
+     "type": "integer",
+     "default": 3,
+     "min": 1,
+     "max": 4,
+     "zh": "分枝级数",
+     "en": "branching levels"
+    },
+    "seed": {
+     "type": "integer",
+     "default": 1,
+     "min": 0,
+     "max": 9999,
+     "zh": "随机种子",
+     "en": "random seed"
+    },
+    "material": {
+     "type": "material",
+     "default": "leaf",
+     "zh": "树冠",
+     "en": "crown"
+    }
+   },
+   "presets": {
+    "broadleaf": {},
+    "conifer": {
+     "type": "conifer",
+     "spread": 2400
+    },
+    "bare": {
+     "type": "bare"
+    },
+    "columnar": {
+     "type": "columnar",
+     "spread": 1400
+    },
+    "autumn": {
+     "material": "#c9772b",
+     "seed": 8
+    }
+   }
+  },
+  {
+   "id": "tripod",
+   "zh": "三脚架",
+   "en": "tripod",
+   "category": "props",
+   "tags": [
+    "三脚架",
+    "相机架",
+    "摄影",
+    "支架",
+    "tripod"
+   ],
+   "mount": "floor",
+   "locked": "Three equal legs; head plate stays level.",
+   "params": {
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1400,
+     "min": 300,
+     "max": 2200,
+     "zh": "高",
+     "en": "height"
+    },
+    "spread": {
+     "type": "length",
+     "unit": "mm",
+     "default": 900,
+     "min": 200,
+     "max": 1600,
+     "zh": "脚距直径",
+     "en": "foot circle"
+    },
+    "camera": {
+     "type": "boolean",
+     "default": true,
+     "zh": "带相机",
+     "en": "with camera"
+    },
+    "material": {
+     "type": "material",
+     "default": "metal_black",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "camera": {},
+    "bare": {
+     "camera": false
+    },
+    "low": {
+     "height": 600,
+     "spread": 700
+    },
+    "wood": {
+     "material": "wood"
+    }
+   }
+  },
+  {
    "id": "truss",
    "zh": "桁架",
    "en": "box truss",
@@ -7437,6 +14878,198 @@
     },
     "high": {
      "wing": 1600
+    }
+   }
+  },
+  {
+   "id": "turntable",
+   "zh": "旋转展台",
+   "en": "rotating platform",
+   "category": "display",
+   "tags": [
+    "旋转展台",
+    "转盘",
+    "汽车展台",
+    "地台",
+    "产品发布",
+    "turntable",
+    "podium",
+    "stage"
+   ],
+   "mount": "floor",
+   "locked": "Disc sits on a fixed base with one light line.",
+   "params": {
+    "diameter": {
+     "type": "length",
+     "unit": "mm",
+     "default": 3000,
+     "min": 400,
+     "max": 9000,
+     "zh": "直径",
+     "en": "diameter"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 250,
+     "min": 80,
+     "max": 900,
+     "zh": "高",
+     "en": "height"
+    },
+    "steps": {
+     "type": "integer",
+     "default": 1,
+     "min": 0,
+     "max": 4,
+     "zh": "踏步圈数",
+     "en": "step rings"
+    },
+    "light": {
+     "type": "boolean",
+     "default": true,
+     "zh": "灯带",
+     "en": "light line"
+    },
+    "backdrop": {
+     "type": "boolean",
+     "default": false,
+     "zh": "弧形背板",
+     "en": "curved backdrop"
+    },
+    "material": {
+     "type": "material",
+     "default": "white",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "car": {
+     "diameter": 5000
+    },
+    "product": {
+     "diameter": 900,
+     "height": 850,
+     "steps": 0
+    },
+    "stage": {
+     "steps": 3,
+     "height": 450
+    },
+    "backdrop": {
+     "backdrop": true
+    }
+   }
+  },
+  {
+   "id": "vase",
+   "zh": "花瓶",
+   "en": "vase with branches",
+   "category": "props",
+   "tags": [
+    "花瓶",
+    "插花",
+    "花艺",
+    "枯枝",
+    "瓷器",
+    "摆件",
+    "vase",
+    "ikebana"
+   ],
+   "mount": "surface",
+   "locked": "Profile family with one wall thickness.",
+   "params": {
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 320,
+     "min": 60,
+     "max": 2500,
+     "zh": "瓶高",
+     "en": "vase height"
+    },
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 180,
+     "min": 40,
+     "max": 1500,
+     "zh": "最大直径",
+     "en": "widest diameter"
+    },
+    "shape": {
+     "type": "choice",
+     "default": "bottle",
+     "options": [
+      "bottle",
+      "meiping",
+      "cylinder",
+      "bowl",
+      "gourd"
+     ],
+     "zh": "瓶形",
+     "en": "profile"
+    },
+    "branches": {
+     "type": "integer",
+     "default": 3,
+     "min": 0,
+     "max": 9,
+     "zh": "枝数",
+     "en": "branches"
+    },
+    "branch_height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 700,
+     "min": 100,
+     "max": 3000,
+     "zh": "枝高",
+     "en": "branch height"
+    },
+    "seed": {
+     "type": "integer",
+     "default": 1,
+     "min": 0,
+     "max": 9999,
+     "zh": "随机种子",
+     "en": "random seed"
+    },
+    "material": {
+     "type": "material",
+     "default": "white",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "bottle": {},
+    "meiping": {
+     "shape": "meiping",
+     "branches": 1
+    },
+    "cylinder": {
+     "shape": "cylinder",
+     "width": 130,
+     "branches": 5
+    },
+    "bowl": {
+     "shape": "bowl",
+     "height": 140,
+     "width": 300,
+     "branches": 2
+    },
+    "gourd": {
+     "shape": "gourd",
+     "branches": 0,
+     "material": "ceramic"
+    },
+    "floor-vase": {
+     "height": 1100,
+     "width": 420,
+     "shape": "meiping",
+     "branch_height": 1400
     }
    }
   },
@@ -7613,6 +15246,463 @@
     "curved": {
      "columns": 12,
      "arc": 90
+    }
+   }
+  },
+  {
+   "id": "vr-headset",
+   "zh": "VR 头显",
+   "en": "VR headset",
+   "category": "media",
+   "tags": [
+    "VR",
+    "眼镜",
+    "头显",
+    "虚拟现实",
+    "增强现实",
+    "互动",
+    "headset",
+    "goggles"
+   ],
+   "mount": "surface",
+   "locked": "Generic visor with no brand; optional display head.",
+   "params": {
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 190,
+     "min": 120,
+     "max": 800,
+     "zh": "宽",
+     "en": "width"
+    },
+    "strap": {
+     "type": "boolean",
+     "default": true,
+     "zh": "头带",
+     "en": "strap"
+    },
+    "controllers": {
+     "type": "boolean",
+     "default": false,
+     "zh": "手柄",
+     "en": "controllers"
+    },
+    "stand": {
+     "type": "boolean",
+     "default": true,
+     "zh": "展示架",
+     "en": "stand"
+    },
+    "material": {
+     "type": "material",
+     "default": "white",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "stand": {},
+    "controllers": {
+     "controllers": true
+    },
+    "loose": {
+     "stand": false
+    }
+   }
+  },
+  {
+   "id": "wall-lamp",
+   "zh": "壁灯",
+   "en": "wall lamp",
+   "category": "lighting",
+   "tags": [
+    "壁灯",
+    "工业风",
+    "床头灯",
+    "过道",
+    "画灯",
+    "picture light",
+    "sconce"
+   ],
+   "mount": "wall",
+   "locked": "Mounted with its back on the wall.",
+   "params": {
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1700,
+     "min": 0,
+     "max": 6000,
+     "zh": "安装高度",
+     "en": "mounting height"
+    },
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 220,
+     "min": 80,
+     "max": 1500,
+     "zh": "灯宽",
+     "en": "lamp width"
+    },
+    "projection": {
+     "type": "length",
+     "unit": "mm",
+     "default": 200,
+     "min": 60,
+     "max": 800,
+     "zh": "挑出",
+     "en": "projection"
+    },
+    "style": {
+     "type": "choice",
+     "default": "shade",
+     "options": [
+      "shade",
+      "picture",
+      "box",
+      "cage"
+     ],
+     "zh": "样式",
+     "en": "style"
+    },
+    "material": {
+     "type": "material",
+     "default": "metal_black",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "shade": {},
+    "picture-light": {
+     "style": "picture",
+     "width": 450,
+     "material": "brass"
+    },
+    "up-down": {
+     "style": "box",
+     "width": 100,
+     "projection": 120
+    },
+    "industrial": {
+     "style": "cage"
+    }
+   }
+  },
+  {
+   "id": "washroom",
+   "zh": "洗手台与马桶",
+   "en": "washroom fittings",
+   "category": "structure",
+   "tags": [
+    "马桶",
+    "洗手盆",
+    "卫生间",
+    "洁具",
+    "洗手台",
+    "镜子",
+    "toilet",
+    "basin",
+    "washroom"
+   ],
+   "mount": "floor",
+   "locked": "Generic ceramic shapes.",
+   "params": {
+    "type": {
+     "type": "choice",
+     "default": "toilet",
+     "options": [
+      "toilet",
+      "basin",
+      "vanity"
+     ],
+     "zh": "类型",
+     "en": "type"
+    },
+    "basins": {
+     "type": "integer",
+     "default": 2,
+     "min": 1,
+     "max": 6,
+     "zh": "台盆数",
+     "en": "basins"
+    },
+    "length": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1600,
+     "min": 500,
+     "max": 5000,
+     "zh": "台长",
+     "en": "counter length"
+    },
+    "mirror": {
+     "type": "boolean",
+     "default": true,
+     "zh": "镜子",
+     "en": "mirror"
+    },
+    "material": {
+     "type": "material",
+     "default": "white",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "toilet": {
+     "type": "toilet"
+    },
+    "basin": {
+     "type": "basin"
+    },
+    "vanity": {
+     "type": "vanity"
+    },
+    "long-vanity": {
+     "type": "vanity",
+     "basins": 4,
+     "length": 3600
+    }
+   }
+  },
+  {
+   "id": "waste-bin",
+   "zh": "垃圾桶",
+   "en": "recycling bins",
+   "category": "props",
+   "tags": [
+    "垃圾桶",
+    "分类垃圾桶",
+    "果皮箱",
+    "公共设施",
+    "bin",
+    "trash",
+    "recycling"
+   ],
+   "mount": "floor",
+   "locked": "Compartments share one body.",
+   "params": {
+    "compartments": {
+     "type": "integer",
+     "default": 2,
+     "min": 1,
+     "max": 5,
+     "zh": "分类数",
+     "en": "compartments"
+    },
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 400,
+     "min": 200,
+     "max": 700,
+     "zh": "单格宽",
+     "en": "compartment width"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 1000,
+     "min": 300,
+     "max": 1400,
+     "zh": "高",
+     "en": "height"
+    },
+    "depth": {
+     "type": "length",
+     "unit": "mm",
+     "default": 400,
+     "min": 200,
+     "max": 600,
+     "zh": "深",
+     "en": "depth"
+    },
+    "type": {
+     "type": "choice",
+     "default": "station",
+     "options": [
+      "station",
+      "round"
+     ],
+     "zh": "形式",
+     "en": "type"
+    },
+    "material": {
+     "type": "material",
+     "default": "metal",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "station": {},
+    "four": {
+     "compartments": 4
+    },
+    "round": {
+     "type": "round",
+     "compartments": 1,
+     "height": 700
+    }
+   }
+  },
+  {
+   "id": "water-wheel",
+   "zh": "水车",
+   "en": "water wheel",
+   "category": "props",
+   "tags": [
+    "水车",
+    "磨坊",
+    "农具",
+    "水利",
+    "风车",
+    "乡村",
+    "water wheel"
+   ],
+   "mount": "floor",
+   "locked": "Paddles and spokes share the same axle.",
+   "params": {
+    "diameter": {
+     "type": "length",
+     "unit": "mm",
+     "default": 3000,
+     "min": 600,
+     "max": 9000,
+     "zh": "直径",
+     "en": "diameter"
+    },
+    "width": {
+     "type": "length",
+     "unit": "mm",
+     "default": 600,
+     "min": 150,
+     "max": 2000,
+     "zh": "轮宽",
+     "en": "wheel width"
+    },
+    "paddles": {
+     "type": "integer",
+     "default": 16,
+     "min": 6,
+     "max": 40,
+     "zh": "叶板数",
+     "en": "paddles"
+    },
+    "spokes": {
+     "type": "integer",
+     "default": 8,
+     "min": 4,
+     "max": 16,
+     "zh": "辐条数",
+     "en": "spokes"
+    },
+    "frame": {
+     "type": "boolean",
+     "default": true,
+     "zh": "支架",
+     "en": "frame"
+    },
+    "material": {
+     "type": "material",
+     "default": "wood_dark",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "mill": {},
+    "small": {
+     "diameter": 1000,
+     "width": 250
+    },
+    "wide": {
+     "width": 1200,
+     "paddles": 24
+    },
+    "wheel-only": {
+     "frame": false
+    }
+   }
+  },
+  {
+   "id": "windmill",
+   "zh": "风车",
+   "en": "windmill",
+   "category": "props",
+   "tags": [
+    "风车",
+    "磨坊",
+    "荷兰",
+    "乡村",
+    "农具",
+    "windmill"
+   ],
+   "mount": "floor",
+   "locked": "Four or more lattice sails.",
+   "params": {
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 6000,
+     "min": 800,
+     "max": 15000,
+     "zh": "塔高",
+     "en": "tower height"
+    },
+    "base": {
+     "type": "length",
+     "unit": "mm",
+     "default": 3000,
+     "min": 400,
+     "max": 8000,
+     "zh": "底径",
+     "en": "base diameter"
+    },
+    "sail": {
+     "type": "length",
+     "unit": "mm",
+     "default": 3200,
+     "min": 300,
+     "max": 8000,
+     "zh": "叶长",
+     "en": "sail length"
+    },
+    "sails": {
+     "type": "integer",
+     "default": 4,
+     "min": 3,
+     "max": 8,
+     "zh": "叶片数",
+     "en": "sails"
+    },
+    "angle": {
+     "type": "integer",
+     "default": 20,
+     "min": 0,
+     "max": 90,
+     "zh": "旋转角（度）",
+     "en": "rotation"
+    },
+    "material": {
+     "type": "material",
+     "default": "white",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "tower": {},
+    "small": {
+     "height": 1500,
+     "base": 750,
+     "sail": 800
+    },
+    "six": {
+     "sails": 6
     }
    }
   },
@@ -7841,6 +15931,105 @@
      "double": false,
      "chairs": false,
      "monitors": false
+    }
+   }
+  },
+  {
+   "id": "woven-basket",
+   "zh": "箩筐",
+   "en": "woven basket",
+   "category": "props",
+   "tags": [
+    "箩筐",
+    "竹筐",
+    "篮子",
+    "农具",
+    "编织",
+    "麻袋",
+    "basket",
+    "bamboo"
+   ],
+   "mount": "floor",
+   "locked": "Weave bands follow the height.",
+   "params": {
+    "diameter": {
+     "type": "length",
+     "unit": "mm",
+     "default": 450,
+     "min": 120,
+     "max": 1500,
+     "zh": "口径",
+     "en": "rim diameter"
+    },
+    "height": {
+     "type": "length",
+     "unit": "mm",
+     "default": 380,
+     "min": 80,
+     "max": 1200,
+     "zh": "高",
+     "en": "height"
+    },
+    "taper": {
+     "type": "integer",
+     "default": 78,
+     "min": 40,
+     "max": 110,
+     "zh": "底口比例百分比",
+     "en": "base as percent of rim"
+    },
+    "bands": {
+     "type": "integer",
+     "default": 9,
+     "min": 2,
+     "max": 24,
+     "zh": "编条数",
+     "en": "weave bands"
+    },
+    "staves": {
+     "type": "integer",
+     "default": 20,
+     "min": 8,
+     "max": 48,
+     "zh": "竖条数",
+     "en": "staves"
+    },
+    "handle": {
+     "type": "boolean",
+     "default": false,
+     "zh": "提梁",
+     "en": "handle"
+    },
+    "content": {
+     "type": "choice",
+     "default": "none",
+     "options": [
+      "none",
+      "grain",
+      "balls"
+     ],
+     "zh": "内容物",
+     "en": "content"
+    },
+    "material": {
+     "type": "material",
+     "default": "bamboo",
+     "zh": "材质",
+     "en": "material"
+    }
+   },
+   "presets": {
+    "empty": {},
+    "grain": {
+     "content": "grain"
+    },
+    "handle": {
+     "handle": true,
+     "diameter": 320,
+     "height": 220
+    },
+    "fruit": {
+     "content": "balls"
     }
    }
   }

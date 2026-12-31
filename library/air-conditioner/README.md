@@ -1,0 +1,22 @@
+![air conditioner](../../drawings/air-conditioner.svg)
+
+# air conditioner · 空调
+
+| | SKP | DWG | DXF | GLB |
+|---|---|---|---|---|
+| split | [skp](split.skp) | [dwg](split.dwg) | [dxf](split.dxf) | [glb](split.glb) |
+| outdoor | [skp](outdoor.skp) | [dwg](outdoor.dwg) | [dxf](outdoor.dxf) | [glb](outdoor.glb) |
+| grille | [skp](grille.skp) | [dwg](grille.dwg) | [dxf](grille.dxf) | [glb](grille.glb) |
+
+```
+python -m exkit build air-conditioner width=900 height=2200 type=split -f skp,dwg,glb
+```
+
+| parameter | default | range | |
+|---|---|---|---|
+| `width` | 900 | 600–1300 | width · 宽 |
+| `height` | 2200 | 0–5000 | height of underside · 底边高度 |
+| `type` | split | split · outdoor · cassette-panel | type · 类型 |
+| `material` | white | #rrggbb or a name | material · 材质 |
+
+Fixed: Wall unit hangs at the mounting height.

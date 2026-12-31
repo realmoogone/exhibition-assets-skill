@@ -29,7 +29,7 @@ def page(code):
          f"## {t['cad']}", "", t["cad_t"], "", "```", f"git clone --depth 1 {U}", "cd exhibition-design-assets", "python -m exkit search sofa", "python -m exkit build sofa-modular seats=4 -f glb,dxf,rb -o out", "python -m exkit ies --beam 24 --lumens 1200 -o out/spot24.ies", "```", "", f"## {t['catalog']}", ""]
     ids = sorted((m.META["category"], m.META["id"]) for m in C); cat = {}
     for c, i in ids: cat.setdefault(c, []).append(i)
-    for c in "display media signage barrier lighting ceiling partition opening heritage seating table storage soft structure outdoor props set".split():
+    for c in "display media signage barrier lighting ceiling partition opening heritage seating table storage soft structure outdoor plant instrument lab vehicle props set".split():
         o += [f"**{c}**", "", "<p>"]+[f'<a href="{root}library/{i}/"><img src="{root}drawings/thumbs/{i}.svg" width="24%" alt="{core.load(i).META["en"]} {core.load(i).META["zh"]}"></a>' for i in cat.pop(c)]+["</p>", ""]
     assert not cat, cat
     o += [f"## {t['limits']}", "", f"- {t['l1']}", f"- {t['l2']}", f"- {t['l3']}", "", f"## {t['join']}", "", f"{t['join_t']} [CONTRIBUTING.md]({root}CONTRIBUTING.md)", "", f"## {t['licence']}", "", f"{t['licence_t']} [LICENSE]({root}LICENSE)", ""]

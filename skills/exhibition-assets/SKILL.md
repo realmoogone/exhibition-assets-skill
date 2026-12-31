@@ -1,6 +1,6 @@
 ---
 name: exhibition-assets
-description: Find, resize and export ready-made 3D and CAD components for museums, exhibitions, retail and interiors (showcases, plinths, display walls, seating, tables, shelving, screens, doors, lighting, ceilings, signage, barriers, Chinese gateways, props, complete sets) as SketchUp SKP, DWG, DXF, GLB, OBJ, plus IES light files. Use when modelling or furnishing a space, or when the user asks for a component, asset, model or CAD block. 展陈设计组件库：展柜、展台、展墙、沙发、椅子、桌子、货架、窗棂、牌坊、灯具、吊顶等，可按尺寸生成 SketchUp 与 CAD 文件。
+description: Find, resize and export ready-made 3D and CAD components for museums, exhibitions, retail and interiors (showcases, plinths, display walls, seating, tables, shelving, screens, doors, lighting, ceilings, signage, barriers, Chinese gateways, pavilions and bracket sets, instruments, laboratory and industrial props, vehicles, plants, stairs and lifts, complete sets) as SketchUp SKP, DWG, DXF, GLB, OBJ, plus IES light files. Use when modelling or furnishing a space, or when the user asks for a component, asset, model or CAD block. 展陈设计组件库：展柜、展台、展墙、沙发、椅子、桌子、货架、窗棂、牌坊、亭子、斗拱、乐器、实验室、工业道具、车辆、植物、灯具、吊顶等，可按尺寸生成 SketchUp 与 CAD 文件。
 ---
 
 # Exhibition Design Assets
@@ -58,9 +58,24 @@ ExKit.params               # current values of the selected component
 
 If Python is not on the path, set `ENV['EXKIT_PYTHON']` first.
 
+## Your user's own files
+
+People often have SKP, DWG or IES files of their own. Index them once, then search them together with this library:
+
+```
+python -m exkit local scan "D:/models"          # a folder, or an Eagle library folder
+python -m exkit local search 官帽椅 --ext skp    # JSON: name, tags, path, thumb
+```
+
+```ruby
+ExKit.insert_file('D:/models/chair.skp', at: [0, 0, 0], rot: 90)
+```
+
+The index stays in `~/.exkit/local.json`. Look at `thumb` before choosing. These files have a fixed size; use a component from this library when the size has to change. Never upload them or add them to a pull request: most come from vendors and cannot be given away.
+
 ## Sets
 
-`set-dining`, `set-lounge`, `set-exhibit` and `workstation` are made of single components. Each piece stays a separate named group. For one chair only, build `chair-dining`.
+`set-dining`, `set-lounge`, `set-exhibit`, `tea-room` and `workstation` are made of single components. Each piece stays a separate named group. For one chair only, build `chair-dining`.
 
 ## Several objects in one scene
 
