@@ -2,12 +2,16 @@
 
 # lift shaft and car · 电梯
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| panorama | [skp](panorama.skp) | [dwg](panorama.dwg) | [dxf](panorama.dxf) | [glb](panorama.glb) |
-| solid | [skp](solid.skp) | [dwg](solid.dwg) | [dxf](solid.dxf) | [glb](solid.glb) |
-| front | [skp](front.skp) | [dwg](front.dwg) | [dxf](front.dxf) | [glb](front.glb) |
-| upper | [skp](upper.skp) | [dwg](upper.dwg) | [dxf](upper.dxf) | [glb](upper.glb) |
+lobby · multi-storey hall · 大堂 · 多层展厅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| panorama | [skp](panorama.skp) | [dwg](panorama.dwg) | [dxf](panorama.dxf) | [glb](panorama.glb) | 1600 × 1720 × 4500 | 784 | 32 KB |
+| solid | [skp](solid.skp) | [dwg](solid.dwg) | [dxf](solid.dxf) | [glb](solid.glb) | 1600 × 1720 × 4500 | 452 | 31 KB |
+| front | [skp](front.skp) | [dwg](front.dwg) | [dxf](front.dxf) | [glb](front.glb) | 1600 × 100 × 2800 | 206 | 17 KB |
+| upper | [skp](upper.skp) | [dwg](upper.dwg) | [dxf](upper.dxf) | [glb](upper.glb) | 1600 × 1720 × 8000 | 976 | 32 KB |
 
 ```
 python -m exkit build lift width=1600 depth=1700 height=4500 -f skp,dwg,glb

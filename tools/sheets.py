@@ -68,14 +68,14 @@ def run(a):
     q = [(s, v) for s, v in A["params"].items() if v["type"] != "material"][:9]; x = 1270; b += [text("PARAMETERS", x, 612, 15)]
     for i, (s, v) in enumerate(q):
         y = 640+i*27; g = f"{v['min']}–{v['max']}" if "min" in v else " / ".join(v["options"]) if "options" in v else "on / off"; g = g if len(g) < 24 else g[:22]+"…"; b += [text(s, x, y, 15), text(g, W-64, y, 15, WHITE, "end")]
-    b += [rule(64, 900, W-64, 900, 3), text("mm", 64, 940, 17), text("exhibition-design-assets", W-64, 940, 17, WHITE, "end")]
+    b += [rule(64, 900, W-64, 900, 3), text("mm", 64, 940, 17), text("exhibition-assets-skill", W-64, 940, 17, WHITE, "end")]
     for lab, xx, yy in (("FRONT", 780, 226), ("SIDE", 1270, 226), ("PLAN", 780, 612)): b.append(text(lab, xx, yy, 15))
     (R/f"drawings/{cid}.svg").write_bytes(svg(W, H, b, ti).encode("utf-8")); return cid, time.time()-t, len(axo)
 
 def hero(font):
     global FONT
-    FONT = font; m = core.make("set-exhibit", length=6000, frames=3); n = len(core.load_all()); b = [text("Exhibition", 64, 170, 84), text("Design Assets", 64, 262, 84), text("展陈设计 Assets 库", 64, 334, 44), rule(64, 560, 1536, 560, 3), text("SKP  DWG  DXF  GLB  IES", 64, 604, 21), text(f"{n} components", 1536, 604, 21, YELLOW, "end"), lines(view_lines(m, "AXO"), (760, 40, 776, 490), 1.5)[0]]
-    (R/"drawings/hero.svg").write_bytes(svg(1600, 640, b, "Exhibition Design Assets").encode("utf-8"))
+    FONT = font; m = core.make("set-exhibit", length=6000, frames=3); n = len(core.load_all()); b = [text("Exhibition", 64, 170, 84), text("Assets Skill", 64, 262, 84), text("展陈设计 Assets Skill", 64, 334, 44), rule(64, 560, 1536, 560, 3), text("SKP  DWG  DXF  GLB  IES", 64, 604, 21), text(f"{n} components", 1536, 604, 21, YELLOW, "end"), lines(view_lines(m, "AXO"), (760, 40, 776, 490), 1.5)[0]]
+    (R/"drawings/hero.svg").write_bytes(svg(1600, 640, b, "Exhibition Assets Skill").encode("utf-8"))
 
 if __name__ == "__main__":
     hero(sys.argv[1]); ids = sys.argv[2:] or [m.META["id"] for m in core.load_all()]; t = time.time()

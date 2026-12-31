@@ -2,12 +2,16 @@
 
 # block letters · 立体字
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| exhibition | [skp](exhibition.skp) | [dwg](exhibition.dwg) | [dxf](exhibition.dxf) | [glb](exhibition.glb) |
-| museum | [skp](museum.skp) | [dwg](museum.dwg) | [dxf](museum.dxf) | [glb](museum.glb) |
-| art | [skp](art.skp) | [dwg](art.dwg) | [dxf](art.dxf) | [glb](art.glb) |
-| open | [skp](open.skp) | [dwg](open.dwg) | [dxf](open.dxf) | [glb](open.glb) |
+lobby · corridor · outdoor · 序厅 · 走廊 · 室外
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| exhibition | [skp](exhibition.skp) | [dwg](exhibition.dwg) | [dxf](exhibition.dxf) | [glb](exhibition.glb) | 3936 × 120 × 600 | 369 | 26 KB |
+| museum | [skp](museum.skp) | [dwg](museum.dwg) | [dxf](museum.dxf) | [glb](museum.glb) | 3351 × 280 × 660 | 362 | 23 KB |
+| art | [skp](art.skp) | [dwg](art.dwg) | [dxf](art.dxf) | [glb](art.glb) | 3996 × 500 × 1800 | 174 | 17 KB |
+| open | [skp](open.skp) | [dwg](open.dwg) | [dxf](open.dxf) | [glb](open.glb) | 1812 × 120 × 600 | 48 | 9 KB |
 
 ```
 python -m exkit build letters-block text=EXHIBITION height=600 depth=120 -f skp,dwg,glb

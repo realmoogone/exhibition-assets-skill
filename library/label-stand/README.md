@@ -2,11 +2,15 @@
 
 # label stand · 说明牌
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| a3 | [skp](a3.skp) | [dwg](a3.dwg) | [dxf](a3.dxf) | [glb](a3.glb) |
-| wide | [skp](wide.skp) | [dwg](wide.dwg) | [dxf](wide.dxf) | [glb](wide.glb) |
-| upright | [skp](upright.skp) | [dwg](upright.dwg) | [dxf](upright.dxf) | [glb](upright.glb) |
+lobby · corridor · outdoor · 序厅 · 走廊 · 室外
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| a3 | [skp](a3.skp) | [dwg](a3.dwg) | [dxf](a3.dxf) | [glb](a3.glb) | 420 × 260 × 1128 | 104 | 14 KB |
+| wide | [skp](wide.skp) | [dwg](wide.dwg) | [dxf](wide.dxf) | [glb](wide.glb) | 900 × 260 × 1128 | 130 | 14 KB |
+| upright | [skp](upright.skp) | [dwg](upright.dwg) | [dxf](upright.dxf) | [glb](upright.glb) | 420 × 260 × 1382 | 104 | 14 KB |
 
 ```
 python -m exkit build label-stand width=420 panel=297 height=950 -f skp,dwg,glb

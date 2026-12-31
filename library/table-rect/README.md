@@ -2,13 +2,17 @@
 
 # rectangular table · 长方桌
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| dining | [skp](dining.skp) | [dwg](dining.dwg) | [dxf](dining.dxf) | [glb](dining.glb) |
-| meeting | [skp](meeting.skp) | [dwg](meeting.dwg) | [dxf](meeting.dxf) | [glb](meeting.glb) |
-| a-frame | [skp](a-frame.skp) | [dwg](a-frame.dwg) | [dxf](a-frame.dxf) | [glb](a-frame.glb) |
-| solid | [skp](solid.skp) | [dwg](solid.dwg) | [dxf](solid.dxf) | [glb](solid.glb) |
-| high | [skp](high.skp) | [dwg](high.dwg) | [dxf](high.dxf) | [glb](high.glb) |
+lounge · restaurant · office · 休息区 · 餐厅 · 办公
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| dining | [skp](dining.skp) | [dwg](dining.dwg) | [dxf](dining.dxf) | [glb](dining.glb) | 1600 × 800 × 750 | 182 | 77 KB |
+| meeting | [skp](meeting.skp) | [dwg](meeting.dwg) | [dxf](meeting.dxf) | [glb](meeting.glb) | 3600 × 1200 × 750 | 140 | 76 KB |
+| a-frame | [skp](a-frame.skp) | [dwg](a-frame.dwg) | [dxf](a-frame.dxf) | [glb](a-frame.glb) | 1600 × 800 × 750 | 260 | 101 KB |
+| solid | [skp](solid.skp) | [dwg](solid.dwg) | [dxf](solid.dxf) | [glb](solid.glb) | 1600 × 800 × 750 | 78 | 78 KB |
+| high | [skp](high.skp) | [dwg](high.dwg) | [dxf](high.dxf) | [glb](high.glb) | 1800 × 600 × 1050 | 182 | 77 KB |
 
 ```
 python -m exkit build table-rect length=1600 depth=800 height=750 -f skp,dwg,glb

@@ -2,12 +2,16 @@
 
 # breeze block wall · 镂空砖墙
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| circle | [skp](circle.skp) | [dwg](circle.dwg) | [dxf](circle.dxf) | [glb](circle.glb) |
-| diamond | [skp](diamond.skp) | [dwg](diamond.dwg) | [dxf](diamond.dxf) | [glb](diamond.glb) |
-| quarter | [skp](quarter.skp) | [dwg](quarter.dwg) | [dxf](quarter.dxf) | [glb](quarter.glb) |
-| terracotta-cross | [skp](terracotta-cross.skp) | [dwg](terracotta-cross.dwg) | [dxf](terracotta-cross.dxf) | [glb](terracotta-cross.glb) |
+exhibition hall · tea room · office · 展厅 · 茶室 · 办公
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| circle | [skp](circle.skp) | [dwg](circle.dwg) | [dxf](circle.dxf) | [glb](circle.glb) | 2072 × 100 × 1656 | 7,840 | 79 KB |
+| diamond | [skp](diamond.skp) | [dwg](diamond.dwg) | [dxf](diamond.dxf) | [glb](diamond.glb) | 2072 × 100 × 1656 | 3,040 | 54 KB |
+| quarter | [skp](quarter.skp) | [dwg](quarter.dwg) | [dxf](quarter.dxf) | [glb](quarter.glb) | 2072 × 100 × 1656 | 11,680 | 19 KB |
+| terracotta-cross | [skp](terracotta-cross.skp) | [dwg](terracotta-cross.dwg) | [dxf](terracotta-cross.dxf) | [glb](terracotta-cross.glb) | 2072 × 100 × 1656 | 5,920 | 59 KB |
 
 ```
 python -m exkit build breeze-block-wall columns=10 rows=8 block=200 -f skp,dwg,glb

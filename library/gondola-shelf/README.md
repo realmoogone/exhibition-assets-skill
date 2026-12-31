@@ -2,11 +2,15 @@
 
 # gondola shelf · 超市货架
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| double | [skp](double.skp) | [dwg](double.dwg) | [dxf](double.dxf) | [glb](double.glb) |
-| wall | [skp](wall.skp) | [dwg](wall.dwg) | [dxf](wall.dxf) | [glb](wall.glb) |
-| low | [skp](low.skp) | [dwg](low.dwg) | [dxf](low.dxf) | [glb](low.glb) |
+museum shop · office · home · 文创店 · 办公 · 住宅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| double | [skp](double.skp) | [dwg](double.dwg) | [dxf](double.dxf) | [glb](double.glb) | 1830 × 850 × 1500 | 858 | 17 KB |
+| wall | [skp](wall.skp) | [dwg](wall.dwg) | [dxf](wall.dxf) | [glb](wall.glb) | 1830 × 450 × 2350 | 604 | 18 KB |
+| low | [skp](low.skp) | [dwg](low.dwg) | [dxf](low.dxf) | [glb](low.glb) | 1830 × 850 × 1200 | 650 | 17 KB |
 
 ```
 python -m exkit build gondola-shelf bays=2 bay_width=900 height=1500 -f skp,dwg,glb

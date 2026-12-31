@@ -28,4 +28,4 @@ def build(m, p):
                 for u in spread(max(3, int(W/75)), -W/2+45, W/2-45): m.bar((u, at(s+60), s+60), (u, at(z1-40), z1-40), 24, 12, p.material, "slat", (0, 1, 0))
     if p.arms:
         with m.group("arms"):
-            for k in (-1, 1): m.box(k*x, 10, s+190, 44, 2*y+at(s+200)-y, 24, p.material, "arm"); m.box(k*x, -y+20, f, 28, 28, s+190-f, p.material, "post")
+            for k in (-1, 1): m.box(k*x, 10, s+190, 44, 2*y+at(s+200)-y, 24, p.material, "arm"); m.box(k*x, -y+20, f-10, 28, 28, s+200-f, p.material, "post")

@@ -2,12 +2,16 @@
 
 # box truss · 桁架
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| portal | [skp](portal.skp) | [dwg](portal.dwg) | [dxf](portal.dxf) | [glb](portal.glb) |
-| booth | [skp](booth.skp) | [dwg](booth.dwg) | [dxf](booth.dxf) | [glb](booth.glb) |
-| tower | [skp](tower.skp) | [dwg](tower.dwg) | [dxf](tower.dxf) | [glb](tower.glb) |
-| beam | [skp](beam.skp) | [dwg](beam.dwg) | [dxf](beam.dxf) | [glb](beam.glb) |
+exhibition hall · office · shop · 展厅 · 办公 · 商店
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| portal | [skp](portal.skp) | [dwg](portal.dwg) | [dxf](portal.dxf) | [glb](portal.glb) | 4240 × 540 × 3006 | 6,708 | 47 KB |
+| booth | [skp](booth.skp) | [dwg](booth.dwg) | [dxf](booth.dxf) | [glb](booth.glb) | 6240 × 6240 × 3506 | 25,320 | 61 KB |
+| tower | [skp](tower.skp) | [dwg](tower.dwg) | [dxf](tower.dxf) | [glb](tower.glb) | 540 × 540 × 3006 | 2,178 | 29 KB |
+| beam | [skp](beam.skp) | [dwg](beam.dwg) | [dxf](beam.dxf) | [glb](beam.glb) | 4013 × 300 × 300 | 2,752 | 27 KB |
 
 ```
 python -m exkit build truss form=portal width=4000 depth=3000 -f skp,dwg,glb

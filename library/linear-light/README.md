@@ -2,11 +2,15 @@
 
 # linear pendant · 长条吊灯
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| line | [skp](line.skp) | [dwg](line.dwg) | [dxf](line.dxf) | [glb](line.glb) |
-| rectangle | [skp](rectangle.skp) | [dwg](rectangle.dwg) | [dxf](rectangle.dxf) | [glb](rectangle.glb) |
-| ring | [skp](ring.skp) | [dwg](ring.dwg) | [dxf](ring.dxf) | [glb](ring.glb) |
+exhibition hall · restaurant · home · 展厅 · 餐厅 · 住宅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| line | [skp](line.skp) | [dwg](line.dwg) | [dxf](line.dxf) | [glb](line.glb) | 1500 × 50 × 800 | 132 | 13 KB |
+| rectangle | [skp](rectangle.skp) | [dwg](rectangle.dwg) | [dxf](rectangle.dxf) | [glb](rectangle.glb) | 2400 × 800 × 800 | 248 | 14 KB |
+| ring | [skp](ring.skp) | [dwg](ring.dwg) | [dxf](ring.dxf) | [glb](ring.glb) | 1200 × 1200 × 800 | 716 | 51 KB |
 
 ```
 python -m exkit build linear-light shape=line length=1500 width=800 -f skp,dwg,glb

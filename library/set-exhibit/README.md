@@ -2,11 +2,15 @@
 
 # exhibit unit · 展示单元组合
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| mixed | [skp](mixed.skp) | [dwg](mixed.dwg) | [dxf](mixed.dxf) | [glb](mixed.glb) |
-| paintings | [skp](paintings.skp) | [dwg](paintings.dwg) | [dxf](paintings.dxf) | [glb](paintings.glb) |
-| minimal | [skp](minimal.skp) | [dwg](minimal.dwg) | [dxf](minimal.dxf) | [glb](minimal.glb) |
+ready to place as a group · 整组摆放
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| mixed | [skp](mixed.skp) | [dwg](mixed.dwg) | [dxf](mixed.dxf) | [glb](mixed.glb) | 4980 × 3575 × 3600 | 3,552 | 289 KB |
+| paintings | [skp](paintings.skp) | [dwg](paintings.dwg) | [dxf](paintings.dxf) | [glb](paintings.glb) | 7380 × 2825 × 3600 | 4,580 | 212 KB |
+| minimal | [skp](minimal.skp) | [dwg](minimal.dwg) | [dxf](minimal.dxf) | [glb](minimal.glb) | 3000 × 1457 × 3600 | 1,516 | 192 KB |
 
 ```
 python -m exkit build set-exhibit length=4800 height=3200 frames=2 -f skp,dwg,glb

@@ -2,11 +2,15 @@
 
 # easel · 画架
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| with-canvas | [skp](with-canvas.skp) | [dwg](with-canvas.dwg) | [dxf](with-canvas.dxf) | [glb](with-canvas.glb) |
-| empty | [skp](empty.skp) | [dwg](empty.dwg) | [dxf](empty.dxf) | [glb](empty.glb) |
-| sign-stand | [skp](sign-stand.skp) | [dwg](sign-stand.dwg) | [dxf](sign-stand.dxf) | [glb](sign-stand.glb) |
+exhibition hall · museum shop · 展厅 · 文创店
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| with-canvas | [skp](with-canvas.skp) | [dwg](with-canvas.dwg) | [dxf](with-canvas.dxf) | [glb](with-canvas.glb) | 666 × 693 × 1685 | 162 | 86 KB |
+| empty | [skp](empty.skp) | [dwg](empty.dwg) | [dxf](empty.dxf) | [glb](empty.glb) | 666 × 693 × 1685 | 156 | 85 KB |
+| sign-stand | [skp](sign-stand.skp) | [dwg](sign-stand.dwg) | [dxf](sign-stand.dxf) | [glb](sign-stand.glb) | 666 × 693 × 1486 | 162 | 86 KB |
 
 ```
 python -m exkit build easel height=1700 width=620 ledge=750 -f skp,dwg,glb

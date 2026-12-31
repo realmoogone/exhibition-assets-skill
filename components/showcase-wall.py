@@ -9,5 +9,5 @@ def build(m, p):
     m.box(0, d/2-20, z0, W-80, 40, z1-z0, p.lining, "back"); m.box(0, -5, z0, W-80, d-90, 15, p.lining, "deck")
     for s in (-1, 1): m.box(s*(W/2-20), 0, z0, 40, d, z1-z0, p.material, "side")
     if p.step: m.box(0, d/2-40-(d-120)*.25, z0+15, W-80, (d-120)*.5, p.step, p.lining, "step")
-    for i in range(p.bays): m.box(-W/2+(i+.5)*p.bay_width, -d/2+20, z0, min(p.bay_width-6, (W-86)/p.bays), 12, z1-z0, "glass", "glass/pane")
+    for i in range(p.bays): m.box(-W/2+(i+.5)*p.bay_width, -d/2+20, z0-3, min(p.bay_width-6, (W-86)/p.bays), 12, z1-z0+6, "glass", "glass/pane")
     m.box(0, -d/2+90, z1-12, W-120, 60, 12, "light", "light")

@@ -2,12 +2,16 @@
 
 # vintage suitcase · 皮箱
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| upright | [skp](upright.skp) | [dwg](upright.dwg) | [dxf](upright.dxf) | [glb](upright.glb) |
-| stack | [skp](stack.skp) | [dwg](stack.dwg) | [dxf](stack.dxf) | [glb](stack.glb) |
-| trunk | [skp](trunk.skp) | [dwg](trunk.dwg) | [dxf](trunk.dxf) | [glb](trunk.glb) |
-| plain | [skp](plain.skp) | [dwg](plain.dwg) | [dxf](plain.dxf) | [glb](plain.glb) |
+scene set · shop window · 场景复原 · 橱窗
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| upright | [skp](upright.skp) | [dwg](upright.dwg) | [dxf](upright.dxf) | [glb](upright.glb) | 656 × 212 × 497 | 332 | 129 KB |
+| stack | [skp](stack.skp) | [dwg](stack.dwg) | [dxf](stack.dxf) | [glb](stack.glb) | 656 × 497 × 577 | 996 | 195 KB |
+| trunk | [skp](trunk.skp) | [dwg](trunk.dwg) | [dxf](trunk.dxf) | [glb](trunk.glb) | 906 × 492 × 567 | 332 | 129 KB |
+| plain | [skp](plain.skp) | [dwg](plain.dwg) | [dxf](plain.dxf) | [glb](plain.glb) | 656 × 212 × 497 | 228 | 118 KB |
 
 ```
 python -m exkit build suitcase width=650 height=450 depth=200 -f skp,dwg,glb

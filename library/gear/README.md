@@ -2,11 +2,15 @@
 
 # gear · 齿轮
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| spoked | [skp](spoked.skp) | [dwg](spoked.dwg) | [dxf](spoked.dxf) | [glb](spoked.glb) |
-| solid | [skp](solid.skp) | [dwg](solid.dwg) | [dxf](solid.dxf) | [glb](solid.glb) |
-| large | [skp](large.skp) | [dwg](large.dwg) | [dxf](large.dxf) | [glb](large.glb) |
+scene set · shop window · 场景复原 · 橱窗
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| spoked | [skp](spoked.skp) | [dwg](spoked.dwg) | [dxf](spoked.dxf) | [glb](spoked.glb) | 598 × 598 × 60 | 818 | 69 KB |
+| solid | [skp](solid.skp) | [dwg](solid.dwg) | [dxf](solid.dxf) | [glb](solid.glb) | 298 × 298 × 60 | 410 | 37 KB |
+| large | [skp](large.skp) | [dwg](large.dwg) | [dxf](large.dxf) | [glb](large.glb) | 1798 × 120 × 1798 | 1,370 | 110 KB |
 
 ```
 python -m exkit build gear diameter=600 teeth=24 thickness=60 -f skp,dwg,glb

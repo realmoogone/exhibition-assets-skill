@@ -2,11 +2,15 @@
 
 # wooden cart · 木推车
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| farm | [skp](farm.skp) | [dwg](farm.dwg) | [dxf](farm.dxf) | [glb](farm.glb) |
-| flat | [skp](flat.skp) | [dwg](flat.dwg) | [dxf](flat.dxf) | [glb](flat.glb) |
-| vendor | [skp](vendor.skp) | [dwg](vendor.dwg) | [dxf](vendor.dxf) | [glb](vendor.glb) |
+scene set · shop window · 场景复原 · 橱窗
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| farm | [skp](farm.skp) | [dwg](farm.dwg) | [dxf](farm.dxf) | [glb](farm.glb) | 2400 × 1150 × 830 | 1,852 | 254 KB |
+| flat | [skp](flat.skp) | [dwg](flat.dwg) | [dxf](flat.dxf) | [glb](flat.glb) | 2400 × 1150 × 800 | 1,748 | 243 KB |
+| vendor | [skp](vendor.skp) | [dwg](vendor.dwg) | [dxf](vendor.dxf) | [glb](vendor.glb) | 2750 × 1350 × 2110 | 1,991 | 266 KB |
 
 ```
 python -m exkit build cart length=1500 width=850 wheel=800 -f skp,dwg,glb

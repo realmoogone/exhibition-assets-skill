@@ -2,11 +2,15 @@
 
 # fire hose cabinet · 消防箱
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| hose | [skp](hose.skp) | [dwg](hose.dwg) | [dxf](hose.dxf) | [glb](hose.glb) |
-| tall | [skp](tall.skp) | [dwg](tall.dwg) | [dxf](tall.dxf) | [glb](tall.glb) |
-| solid | [skp](solid.skp) | [dwg](solid.dwg) | [dxf](solid.dxf) | [glb](solid.glb) |
+lobby · multi-storey hall · 大堂 · 多层展厅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| hose | [skp](hose.skp) | [dwg](hose.dwg) | [dxf](hose.dxf) | [glb](hose.glb) | 700 × 236 × 1000 | 632 | 38 KB |
+| tall | [skp](tall.skp) | [dwg](tall.dwg) | [dxf](tall.dxf) | [glb](tall.glb) | 700 × 236 × 1800 | 632 | 39 KB |
+| solid | [skp](solid.skp) | [dwg](solid.dwg) | [dxf](solid.dxf) | [glb](solid.glb) | 700 × 236 × 1000 | 652 | 39 KB |
 
 ```
 python -m exkit build fire-cabinet width=700 height=1000 depth=200 -f skp,dwg,glb

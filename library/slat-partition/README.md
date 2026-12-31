@@ -2,11 +2,15 @@
 
 # slat partition · 格栅隔断
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| standard | [skp](standard.skp) | [dwg](standard.dwg) | [dxf](standard.dxf) | [glb](standard.glb) |
-| fins | [skp](fins.skp) | [dwg](fins.dwg) | [dxf](fins.dxf) | [glb](fins.glb) |
-| dense | [skp](dense.skp) | [dwg](dense.dwg) | [dxf](dense.dxf) | [glb](dense.glb) |
+exhibition hall · tea room · office · 展厅 · 茶室 · 办公
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| standard | [skp](standard.skp) | [dwg](standard.dwg) | [dxf](standard.dxf) | [glb](standard.glb) | 2400 × 90 × 2700 | 702 | 85 KB |
+| fins | [skp](fins.skp) | [dwg](fins.dwg) | [dxf](fins.dxf) | [glb](fins.glb) | 2400 × 166 × 2700 | 494 | 85 KB |
+| dense | [skp](dense.skp) | [dwg](dense.dwg) | [dxf](dense.dxf) | [glb](dense.glb) | 2400 × 90 × 2700 | 1,456 | 86 KB |
 
 ```
 python -m exkit build slat-partition length=2400 height=2700 slat_width=40 -f skp,dwg,glb

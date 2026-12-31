@@ -2,12 +2,16 @@
 
 # bamboo · 竹子
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| screen | [skp](screen.skp) | [dwg](screen.dwg) | [dxf](screen.dxf) | [glb](screen.glb) |
-| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) |
-| grove | [skp](grove.skp) | [dwg](grove.dwg) | [dxf](grove.dxf) | [glb](grove.glb) |
-| dry | [skp](dry.skp) | [dwg](dry.dwg) | [dxf](dry.dxf) | [glb](dry.glb) |
+lobby · courtyard · lounge · 大堂 · 庭院 · 休息区
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| screen | [skp](screen.skp) | [dwg](screen.dwg) | [dxf](screen.dxf) | [glb](screen.glb) | 2257 × 1378 × 3396 | 3,348 | 114 KB |
+| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) | 746 × 888 × 2801 | 362 | 38 KB |
+| grove | [skp](grove.skp) | [dwg](grove.dwg) | [dxf](grove.dxf) | [glb](grove.glb) | 3522 × 2322 × 3396 | 6,624 | 144 KB |
+| dry | [skp](dry.skp) | [dwg](dry.dwg) | [dxf](dry.dxf) | [glb](dry.glb) | 1525 × 596 × 3396 | 4,286 | 260 KB |
 
 ```
 python -m exkit build bamboo height=3500 culms=9 length=1500 -f skp,dwg,glb

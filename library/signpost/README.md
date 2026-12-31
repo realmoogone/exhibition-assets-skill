@@ -2,10 +2,14 @@
 
 # fingerpost · 指路牌
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| rustic | [skp](rustic.skp) | [dwg](rustic.dwg) | [dxf](rustic.dxf) | [glb](rustic.glb) |
-| modern | [skp](modern.skp) | [dwg](modern.dwg) | [dxf](modern.dxf) | [glb](modern.glb) |
+lobby · corridor · outdoor · 序厅 · 走廊 · 室外
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| rustic | [skp](rustic.skp) | [dwg](rustic.dwg) | [dxf](rustic.dxf) | [glb](rustic.glb) | 1600 × 1145 × 2640 | 294 | 162 KB |
+| modern | [skp](modern.skp) | [dwg](modern.dwg) | [dxf](modern.dxf) | [glb](modern.glb) | 1600 × 152 × 2640 | 294 | 23 KB |
 
 ```
 python -m exkit build signpost height=2600 arms=4 arm_length=800 -f skp,dwg,glb

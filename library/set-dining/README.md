@@ -2,12 +2,16 @@
 
 # dining set · 餐桌椅组合
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| six | [skp](six.skp) | [dwg](six.dwg) | [dxf](six.dxf) | [glb](six.glb) |
-| round-four | [skp](round-four.skp) | [dwg](round-four.dwg) | [dxf](round-four.dxf) | [glb](round-four.glb) |
-| meeting-twelve | [skp](meeting-twelve.skp) | [dwg](meeting-twelve.dwg) | [dxf](meeting-twelve.dxf) | [glb](meeting-twelve.glb) |
-| cafe-two | [skp](cafe-two.skp) | [dwg](cafe-two.dwg) | [dxf](cafe-two.dxf) | [glb](cafe-two.glb) |
+ready to place as a group · 整组摆放
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| six | [skp](six.skp) | [dwg](six.dwg) | [dxf](six.dxf) | [glb](six.glb) | 2198 × 1648 × 820 | 3,074 | 216 KB |
+| round-four | [skp](round-four.skp) | [dwg](round-four.dwg) | [dxf](round-four.dxf) | [glb](round-four.glb) | 1479 × 1479 × 820 | 2,566 | 276 KB |
+| meeting-twelve | [skp](meeting-twelve.skp) | [dwg](meeting-twelve.dwg) | [dxf](meeting-twelve.dxf) | [glb](meeting-twelve.glb) | 4172 × 2022 × 820 | 6,018 | 213 KB |
+| cafe-two | [skp](cafe-two.skp) | [dwg](cafe-two.dwg) | [dxf](cafe-two.dxf) | [glb](cafe-two.glb) | 750 × 1498 × 820 | 1,146 | 208 KB |
 
 ```
 python -m exkit build set-dining seats=6 round=false pitch=650 -f skp,dwg,glb

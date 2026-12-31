@@ -2,12 +2,16 @@
 
 # specimen drawer cabinet · 抽屉展柜
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| medicine | [skp](medicine.skp) | [dwg](medicine.dwg) | [dxf](medicine.dxf) | [glb](medicine.glb) |
-| plan-chest | [skp](plan-chest.skp) | [dwg](plan-chest.dwg) | [dxf](plan-chest.dxf) | [glb](plan-chest.glb) |
-| open | [skp](open.skp) | [dwg](open.dwg) | [dxf](open.dxf) | [glb](open.glb) |
-| low | [skp](low.skp) | [dwg](low.dwg) | [dxf](low.dxf) | [glb](low.glb) |
+exhibition hall · museum shop · 展厅 · 文创店
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| medicine | [skp](medicine.skp) | [dwg](medicine.dwg) | [dxf](medicine.dxf) | [glb](medicine.glb) | 1708 × 532 × 1186 | 4,718 | 168 KB |
+| plan-chest | [skp](plan-chest.skp) | [dwg](plan-chest.dwg) | [dxf](plan-chest.dxf) | [glb](plan-chest.glb) | 936 × 732 × 902 | 1,298 | 161 KB |
+| open | [skp](open.skp) | [dwg](open.dwg) | [dxf](open.dxf) | [glb](open.glb) | 1708 × 802 × 1008 | 3,988 | 167 KB |
+| low | [skp](low.skp) | [dwg](low.dwg) | [dxf](low.dxf) | [glb](low.glb) | 2046 × 532 × 852 | 3,018 | 166 KB |
 
 ```
 python -m exkit build drawer-cabinet columns=5 rows=6 drawer_width=320 -f skp,dwg,glb

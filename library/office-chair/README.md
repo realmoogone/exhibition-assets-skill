@@ -2,11 +2,15 @@
 
 # task chair · 办公椅
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| task | [skp](task.skp) | [dwg](task.dwg) | [dxf](task.dxf) | [glb](task.glb) |
-| meeting | [skp](meeting.skp) | [dwg](meeting.dwg) | [dxf](meeting.dxf) | [glb](meeting.glb) |
-| executive | [skp](executive.skp) | [dwg](executive.dwg) | [dxf](executive.dxf) | [glb](executive.glb) |
+lounge · lobby · restaurant · 休息区 · 大堂 · 餐厅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| task | [skp](task.skp) | [dwg](task.dwg) | [dxf](task.dxf) | [glb](task.glb) | 640 × 618 × 1082 | 1,226 | 62 KB |
+| meeting | [skp](meeting.skp) | [dwg](meeting.dwg) | [dxf](meeting.dxf) | [glb](meeting.glb) | 632 × 602 × 943 | 1,070 | 127 KB |
+| executive | [skp](executive.skp) | [dwg](executive.dwg) | [dxf](executive.dxf) | [glb](executive.glb) | 680 × 646 × 1281 | 1,226 | 116 KB |
 
 ```
 python -m exkit build office-chair width=500 seat_height=470 back=560 -f skp,dwg,glb

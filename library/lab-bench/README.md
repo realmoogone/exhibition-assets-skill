@@ -2,11 +2,15 @@
 
 # laboratory bench · 实验台
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| equipped | [skp](equipped.skp) | [dwg](equipped.dwg) | [dxf](equipped.dxf) | [glb](equipped.glb) |
-| plain | [skp](plain.skp) | [dwg](plain.dwg) | [dxf](plain.dxf) | [glb](plain.glb) |
-| island | [skp](island.skp) | [dwg](island.dwg) | [dxf](island.dxf) | [glb](island.glb) |
+science museum · classroom · 科技馆 · 教室
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| equipped | [skp](equipped.skp) | [dwg](equipped.dwg) | [dxf](equipped.dxf) | [glb](equipped.glb) | 2400 × 764 × 1470 | 5,106 | 349 KB |
+| plain | [skp](plain.skp) | [dwg](plain.dwg) | [dxf](plain.dxf) | [glb](plain.glb) | 2400 × 764 × 850 | 494 | 19 KB |
+| island | [skp](island.skp) | [dwg](island.dwg) | [dxf](island.dxf) | [glb](island.glb) | 3600 × 1514 × 1470 | 5,314 | 350 KB |
 
 ```
 python -m exkit build lab-bench length=2400 depth=750 height=850 -f skp,dwg,glb

@@ -2,11 +2,15 @@
 
 # brewing tank · 酿酒罐
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| fermenter | [skp](fermenter.skp) | [dwg](fermenter.dwg) | [dxf](fermenter.dxf) | [glb](fermenter.glb) |
-| kettle | [skp](kettle.skp) | [dwg](kettle.dwg) | [dxf](kettle.dxf) | [glb](kettle.glb) |
-| row | [skp](row.skp) | [dwg](row.dwg) | [dxf](row.dxf) | [glb](row.glb) |
+scene set · shop window · 场景复原 · 橱窗
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| fermenter | [skp](fermenter.skp) | [dwg](fermenter.dwg) | [dxf](fermenter.dxf) | [glb](fermenter.glb) | 1224 × 1320 × 3000 | 1,934 | 82 KB |
+| kettle | [skp](kettle.skp) | [dwg](kettle.dwg) | [dxf](kettle.dxf) | [glb](kettle.glb) | 1632 × 1760 × 2600 | 1,900 | 77 KB |
+| row | [skp](row.skp) | [dwg](row.dwg) | [dxf](row.dxf) | [glb](row.glb) | 6444 × 1320 × 3000 | 7,736 | 85 KB |
 
 ```
 python -m exkit build brew-tank diameter=1200 height=3000 count=1 -f skp,dwg,glb

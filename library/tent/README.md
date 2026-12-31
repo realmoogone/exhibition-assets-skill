@@ -2,12 +2,16 @@
 
 # tent · 帐篷
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| ridge | [skp](ridge.skp) | [dwg](ridge.dwg) | [dxf](ridge.dxf) | [glb](ridge.glb) |
-| dome | [skp](dome.skp) | [dwg](dome.dwg) | [dxf](dome.dxf) | [glb](dome.glb) |
-| bell | [skp](bell.skp) | [dwg](bell.dwg) | [dxf](bell.dxf) | [glb](bell.glb) |
-| expedition | [skp](expedition.skp) | [dwg](expedition.dwg) | [dxf](expedition.dxf) | [glb](expedition.glb) |
+courtyard · square · park · 庭院 · 广场 · 公园
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| ridge | [skp](ridge.skp) | [dwg](ridge.dwg) | [dxf](ridge.dxf) | [glb](ridge.glb) | 3312 × 3480 × 1800 | 173 | 153 KB |
+| dome | [skp](dome.skp) | [dwg](dome.dwg) | [dxf](dome.dxf) | [glb](dome.glb) | 2200 × 2808 × 1315 | 1,107 | 93 KB |
+| bell | [skp](bell.skp) | [dwg](bell.dwg) | [dxf](bell.dxf) | [glb](bell.glb) | 5347 × 3745 × 2700 | 250 | 97 KB |
+| expedition | [skp](expedition.skp) | [dwg](expedition.dwg) | [dxf](expedition.dxf) | [glb](expedition.glb) | 4813 × 6209 × 2400 | 173 | 153 KB |
 
 ```
 python -m exkit build tent width=2200 length=2800 height=1800 -f skp,dwg,glb

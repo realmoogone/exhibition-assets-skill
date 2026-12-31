@@ -51,8 +51,8 @@ def edges(part):
 
 def view_lines(model, view):
     """Visible 2D linework: [(layer, 'L', x0, y0, x1, y1) | (layer, 'A', cx, cy, r, a0, a1)]."""
-    U, V, W = VIEWS.get(view) or VIEWS_3D[view]; pieces = []; axis = max(range(3), key=lambda i: abs(W[i]))
-    for part in model.parts:
+    U, V, W = VIEWS.get(view) or VIEWS_3D[view]; pieces = []; axis = max(range(3), key=lambda i: abs(W[i])); parts = [p.draw or p for p in model.parts if p.draw is not False]
+    for part in parts:
         if part.mat == "glass": continue            # glass never hides what is behind it
         P = [(dot(v, U), dot(v, V), dot(v, W)) for v in part.verts]
         for pc in part.pieces:
@@ -74,7 +74,7 @@ def view_lines(model, view):
         for i in xs:
             for j in ys: grid.setdefault((i, j), []).append(k)
     out = []
-    for part in model.parts:
+    for part in parts:
         P = [(dot(v, U), dot(v, V), dot(v, W)) for v in part.verts]; lay = LAYER.get(part.mat, "EX-OUTLINE")
         arcs = {}
         for k, (c, r, ax, idx) in enumerate(part.arcs):

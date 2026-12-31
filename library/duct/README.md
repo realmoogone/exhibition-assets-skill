@@ -2,12 +2,16 @@
 
 # air duct run · 风管
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| round | [skp](round.skp) | [dwg](round.dwg) | [dxf](round.dxf) | [glb](round.glb) |
-| rectangular | [skp](rectangular.skp) | [dwg](rectangular.dwg) | [dxf](rectangular.dxf) | [glb](rectangular.glb) |
-| branched | [skp](branched.skp) | [dwg](branched.dwg) | [dxf](branched.dxf) | [glb](branched.glb) |
-| black | [skp](black.skp) | [dwg](black.dwg) | [dxf](black.dxf) | [glb](black.glb) |
+exhibition hall · office · shop · 展厅 · 办公 · 商店
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| round | [skp](round.skp) | [dwg](round.dwg) | [dxf](round.dxf) | [glb](round.glb) | 4000 × 451 × 1034 | 1,366 | 36 KB |
+| rectangular | [skp](rectangular.skp) | [dwg](rectangular.dwg) | [dxf](rectangular.dxf) | [glb](rectangular.glb) | 4000 × 660 × 964 | 826 | 19 KB |
+| branched | [skp](branched.skp) | [dwg](branched.dwg) | [dxf](branched.dxf) | [glb](branched.glb) | 6000 × 2224 × 1034 | 2,246 | 50 KB |
+| black | [skp](black.skp) | [dwg](black.dwg) | [dxf](black.dxf) | [glb](black.glb) | 7000 × 451 × 1034 | 2,430 | 37 KB |
 
 ```
 python -m exkit build duct length=4000 size=400 shape=round -f skp,dwg,glb

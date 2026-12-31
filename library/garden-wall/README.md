@@ -2,13 +2,17 @@
 
 # chinese garden wall · 中式景墙
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| lattice | [skp](lattice.skp) | [dwg](lattice.dwg) | [dxf](lattice.dxf) | [glb](lattice.glb) |
-| moon-windows | [skp](moon-windows.skp) | [dwg](moon-windows.dwg) | [dxf](moon-windows.dxf) | [glb](moon-windows.glb) |
-| octagon | [skp](octagon.skp) | [dwg](octagon.dwg) | [dxf](octagon.dxf) | [glb](octagon.glb) |
-| horse-head | [skp](horse-head.skp) | [dwg](horse-head.dwg) | [dxf](horse-head.dxf) | [glb](horse-head.glb) |
-| plain | [skp](plain.skp) | [dwg](plain.dwg) | [dxf](plain.dxf) | [glb](plain.glb) |
+scene set · courtyard · entrance hall · 场景复原 · 庭院 · 序厅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| lattice | [skp](lattice.skp) | [dwg](lattice.dwg) | [dxf](lattice.dxf) | [glb](lattice.glb) | 6176 × 560 × 2689 | 2,428 | 105 KB |
+| moon-windows | [skp](moon-windows.skp) | [dwg](moon-windows.dwg) | [dxf](moon-windows.dxf) | [glb](moon-windows.glb) | 6176 × 560 × 2689 | 2,734 | 127 KB |
+| octagon | [skp](octagon.skp) | [dwg](octagon.dwg) | [dxf](octagon.dxf) | [glb](octagon.glb) | 6176 × 560 × 2689 | 2,248 | 106 KB |
+| horse-head | [skp](horse-head.skp) | [dwg](horse-head.dwg) | [dxf](horse-head.dxf) | [glb](horse-head.glb) | 6258 × 560 × 4028 | 3,264 | 146 KB |
+| plain | [skp](plain.skp) | [dwg](plain.dwg) | [dxf](plain.dxf) | [glb](plain.glb) | 6176 × 560 × 2689 | 1,960 | 99 KB |
 
 ```
 python -m exkit build garden-wall length=6000 height=2400 thickness=240 -f skp,dwg,glb

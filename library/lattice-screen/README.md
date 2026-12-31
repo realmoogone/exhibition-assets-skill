@@ -2,14 +2,18 @@
 
 # lattice screen · 窗棂隔断
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| grid | [skp](grid.skp) | [dwg](grid.dwg) | [dxf](grid.dxf) | [glb](grid.glb) |
-| stepped | [skp](stepped.skp) | [dwg](stepped.dwg) | [dxf](stepped.dxf) | [glb](stepped.glb) |
-| diagonal | [skp](diagonal.skp) | [dwg](diagonal.dwg) | [dxf](diagonal.dxf) | [glb](diagonal.glb) |
-| lantern | [skp](lantern.skp) | [dwg](lantern.dwg) | [dxf](lantern.dxf) | [glb](lantern.glb) |
-| bars | [skp](bars.skp) | [dwg](bars.dwg) | [dxf](bars.dxf) | [glb](bars.glb) |
-| window | [skp](window.skp) | [dwg](window.dwg) | [dxf](window.dxf) | [glb](window.glb) |
+exhibition hall · tea room · office · 展厅 · 茶室 · 办公
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| grid | [skp](grid.skp) | [dwg](grid.dwg) | [dxf](grid.dxf) | [glb](grid.glb) | 2398 × 50 × 2400 | 1,968 | 102 KB |
+| stepped | [skp](stepped.skp) | [dwg](stepped.dwg) | [dxf](stepped.dxf) | [glb](stepped.glb) | 2398 × 50 × 2400 | 2,176 | 135 KB |
+| diagonal | [skp](diagonal.skp) | [dwg](diagonal.dwg) | [dxf](diagonal.dxf) | [glb](diagonal.glb) | 2398 × 50 × 2400 | 3,480 | 133 KB |
+| lantern | [skp](lantern.skp) | [dwg](lantern.dwg) | [dxf](lantern.dxf) | [glb](lantern.glb) | 2398 × 50 × 2400 | 2,592 | 119 KB |
+| bars | [skp](bars.skp) | [dwg](bars.dwg) | [dxf](bars.dxf) | [glb](bars.glb) | 2398 × 50 × 2400 | 880 | 88 KB |
+| window | [skp](window.skp) | [dwg](window.dwg) | [dxf](window.dxf) | [glb](window.glb) | 1198 × 50 × 1200 | 648 | 83 KB |
 
 ```
 python -m exkit build lattice-screen panels=4 panel_width=600 height=2400 -f skp,dwg,glb

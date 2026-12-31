@@ -2,11 +2,15 @@
 
 # ceiling projector · 投影机
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| standard | [skp](standard.skp) | [dwg](standard.dwg) | [dxf](standard.dxf) | [glb](standard.glb) |
-| large-venue | [skp](large-venue.skp) | [dwg](large-venue.dwg) | [dxf](large-venue.dxf) | [glb](large-venue.glb) |
-| tilted | [skp](tilted.skp) | [dwg](tilted.dwg) | [dxf](tilted.dxf) | [glb](tilted.glb) |
+exhibition hall · lobby · meeting room · 展厅 · 序厅 · 会议室
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| standard | [skp](standard.skp) | [dwg](standard.dwg) | [dxf](standard.dxf) | [glb](standard.glb) | 450 × 474 × 780 | 300 | 30 KB |
+| large-venue | [skp](large-venue.skp) | [dwg](large-venue.dwg) | [dxf](large-venue.dxf) | [glb](large-venue.glb) | 745 × 846 × 930 | 612 | 37 KB |
+| tilted | [skp](tilted.skp) | [dwg](tilted.dwg) | [dxf](tilted.dxf) | [glb](tilted.glb) | 450 × 487 × 907 | 300 | 32 KB |
 
 ```
 python -m exkit build projector drop=600 width=450 depth=400 -f skp,dwg,glb

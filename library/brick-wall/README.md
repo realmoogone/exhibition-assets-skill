@@ -2,12 +2,16 @@
 
 # brick wall · 砖墙
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| intact | [skp](intact.skp) | [dwg](intact.dwg) | [dxf](intact.dxf) | [glb](intact.glb) |
-| ruin | [skp](ruin.skp) | [dwg](ruin.dwg) | [dxf](ruin.dxf) | [glb](ruin.glb) |
-| low | [skp](low.skp) | [dwg](low.dwg) | [dxf](low.dxf) | [glb](low.glb) |
-| blocks | [skp](blocks.skp) | [dwg](blocks.dwg) | [dxf](blocks.dxf) | [glb](blocks.glb) |
+exhibition hall · tea room · office · 展厅 · 茶室 · 办公
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| intact | [skp](intact.skp) | [dwg](intact.dwg) | [dxf](intact.dxf) | [glb](intact.glb) | 2472 × 115 × 1488 | 6,032 | 99 KB |
+| ruin | [skp](ruin.skp) | [dwg](ruin.dwg) | [dxf](ruin.dxf) | [glb](ruin.glb) | 2472 × 115 × 1080 | 3,666 | 59 KB |
+| low | [skp](low.skp) | [dwg](low.dwg) | [dxf](low.dxf) | [glb](low.glb) | 2472 × 115 × 468 | 1,924 | 93 KB |
+| blocks | [skp](blocks.skp) | [dwg](blocks.dwg) | [dxf](blocks.dxf) | [glb](blocks.glb) | 2440 × 192 × 1612 | 2,548 | 106 KB |
 
 ```
 python -m exkit build brick-wall length=2400 height=1500 brick=240 -f skp,dwg,glb

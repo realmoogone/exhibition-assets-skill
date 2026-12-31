@@ -2,11 +2,15 @@
 
 # balance scale · 天平
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| level | [skp](level.skp) | [dwg](level.dwg) | [dxf](level.dxf) | [glb](level.glb) |
-| tipped | [skp](tipped.skp) | [dwg](tipped.dwg) | [dxf](tipped.dxf) | [glb](tipped.glb) |
-| giant | [skp](giant.skp) | [dwg](giant.dwg) | [dxf](giant.dxf) | [glb](giant.glb) |
+science museum · classroom · 科技馆 · 教室
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| level | [skp](level.skp) | [dwg](level.dwg) | [dxf](level.dxf) | [glb](level.glb) | 550 × 179 × 420 | 1,088 | 73 KB |
+| tipped | [skp](tipped.skp) | [dwg](tipped.dwg) | [dxf](tipped.dxf) | [glb](tipped.glb) | 541 × 179 × 434 | 1,088 | 73 KB |
+| giant | [skp](giant.skp) | [dwg](giant.dwg) | [dxf](giant.dxf) | [glb](giant.glb) | 2343 × 771 × 1800 | 1,158 | 73 KB |
 
 ```
 python -m exkit build balance-scale height=420 span=400 tilt=0 -f skp,dwg,glb

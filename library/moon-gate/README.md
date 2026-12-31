@@ -2,12 +2,16 @@
 
 # moon gate · 月洞门
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| moon | [skp](moon.skp) | [dwg](moon.dwg) | [dxf](moon.dxf) | [glb](moon.glb) |
-| octagon | [skp](octagon.skp) | [dwg](octagon.dwg) | [dxf](octagon.dxf) | [glb](octagon.glb) |
-| arch | [skp](arch.skp) | [dwg](arch.dwg) | [dxf](arch.dxf) | [glb](arch.glb) |
-| vase | [skp](vase.skp) | [dwg](vase.dwg) | [dxf](vase.dxf) | [glb](vase.glb) |
+scene set · courtyard · entrance hall · 场景复原 · 庭院 · 序厅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| moon | [skp](moon.skp) | [dwg](moon.dwg) | [dxf](moon.dxf) | [glb](moon.glb) | 3816 × 660 × 3316 | 1,477 | 150 KB |
+| octagon | [skp](octagon.skp) | [dwg](octagon.dwg) | [dxf](octagon.dxf) | [glb](octagon.glb) | 3816 × 660 × 3316 | 1,108 | 102 KB |
+| arch | [skp](arch.skp) | [dwg](arch.dwg) | [dxf](arch.dxf) | [glb](arch.glb) | 3816 × 660 × 3516 | 1,285 | 124 KB |
+| vase | [skp](vase.skp) | [dwg](vase.dwg) | [dxf](vase.dxf) | [glb](vase.glb) | 3816 × 660 × 3516 | 1,222 | 117 KB |
 
 ```
 python -m exkit build moon-gate width=3600 height=3000 opening=2100 -f skp,dwg,glb

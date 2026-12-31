@@ -2,12 +2,16 @@
 
 # exposed services ceiling · 工业管道吊顶
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| loft | [skp](loft.skp) | [dwg](loft.dwg) | [dxf](loft.dxf) | [glb](loft.glb) |
-| dense | [skp](dense.skp) | [dwg](dense.dwg) | [dxf](dense.dxf) | [glb](dense.glb) |
-| pipes-only | [skp](pipes-only.skp) | [dwg](pipes-only.dwg) | [dxf](pipes-only.dxf) | [glb](pipes-only.glb) |
-| black | [skp](black.skp) | [dwg](black.dwg) | [dxf](black.dxf) | [glb](black.glb) |
+exhibition hall · office · shop · 展厅 · 办公 · 商店
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| loft | [skp](loft.skp) | [dwg](loft.dwg) | [dxf](loft.dxf) | [glb](loft.glb) | 3600 × 6000 × 880 | 2,340 | 56 KB |
+| dense | [skp](dense.skp) | [dwg](dense.dwg) | [dxf](dense.dxf) | [glb](dense.glb) | 4800 × 6000 × 880 | 4,496 | 58 KB |
+| pipes-only | [skp](pipes-only.skp) | [dwg](pipes-only.dwg) | [dxf](pipes-only.dxf) | [glb](pipes-only.glb) | 3600 × 6000 × 880 | 2,474 | 42 KB |
+| black | [skp](black.skp) | [dwg](black.dwg) | [dxf](black.dxf) | [glb](black.glb) | 3600 × 6000 × 880 | 2,340 | 56 KB |
 
 ```
 python -m exkit build pipe-ceiling length=6000 width=3600 drop=900 -f skp,dwg,glb

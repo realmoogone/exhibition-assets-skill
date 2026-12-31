@@ -2,11 +2,15 @@
 
 # recycling bins · 垃圾桶
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| station | [skp](station.skp) | [dwg](station.dwg) | [dxf](station.dxf) | [glb](station.glb) |
-| four | [skp](four.skp) | [dwg](four.dwg) | [dxf](four.dxf) | [glb](four.glb) |
-| round | [skp](round.skp) | [dwg](round.dwg) | [dxf](round.dxf) | [glb](round.glb) |
+scene set · shop window · 场景复原 · 橱窗
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| station | [skp](station.skp) | [dwg](station.dwg) | [dxf](station.dxf) | [glb](station.glb) | 810 × 410 × 1000 | 260 | 21 KB |
+| four | [skp](four.skp) | [dwg](four.dwg) | [dxf](four.dxf) | [glb](four.glb) | 1610 × 410 × 1000 | 468 | 28 KB |
+| round | [skp](round.skp) | [dwg](round.dwg) | [dxf](round.dxf) | [glb](round.glb) | 400 × 400 × 700 | 508 | 42 KB |
 
 ```
 python -m exkit build waste-bin compartments=2 width=400 height=1000 -f skp,dwg,glb

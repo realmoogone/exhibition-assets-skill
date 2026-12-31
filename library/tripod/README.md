@@ -2,12 +2,16 @@
 
 # tripod · 三脚架
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| camera | [skp](camera.skp) | [dwg](camera.dwg) | [dxf](camera.dxf) | [glb](camera.glb) |
-| bare | [skp](bare.skp) | [dwg](bare.dwg) | [dxf](bare.dxf) | [glb](bare.glb) |
-| low | [skp](low.skp) | [dwg](low.dwg) | [dxf](low.dxf) | [glb](low.glb) |
-| wood | [skp](wood.skp) | [dwg](wood.dwg) | [dxf](wood.dxf) | [glb](wood.glb) |
+scene set · shop window · 场景复原 · 橱窗
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| camera | [skp](camera.skp) | [dwg](camera.dwg) | [dxf](camera.dxf) | [glb](camera.glb) | 800 × 696 × 1378 | 1,204 | 93 KB |
+| bare | [skp](bare.skp) | [dwg](bare.dwg) | [dxf](bare.dxf) | [glb](bare.glb) | 800 × 696 × 1400 | 794 | 57 KB |
+| low | [skp](low.skp) | [dwg](low.dwg) | [dxf](low.dxf) | [glb](low.glb) | 630 × 548 × 578 | 1,188 | 84 KB |
+| wood | [skp](wood.skp) | [dwg](wood.dwg) | [dxf](wood.dxf) | [glb](wood.glb) | 800 × 696 × 1378 | 1,204 | 206 KB |
 
 ```
 python -m exkit build tripod height=1400 spread=900 camera=true -f skp,dwg,glb

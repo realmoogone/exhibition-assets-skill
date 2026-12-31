@@ -2,11 +2,15 @@
 
 # holographic display case · 全息展柜
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| three-sided | [skp](three-sided.skp) | [dwg](three-sided.dwg) | [dxf](three-sided.dxf) | [glb](three-sided.glb) |
-| pyramid | [skp](pyramid.skp) | [dwg](pyramid.dwg) | [dxf](pyramid.dxf) | [glb](pyramid.glb) |
-| front | [skp](front.skp) | [dwg](front.dwg) | [dxf](front.dxf) | [glb](front.glb) |
+exhibition hall · lobby · meeting room · 展厅 · 序厅 · 会议室
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| three-sided | [skp](three-sided.skp) | [dwg](three-sided.dwg) | [dxf](three-sided.dxf) | [glb](three-sided.glb) | 1200 × 1200 × 2100 | 230 | 18 KB |
+| pyramid | [skp](pyramid.skp) | [dwg](pyramid.dwg) | [dxf](pyramid.dxf) | [glb](pyramid.glb) | 900 × 900 × 2100 | 204 | 16 KB |
+| front | [skp](front.skp) | [dwg](front.dwg) | [dxf](front.dxf) | [glb](front.glb) | 1600 × 1600 × 2100 | 272 | 19 KB |
 
 ```
 python -m exkit build hologram-case width=1200 height=2100 base=850 -f skp,dwg,glb

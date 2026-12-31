@@ -2,12 +2,16 @@
 
 # steam locomotive · 蒸汽火车头
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| engine | [skp](engine.skp) | [dwg](engine.dwg) | [dxf](engine.dxf) | [glb](engine.glb) |
-| small | [skp](small.skp) | [dwg](small.dwg) | [dxf](small.dxf) | [glb](small.glb) |
-| five | [skp](five.skp) | [dwg](five.dwg) | [dxf](five.dxf) | [glb](five.glb) |
-| no-rails | [skp](no-rails.skp) | [dwg](no-rails.dwg) | [dxf](no-rails.dxf) | [glb](no-rails.glb) |
+industry museum · square · 工业博物馆 · 广场
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| engine | [skp](engine.skp) | [dwg](engine.dwg) | [dxf](engine.dxf) | [glb](engine.glb) | 8820 × 2800 × 3730 | 6,573 | 221 KB |
+| small | [skp](small.skp) | [dwg](small.dwg) | [dxf](small.dxf) | [glb](small.glb) | 2646 × 840 × 1119 | 6,573 | 220 KB |
+| five | [skp](five.skp) | [dwg](five.dwg) | [dxf](five.dxf) | [glb](five.glb) | 12128 × 3850 × 5129 | 8,665 | 223 KB |
+| no-rails | [skp](no-rails.skp) | [dwg](no-rails.dwg) | [dxf](no-rails.dxf) | [glb](no-rails.glb) | 8000 × 2800 × 3610 | 6,183 | 159 KB |
 
 ```
 python -m exkit build steam-train length=8000 drivers=3 rails=true -f skp,dwg,glb

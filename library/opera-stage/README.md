@@ -2,12 +2,16 @@
 
 # opera stage · 戏台
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| village | [skp](village.skp) | [dwg](village.dwg) | [dxf](village.dxf) | [glb](village.glb) |
-| low | [skp](low.skp) | [dwg](low.dwg) | [dxf](low.dxf) | [glb](low.glb) |
-| large | [skp](large.skp) | [dwg](large.dwg) | [dxf](large.dxf) | [glb](large.glb) |
-| plain | [skp](plain.skp) | [dwg](plain.dwg) | [dxf](plain.dxf) | [glb](plain.glb) |
+scene set · courtyard · entrance hall · 场景复原 · 庭院 · 序厅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| village | [skp](village.skp) | [dwg](village.dwg) | [dxf](village.dxf) | [glb](village.glb) | 9497 × 6465 × 8238 | 12,362 | 413 KB |
+| low | [skp](low.skp) | [dwg](low.dwg) | [dxf](low.dxf) | [glb](low.glb) | 8474 × 6465 × 7638 | 9,086 | 388 KB |
+| large | [skp](large.skp) | [dwg](large.dwg) | [dxf](large.dxf) | [glb](large.glb) | 13397 × 8160 × 10114 | 15,626 | 407 KB |
+| plain | [skp](plain.skp) | [dwg](plain.dwg) | [dxf](plain.dxf) | [glb](plain.glb) | 9497 × 6465 × 8238 | 12,330 | 495 KB |
 
 ```
 python -m exkit build opera-stage width=7000 depth=5000 platform=1000 -f skp,dwg,glb

@@ -2,11 +2,15 @@
 
 # bed · 床
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| double | [skp](double.skp) | [dwg](double.dwg) | [dxf](double.dxf) | [glb](double.glb) |
-| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) |
-| with-tables | [skp](with-tables.skp) | [dwg](with-tables.dwg) | [dxf](with-tables.dxf) | [glb](with-tables.glb) |
+lounge · hotel · home · 休息区 · 酒店 · 住宅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| double | [skp](double.skp) | [dwg](double.dwg) | [dxf](double.dxf) | [glb](double.glb) | 1880 × 2080 × 1100 | 828 | 175 KB |
+| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) | 980 × 2080 × 1100 | 686 | 176 KB |
+| with-tables | [skp](with-tables.skp) | [dwg](with-tables.dwg) | [dxf](with-tables.dxf) | [glb](with-tables.glb) | 2880 × 2080 × 1100 | 1,552 | 197 KB |
 
 ```
 python -m exkit build bed width=1800 length=2000 mattress=220 -f skp,dwg,glb

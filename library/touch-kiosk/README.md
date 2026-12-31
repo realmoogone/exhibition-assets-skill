@@ -2,11 +2,15 @@
 
 # touch kiosk · 触摸一体机
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| console | [skp](console.skp) | [dwg](console.dwg) | [dxf](console.dxf) | [glb](console.glb) |
-| portrait | [skp](portrait.skp) | [dwg](portrait.dwg) | [dxf](portrait.dxf) | [glb](portrait.glb) |
-| table | [skp](table.skp) | [dwg](table.dwg) | [dxf](table.dxf) | [glb](table.glb) |
+exhibition hall · lobby · meeting room · 展厅 · 序厅 · 会议室
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| console | [skp](console.skp) | [dwg](console.dwg) | [dxf](console.dxf) | [glb](console.glb) | 1032 × 568 × 1258 | 84 | 13 KB |
+| portrait | [skp](portrait.skp) | [dwg](portrait.dwg) | [dxf](portrait.dxf) | [glb](portrait.glb) | 865 × 420 × 1618 | 58 | 10 KB |
+| table | [skp](table.skp) | [dwg](table.dwg) | [dxf](table.dxf) | [glb](table.glb) | 1519 × 890 × 802 | 58 | 10 KB |
 
 ```
 python -m exkit build touch-kiosk inches=43 style=console height=950 -f skp,dwg,glb

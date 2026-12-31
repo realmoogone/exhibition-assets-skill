@@ -2,12 +2,16 @@
 
 # pipe with valve · 管道阀门
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) |
-| manifold | [skp](manifold.skp) | [dwg](manifold.dwg) | [dxf](manifold.dxf) | [glb](manifold.glb) |
-| straight | [skp](straight.skp) | [dwg](straight.dwg) | [dxf](straight.dxf) | [glb](straight.glb) |
-| large | [skp](large.skp) | [dwg](large.dwg) | [dxf](large.dxf) | [glb](large.glb) |
+scene set · shop window · 场景复原 · 橱窗
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) | 1260 × 165 × 790 | 1,484 | 87 KB |
+| manifold | [skp](manifold.skp) | [dwg](manifold.dwg) | [dxf](manifold.dxf) | [glb](manifold.glb) | 3260 × 165 × 790 | 4,106 | 89 KB |
+| straight | [skp](straight.skp) | [dwg](straight.dwg) | [dxf](straight.dxf) | [glb](straight.glb) | 1200 × 100 × 650 | 114 | 13 KB |
+| large | [skp](large.skp) | [dwg](large.dwg) | [dxf](large.dxf) | [glb](large.glb) | 2680 × 496 × 1270 | 1,568 | 93 KB |
 
 ```
 python -m exkit build pipe-valve diameter=100 length=1200 valves=1 -f skp,dwg,glb

@@ -2,12 +2,16 @@
 
 # round stool · 圆凳
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| four-leg | [skp](four-leg.skp) | [dwg](four-leg.dwg) | [dxf](four-leg.dxf) | [glb](four-leg.glb) |
-| three-leg | [skp](three-leg.skp) | [dwg](three-leg.dwg) | [dxf](three-leg.dxf) | [glb](three-leg.glb) |
-| soft | [skp](soft.skp) | [dwg](soft.dwg) | [dxf](soft.dxf) | [glb](soft.glb) |
-| counter | [skp](counter.skp) | [dwg](counter.dwg) | [dxf](counter.dxf) | [glb](counter.glb) |
+lounge · lobby · restaurant · 休息区 · 大堂 · 餐厅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| four-leg | [skp](four-leg.skp) | [dwg](four-leg.dwg) | [dxf](four-leg.dxf) | [glb](four-leg.glb) | 360 × 360 × 450 | 765 | 157 KB |
+| three-leg | [skp](three-leg.skp) | [dwg](three-leg.dwg) | [dxf](three-leg.dxf) | [glb](three-leg.glb) | 360 × 360 × 450 | 682 | 147 KB |
+| soft | [skp](soft.skp) | [dwg](soft.dwg) | [dxf](soft.dxf) | [glb](soft.glb) | 400 × 400 × 450 | 765 | 211 KB |
+| counter | [skp](counter.skp) | [dwg](counter.dwg) | [dxf](counter.dxf) | [glb](counter.glb) | 360 × 360 × 650 | 1,346 | 196 KB |
 
 ```
 python -m exkit build stool-round diameter=360 height=450 legs=4 -f skp,dwg,glb

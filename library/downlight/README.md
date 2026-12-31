@@ -2,11 +2,15 @@
 
 # recessed downlight · 筒灯
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) |
-| grid-3x3 | [skp](grid-3x3.skp) | [dwg](grid-3x3.dwg) | [dxf](grid-3x3.dxf) | [glb](grid-3x3.glb) |
-| large | [skp](large.skp) | [dwg](large.dwg) | [dxf](large.dxf) | [glb](large.glb) |
+exhibition hall · restaurant · home · 展厅 · 餐厅 · 住宅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) | 100 × 100 × 6 | 220 | 23 KB |
+| grid-3x3 | [skp](grid-3x3.skp) | [dwg](grid-3x3.dwg) | [dxf](grid-3x3.dxf) | [glb](grid-3x3.glb) | 2500 × 2500 × 6 | 1,980 | 24 KB |
+| large | [skp](large.skp) | [dwg](large.dwg) | [dxf](large.dxf) | [glb](large.glb) | 200 × 200 × 6 | 228 | 24 KB |
 
 ```
 python -m exkit build downlight columns=1 rows=1 spacing=1200 -f skp,dwg,glb

@@ -9,7 +9,7 @@ def build(m, p):
     def seg(x, w, h, n):
         with m.group(n):
             m.box(x, y+20, 100, w, 40, h-140, p.material, "front"); m.box(x, y+150, h-40, w, 300, 40, p.top_material, "counter"); m.box(x, y+60, 0, w-40, 30, 100, "dark", "toe")
-            if p.light: m.box(x, y+40, 90, w-60, 12, 10, "light", "light")
+            if p.light: m.box(x, y+40, 86, w-60, 12, 10, "light", "light")
             for s in (-1, 1): m.box(x+s*(w/2-15), y+40+(p.depth-40)/2, 0, 30, p.depth-40, min(h-40, 710), p.material, "side")
             if h > 800: m.box(x, y+40+(p.depth-40)/2, 710, w, p.depth-40, 30, p.top_material, "worktop")
     seg(x, H, p.height, "main")

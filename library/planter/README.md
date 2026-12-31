@@ -2,13 +2,17 @@
 
 # planter · 盆栽
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| blades | [skp](blades.skp) | [dwg](blades.dwg) | [dxf](blades.dxf) | [glb](blades.glb) |
-| bush | [skp](bush.skp) | [dwg](bush.dwg) | [dxf](bush.dxf) | [glb](bush.glb) |
-| tree | [skp](tree.skp) | [dwg](tree.dwg) | [dxf](tree.dxf) | [glb](tree.glb) |
-| trough | [skp](trough.skp) | [dwg](trough.dwg) | [dxf](trough.dxf) | [glb](trough.glb) |
-| empty | [skp](empty.skp) | [dwg](empty.dwg) | [dxf](empty.dxf) | [glb](empty.glb) |
+courtyard · square · park · 庭院 · 广场 · 公园
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| blades | [skp](blades.skp) | [dwg](blades.dwg) | [dxf](blades.dxf) | [glb](blades.glb) | 679 × 655 × 1028 | 736 | 145 KB |
+| bush | [skp](bush.skp) | [dwg](bush.dwg) | [dxf](bush.dxf) | [glb](bush.glb) | 542 × 531 × 862 | 1,648 | 349 KB |
+| tree | [skp](tree.skp) | [dwg](tree.dwg) | [dxf](tree.dxf) | [glb](tree.glb) | 1516 × 1678 × 2458 | 3,868 | 678 KB |
+| trough | [skp](trough.skp) | [dwg](trough.dwg) | [dxf](trough.dxf) | [glb](trough.glb) | 2057 × 548 × 887 | 3,550 | 650 KB |
+| empty | [skp](empty.skp) | [dwg](empty.dwg) | [dxf](empty.dxf) | [glb](empty.glb) | 400 × 400 × 420 | 256 | 77 KB |
 
 ```
 python -m exkit build planter shape=round size=400 length=1200 -f skp,dwg,glb

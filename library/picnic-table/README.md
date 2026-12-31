@@ -2,11 +2,15 @@
 
 # picnic table · 户外连体桌椅
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| park | [skp](park.skp) | [dwg](park.dwg) | [dxf](park.dxf) | [glb](park.glb) |
-| kids | [skp](kids.skp) | [dwg](kids.dwg) | [dxf](kids.dxf) | [glb](kids.glb) |
-| umbrella | [skp](umbrella.skp) | [dwg](umbrella.dwg) | [dxf](umbrella.dxf) | [glb](umbrella.glb) |
+lounge · restaurant · office · 休息区 · 餐厅 · 办公
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| park | [skp](park.skp) | [dwg](park.dwg) | [dxf](park.dxf) | [glb](park.glb) | 1800 × 1534 × 740 | 442 | 111 KB |
+| kids | [skp](kids.skp) | [dwg](kids.dwg) | [dxf](kids.dxf) | [glb](kids.glb) | 1200 × 1384 × 520 | 442 | 111 KB |
+| umbrella | [skp](umbrella.skp) | [dwg](umbrella.dwg) | [dxf](umbrella.dxf) | [glb](umbrella.glb) | 2402 × 2402 × 2500 | 1,244 | 213 KB |
 
 ```
 python -m exkit build picnic-table length=1800 table_width=750 height=740 -f skp,dwg,glb

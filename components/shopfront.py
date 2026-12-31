@@ -12,4 +12,4 @@ def build(m, p):
     holes.append(R(-d, d, e+q, h-q))
     outer = [(-w, 0), (-d, 0), (-d, e), (d, e), (d, 0), (w, 0), (w, h), (-w, h)]; m.prism(outer, -40, 40, p.material, "frame", "xz", holes)
     for g in holes: m.prism(g, -6, 6, "glass", "glass/pane", "xz")
-    for s in (-1, 1): x = s*d/2; m.prism(R(x-d/2+4, x+d/2-4, 8, e-4), -6, 6, "glass", "doors/leaf", "xz"); m.box(x, 0, 8, d-8, 30, 80, p.material, "doors/shoe"); m.rod((s*70, -45, 700), (s*70, -45, 1500), 12, "metal", "doors/pull"); [m.rod((s*70, -45, z), (s*70, -5, z), 8, "metal", "doors/pull-stud") for z in (800, 1400)]
+    for s in (-1, 1): x = s*d/2; m.prism(R(x-d/2+4, x+d/2-6, 8, e-4), -6, 6, "glass", "doors/leaf", "xz"); m.box(x, 0, 5, d-16, 30, 83, p.material, "doors/shoe"); m.rod((s*70, -45, 700), (s*70, -45, 1500), 12, "metal", "doors/pull"); [m.rod((s*70, -45, z), (s*70, -5, z), 8, "metal", "doors/pull-stud") for z in (800, 1400)]

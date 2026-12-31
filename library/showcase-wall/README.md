@@ -2,11 +2,15 @@
 
 # wall showcase · 沿墙通柜
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| standard | [skp](standard.skp) | [dwg](standard.dwg) | [dxf](standard.dxf) | [glb](standard.glb) |
-| scroll | [skp](scroll.skp) | [dwg](scroll.dwg) | [dxf](scroll.dxf) | [glb](scroll.glb) |
-| deep | [skp](deep.skp) | [dwg](deep.dwg) | [dxf](deep.dxf) | [glb](deep.glb) |
+exhibition hall · museum shop · 展厅 · 文创店
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| standard | [skp](standard.skp) | [dwg](standard.dwg) | [dxf](standard.dxf) | [glb](standard.glb) | 4500 × 900 × 3000 | 206 | 78 KB |
+| scroll | [skp](scroll.skp) | [dwg](scroll.dwg) | [dxf](scroll.dxf) | [glb](scroll.glb) | 7500 × 700 × 3000 | 218 | 80 KB |
+| deep | [skp](deep.skp) | [dwg](deep.dwg) | [dxf](deep.dxf) | [glb](deep.glb) | 4500 × 1600 × 3000 | 232 | 83 KB |
 
 ```
 python -m exkit build showcase-wall bays=3 bay_width=1500 depth=900 -f skp,dwg,glb

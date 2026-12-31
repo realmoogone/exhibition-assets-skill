@@ -2,11 +2,15 @@
 
 # chime bell rack · 编钟架
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| two-tier | [skp](two-tier.skp) | [dwg](two-tier.dwg) | [dxf](two-tier.dxf) | [glb](two-tier.glb) |
-| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) |
-| grand | [skp](grand.skp) | [dwg](grand.dwg) | [dxf](grand.dxf) | [glb](grand.glb) |
+music gallery · scene set · stage · 音乐展厅 · 场景复原 · 舞台
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| two-tier | [skp](two-tier.skp) | [dwg](two-tier.dwg) | [dxf](two-tier.dxf) | [glb](two-tier.glb) | 3700 × 640 × 1815 | 10,994 | 1269 KB |
+| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) | 2700 × 640 × 1015 | 4,222 | 568 KB |
+| grand | [skp](grand.skp) | [dwg](grand.dwg) | [dxf](grand.dxf) | [glb](grand.glb) | 7500 × 640 × 3065 | 18,400 | 2082 KB |
 
 ```
 python -m exkit build bell-rack tiers=2 bells=7 length=3200 -f skp,dwg,glb
@@ -21,6 +25,6 @@ python -m exkit build bell-rack tiers=2 bells=7 length=3200 -f skp,dwg,glb
 | `bell` | 420 | 100–1000 | largest bell height · 最大钟高 |
 | `taper` | 50 | 30–100 | smallest bell percent · 最小钟百分比 |
 | `material` | wood_dark | #rrggbb or a name | rack · 架 |
-| `bronze` | brass | #rrggbb or a name | bells · 钟 |
+| `bronze` | bronze | #rrggbb or a name | bells · 钟 |
 
 Fixed: Bells shrink evenly along each tier. A generic prop, not a copy of an excavated set.

@@ -2,13 +2,17 @@
 
 # cabinet · 柜子
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| sideboard | [skp](sideboard.skp) | [dwg](sideboard.dwg) | [dxf](sideboard.dxf) | [glb](sideboard.glb) |
-| chest | [skp](chest.skp) | [dwg](chest.dwg) | [dxf](chest.dxf) | [glb](chest.glb) |
-| wardrobe | [skp](wardrobe.skp) | [dwg](wardrobe.dwg) | [dxf](wardrobe.dxf) | [glb](wardrobe.glb) |
-| tv-unit | [skp](tv-unit.skp) | [dwg](tv-unit.dwg) | [dxf](tv-unit.dxf) | [glb](tv-unit.glb) |
-| file | [skp](file.skp) | [dwg](file.dwg) | [dxf](file.dxf) | [glb](file.glb) |
+museum shop · office · home · 文创店 · 办公 · 住宅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| sideboard | [skp](sideboard.skp) | [dwg](sideboard.dwg) | [dxf](sideboard.dxf) | [glb](sideboard.glb) | 1200 × 475 × 800 | 478 | 89 KB |
+| chest | [skp](chest.skp) | [dwg](chest.dwg) | [dxf](chest.dxf) | [glb](chest.glb) | 900 × 475 × 800 | 594 | 89 KB |
+| wardrobe | [skp](wardrobe.skp) | [dwg](wardrobe.dwg) | [dxf](wardrobe.dxf) | [glb](wardrobe.glb) | 2000 × 625 × 2400 | 594 | 89 KB |
+| tv-unit | [skp](tv-unit.skp) | [dwg](tv-unit.dwg) | [dxf](tv-unit.dxf) | [glb](tv-unit.glb) | 2000 × 425 × 450 | 594 | 89 KB |
+| file | [skp](file.skp) | [dwg](file.dwg) | [dxf](file.dxf) | [glb](file.glb) | 900 × 475 × 1800 | 362 | 16 KB |
 
 ```
 python -m exkit build cabinet width=1200 depth=450 height=800 -f skp,dwg,glb

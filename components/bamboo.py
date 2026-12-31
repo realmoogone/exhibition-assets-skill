@@ -19,11 +19,15 @@ META = dict(
     presets={"screen": {}, "single": dict(culms=1, length=200, width=200), "grove": dict(culms=24, length=3000, width=1500, leaves=6), "dry": dict(leaves=0, material="bamboo")},
 )
 
+def culm(p, g, k):
+    """One culm at the origin. Three of these are turned and repeated."""
+    q = Model(); r = p.diameter/2; h = p.height*(.8, .89, .97)[k]; b = .045*h; P = lambda t: (b*t*t, 0, h*t); n = max(4, round(h/330)); q.tube([P(i/5) for i in range(6)], r, p.material, "culms/culm", 10, r2=r*.45)
+    for i in range(1, n): e = P(i/n); w = r*(1-.55*i/n); q.cyl(e[0], e[1], e[2], w*1.14, max(3, r*.22), p.material, "culms/node", n=8)
+    for i in range(p.leaves):
+        e = P(.42+.56*i/max(1, p.leaves)); a = 2.4*i+g.uniform(-.4, .4); l = h*(.055, .075, .095)[i % 3]; t = (e[0]+l*math.cos(a), e[1]+l*math.sin(a), e[2]+l*.5); q.rod(e, t, 2.2, p.material, "leaves/twig", 4)
+        for s in (-.7, 0, .7): blade(q, t, (math.cos(a+s), math.sin(a+s), -.35), p.height*.045+40, p.height*.0036+8, 15)
+    return q
+
 def build(m, p):
-    g = random.Random(p.seed); r = p.diameter/2
-    for i in range(p.culms):
-        x = (((i+.5)/p.culms-.5)+g.uniform(-.3, .3)/p.culms)*p.length; y = g.uniform(-.5, .5)*p.width; h = p.height*g.uniform(.78, .97); b = g.uniform(-.05, .05)*h; c = g.uniform(-.03, .03)*h; P = lambda t: (x+b*t*t, y+c*t*t, h*t); n = max(4, round(h/330)); m.tube([P(k/6) for k in range(7)], r, p.material, "culms/culm", 10, r2=r*.45)
-        for k in range(1, n): q = P(k/n); w = r*(1-.55*k/n); m.cyl(q[0], q[1], q[2], w*1.14, max(3, r*.22), p.material, "culms/node", n=10)
-        for k in range(p.leaves):
-            q = P(.42+.56*k/max(1, p.leaves)); a = g.uniform(0, 6.28); L_ = h*g.uniform(.05, .1); e = (q[0]+L_*math.cos(a), q[1]+L_*math.sin(a), q[2]+L_*.5); m.rod(q, e, 2.2, p.material, "leaves/twig", 5)
-            for s in (-.7, 0, .7): blade(m, e, (math.cos(a+s), math.sin(a+s), -.35), h*.05+40, h*.004+8, 15)
+    g = random.Random(p.seed); Q = [culm(p, g, k) for k in range(min(3, p.culms))]
+    for i in range(p.culms): m.place(Q[i % len(Q)], (((i+.5)/p.culms-.5)+g.uniform(-.3, .3)/p.culms)*p.length, g.uniform(-.5, .5)*p.width, 0, g.uniform(0, 360))

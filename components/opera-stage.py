@@ -33,7 +33,7 @@ def build(m, p):
     if p.backdrop:
         y = D/2-c*2.2; m.box(0, y, z, W*.44, 60, H-500, "wood", "backdrop/screen"); m.box(0, y-35, z+H*.5, W*.36, 10, H*.3, "paper", "backdrop/panel")
     if p.rail:
-        for i in (-1, 1): m.place(m.sub("balustrade", length=D-3*c, height=900, style="lattice", material=p.material), i*(W/2-c), 0, z, 90, "rails")
+        for i in (-1, 1): m.place(m.sub("balustrade", length=D-3*c, height=900, style="lattice", material=p.material), i*(W/2-c), 0, z-2, 90, "rails")
     if p.steps:
         n = max(2, round(z/165)); q = Model(); [q.box(0, 280*(k+.5), 0, 1200, 280, z*(k+1)/n, "stone", "step") for k in range(n)]; m.place(q, W/2+80+280*n, D*.2, 0, 90, "steps")
     m.box(0, 0, z+H+180, W-300, D-300, 120, "wood_dark", "roof/frame"); m.place(m.sub("tile-roof", length=min(12000, W+1200), span=min(8000, D+1400), pitch=33, tile=240), 0, 0, z+H+300, 0, "roof")

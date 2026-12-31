@@ -2,11 +2,15 @@
 
 # industrial rack · 仓储货架
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| standard | [skp](standard.skp) | [dwg](standard.dwg) | [dxf](standard.dxf) | [glb](standard.glb) |
-| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) |
-| warehouse | [skp](warehouse.skp) | [dwg](warehouse.dwg) | [dxf](warehouse.dxf) | [glb](warehouse.glb) |
+museum shop · office · home · 文创店 · 办公 · 住宅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| standard | [skp](standard.skp) | [dwg](standard.dwg) | [dxf](standard.dxf) | [glb](standard.glb) | 2440 × 500 × 2000 | 1,092 | 81 KB |
+| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) | 1240 × 500 × 2000 | 624 | 80 KB |
+| warehouse | [skp](warehouse.skp) | [dwg](warehouse.dwg) | [dxf](warehouse.dxf) | [glb](warehouse.glb) | 7240 × 1000 × 4000 | 1,742 | 81 KB |
 
 ```
 python -m exkit build rack-industrial bays=2 levels=4 bay_width=1200 -f skp,dwg,glb

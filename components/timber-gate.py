@@ -12,11 +12,12 @@ META = dict(
         walls=L(1200, 0, 6000, "两侧墙长", "side wall length"),
         studs=N(5, 0, 9, "门钉路数", "door stud rows"),
         drums=B(True, "门枕石", "drum stones"),
+        eaves=E("straight", ["straight", "upturned"], "屋檐：平直、起翘", "eaves"),
         open=N(0, 0, 90, "开启角（度）", "door angle in degrees"),
         wall=M("white", "墙", "wall"),
         material=M("wood_dark"),
     ),
-    presets={"courtyard": {}, "village": dict(walls=600, studs=0, wall="grey"), "grand": dict(opening=3600, height=4200, depth=2600, studs=9, material="red"), "open": dict(open=80), "pavilion-gate": dict(walls=0)},
+    presets={"courtyard": {}, "village": dict(walls=600, studs=0, wall="grey"), "grand": dict(opening=3600, height=4200, depth=2600, studs=9, material="red"), "open": dict(open=80), "pavilion-gate": dict(walls=0), "upturned": dict(eaves="upturned"), "temple": dict(eaves="upturned", material="red", wall="#c9a24a", opening=3200, height=3600, depth=2400, studs=7)},
 )
 
 def build(m, p):
@@ -33,4 +34,4 @@ def build(m, p):
         for r in range(p.studs):
             for s in range(5): q.lathe([(28, 0), (20, 14), (1, 20)], 0, 0, "brass", "studs/stud", 10); t = q.parts[-1]; t.verts = [(-i*(w*(s+.7)/5.6)+v[0], -30-v[2], hd*(r+.7)/(p.studs+.4)+v[1]) for v in t.verts]; t.arcs = []; t.orient()
         m.place(q, i*(W/2-2), 0, 6, -i*p.open, "doors")
-    T = m.sub("tile-roof", length=min(12000, W+2*c+900), span=D+1000, pitch=30, overhang=300); m.place(T, 0, 0, H-c*.2, 0, "roof")
+    T = m.sub("hip-roof", length=max(W+2*c+1100, D+1200), depth=D+1200, rise=(D+1200)*.42, lift=380, tile=220) if p.eaves == "upturned" else m.sub("tile-roof", length=min(12000, W+2*c+900), span=D+1000, pitch=30, overhang=300); m.place(T, 0, 0, H-c*.2, 0, "roof")

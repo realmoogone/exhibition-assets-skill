@@ -2,12 +2,16 @@
 
 # chinese long table · 条案
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| scroll | [skp](scroll.skp) | [dwg](scroll.dwg) | [dxf](scroll.dxf) | [glb](scroll.glb) |
-| painting-table | [skp](painting-table.skp) | [dwg](painting-table.dwg) | [dxf](painting-table.dxf) | [glb](painting-table.glb) |
-| drawers | [skp](drawers.skp) | [dwg](drawers.dwg) | [dxf](drawers.dxf) | [glb](drawers.glb) |
-| low | [skp](low.skp) | [dwg](low.dwg) | [dxf](low.dxf) | [glb](low.glb) |
+lounge · restaurant · office · 休息区 · 餐厅 · 办公
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| scroll | [skp](scroll.skp) | [dwg](scroll.dwg) | [dxf](scroll.dxf) | [glb](scroll.glb) | 1824 × 420 × 925 | 416 | 101 KB |
+| painting-table | [skp](painting-table.skp) | [dwg](painting-table.dwg) | [dxf](painting-table.dxf) | [glb](painting-table.glb) | 1800 × 850 × 800 | 326 | 91 KB |
+| drawers | [skp](drawers.skp) | [dwg](drawers.dwg) | [dxf](drawers.dxf) | [glb](drawers.glb) | 1800 × 420 × 850 | 558 | 111 KB |
+| low | [skp](low.skp) | [dwg](low.dwg) | [dxf](low.dxf) | [glb](low.glb) | 1200 × 600 × 350 | 326 | 91 KB |
 
 ```
 python -m exkit build altar-table length=1800 depth=420 height=850 -f skp,dwg,glb

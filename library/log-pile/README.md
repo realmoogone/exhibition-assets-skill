@@ -2,11 +2,15 @@
 
 # log pile · 柴火堆
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| pyramid | [skp](pyramid.skp) | [dwg](pyramid.dwg) | [dxf](pyramid.dxf) | [glb](pyramid.glb) |
-| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) |
-| timber | [skp](timber.skp) | [dwg](timber.dwg) | [dxf](timber.dxf) | [glb](timber.glb) |
+scene set · shop window · 场景复原 · 橱窗
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| pyramid | [skp](pyramid.skp) | [dwg](pyramid.dwg) | [dxf](pyramid.dxf) | [glb](pyramid.glb) | 836 × 602 × 501 | 1,584 | 327 KB |
+| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) | 292 × 1398 × 300 | 88 | 142 KB |
+| timber | [skp](timber.skp) | [dwg](timber.dwg) | [dxf](timber.dxf) | [glb](timber.glb) | 2392 × 4000 × 1338 | 2,640 | 454 KB |
 
 ```
 python -m exkit build log-pile base=6 rows=4 diameter=140 -f skp,dwg,glb

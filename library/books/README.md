@@ -2,11 +2,15 @@
 
 # books · 书籍
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| row | [skp](row.skp) | [dwg](row.dwg) | [dxf](row.dxf) | [glb](row.glb) |
-| stack | [skp](stack.skp) | [dwg](stack.dwg) | [dxf](stack.dxf) | [glb](stack.glb) |
-| open | [skp](open.skp) | [dwg](open.dwg) | [dxf](open.dxf) | [glb](open.glb) |
+scene set · shop window · 场景复原 · 橱窗
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| row | [skp](row.skp) | [dwg](row.dwg) | [dxf](row.dxf) | [glb](row.glb) | 320 × 169 × 229 | 840 | 47 KB |
+| stack | [skp](stack.skp) | [dwg](stack.dwg) | [dxf](stack.dxf) | [glb](stack.glb) | 244 × 183 × 109 | 420 | 32 KB |
+| open | [skp](open.skp) | [dwg](open.dwg) | [dxf](open.dxf) | [glb](open.glb) | 340 × 240 × 20 | 16 | 7 KB |
 
 ```
 python -m exkit build books count=10 arrangement=row height=240 -f skp,dwg,glb

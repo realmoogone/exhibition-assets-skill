@@ -1,6 +1,6 @@
 import math, random
 from exkit import *
-from exkit.forms import blade, blob
+from exkit.forms import blade
 
 META = dict(
     zh="芦苇", en="reeds", category="plant", mount="floor",
@@ -18,12 +18,15 @@ META = dict(
     presets={"reeds": {}, "wheat": dict(type="wheat", height=900, stems=40), "cattail": dict(type="cattail"), "strip": dict(length=3000, stems=60, leaves=2)},
 )
 
+def stem(p, g, k):
+    """One plant at the origin. Four of these are turned and repeated."""
+    m = Model(); c = "wood_light"; h = p.height*(.72, .82, .91, 1)[k]; l = h*(.05, .09, .12, .15)[k]; P = lambda t: (l*t*t, 0, h*t); m.tube([P(0), P(.4), P(.8)], 4, c if p.type != "cattail" else "leaf", "stems/stem", 5, r2=2.4)
+    if p.type == "cattail": m.rod(P(.78), P(.92), 13, "ceramic", "plumes/head", 8); m.rod(P(.92), P(1), 2.5, c, "plumes/tip", 4)
+    elif p.type == "wheat": m.tube([P(.78), P(.8), P(.86), P(.93), P(1)], 9, "brass", "plumes/ear", 6, r2=3); [m.rod(P(.8+.05*i), (P(.8+.05*i)[0]+l*.2, s*h*.03, h*(.92+.05*i)), 1.2, "brass", "plumes/awn", 3) for i in range(3) for s in (-1, 1)]
+    else: m.tube([P(.76), P(.8), P(.85)], 7, "paper", "plumes/plume", 7, r2=p.height*.017); m.tube([P(.85), P(.9), P(.95), (P(1)[0]+l*.06, 0, p.height*(.72, .82, .91, 1)[k])], p.height*.017, "paper", "plumes/plume-tip", 7, r2=3)
+    for i in range(p.leaves): b = 2.4*i+g.uniform(-.5, .5); blade(m, P(.15+.16*i), (math.cos(b)*.5, math.sin(b)*.5, 1), p.height*.32, 20, p.height*.1)
+    return m
+
 def build(m, p):
-    g = random.Random(p.seed); c = "wood_light"
-    for i in range(p.stems):
-        x, y = g.uniform(-.5, .5)*p.length, g.uniform(-.5, .5)*p.width; h = p.height*g.uniform(.7, 1); a = g.uniform(0, 6.28); l = h*g.uniform(.04, .16); P = lambda t: (x+l*math.cos(a)*t*t, y+l*math.sin(a)*t*t, h*t); m.tube([P(0), P(.4), P(.8)], 4, c if p.type != "cattail" else "leaf", "stems/stem", 6, r2=2.4)
-        if p.type == "cattail": m.rod(P(.78), P(.92), 13, "ceramic", "plumes/head", 10); m.rod(P(.92), P(1), 2.5, c, "plumes/tip", 6)
-        elif p.type == "wheat":
-            for k in range(6): q = P(.8+.028*k); s = 1 if k % 2 else -1; blob(m, q[0]+s*4*math.cos(a+1.57), q[1]+s*4*math.sin(a+1.57), q[2], 5, 5, 12, g, .05, "brass", "plumes/grain", 0)
-        else: q = P(.76); e = P(1); m.tube([q, P(.84), P(.93), (e[0]+l*.4*math.cos(a), e[1]+l*.4*math.sin(a), e[2])], 26, "paper", "plumes/plume", 8, r2=5)
-        for k in range(p.leaves): b = g.uniform(0, 6.28); blade(m, P(.15+.16*k), (math.cos(b)*.5, math.sin(b)*.5, 1), h*.36, 20, h*.12)
+    g = random.Random(p.seed); Q = [stem(p, g, (3, 1, 2, 0)[k]) for k in range(min(4, p.stems))]
+    for i in range(p.stems): m.place(Q[i % len(Q)], g.uniform(-.5, .5)*p.length, g.uniform(-.5, .5)*p.width, 0, g.uniform(0, 360))

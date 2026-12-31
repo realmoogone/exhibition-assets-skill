@@ -2,11 +2,15 @@
 
 # VR headset · VR 头显
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| stand | [skp](stand.skp) | [dwg](stand.dwg) | [dxf](stand.dxf) | [glb](stand.glb) |
-| controllers | [skp](controllers.skp) | [dwg](controllers.dwg) | [dxf](controllers.dxf) | [glb](controllers.glb) |
-| loose | [skp](loose.skp) | [dwg](loose.dwg) | [dxf](loose.dxf) | [glb](loose.glb) |
+exhibition hall · lobby · meeting room · 展厅 · 序厅 · 会议室
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| stand | [skp](stand.skp) | [dwg](stand.dwg) | [dxf](stand.dxf) | [glb](stand.glb) | 209 × 245 × 376 | 685 | 116 KB |
+| controllers | [skp](controllers.skp) | [dwg](controllers.dwg) | [dxf](controllers.dxf) | [glb](controllers.glb) | 486 × 245 × 376 | 1,569 | 147 KB |
+| loose | [skp](loose.skp) | [dwg](loose.dwg) | [dxf](loose.dxf) | [glb](loose.glb) | 190 × 245 × 138 | 311 | 88 KB |
 
 ```
 python -m exkit build vr-headset width=190 strap=true controllers=false -f skp,dwg,glb

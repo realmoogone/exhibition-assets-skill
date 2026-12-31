@@ -2,12 +2,16 @@
 
 # hanging banners · 吊旗
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) |
-| row | [skp](row.skp) | [dwg](row.dwg) | [dxf](row.dxf) | [glb](row.glb) |
-| layered | [skp](layered.skp) | [dwg](layered.dwg) | [dxf](layered.dxf) | [glb](layered.glb) |
-| wide | [skp](wide.skp) | [dwg](wide.dwg) | [dxf](wide.dxf) | [glb](wide.glb) |
+lobby · corridor · outdoor · 序厅 · 走廊 · 室外
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) | 930 × 30 × 3540 | 158 | 17 KB |
+| row | [skp](row.skp) | [dwg](row.dwg) | [dxf](row.dxf) | [glb](row.glb) | 5730 × 30 × 3540 | 790 | 17 KB |
+| layered | [skp](layered.skp) | [dwg](layered.dwg) | [dxf](layered.dxf) | [glb](layered.glb) | 930 × 2130 × 3540 | 632 | 17 KB |
+| wide | [skp](wide.skp) | [dwg](wide.dwg) | [dxf](wide.dxf) | [glb](wide.glb) | 4030 × 30 × 2040 | 158 | 17 KB |
 
 ```
 python -m exkit build hanging-banner width=900 height=3000 count=1 -f skp,dwg,glb

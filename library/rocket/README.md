@@ -2,12 +2,16 @@
 
 # rocket · 火箭
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| boosters | [skp](boosters.skp) | [dwg](boosters.dwg) | [dxf](boosters.dxf) | [glb](boosters.glb) |
-| classic | [skp](classic.skp) | [dwg](classic.dwg) | [dxf](classic.dxf) | [glb](classic.glb) |
-| tall | [skp](tall.skp) | [dwg](tall.dwg) | [dxf](tall.dxf) | [glb](tall.glb) |
-| model | [skp](model.skp) | [dwg](model.dwg) | [dxf](model.dxf) | [glb](model.glb) |
+scene set · shop window · 场景复原 · 橱窗
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| boosters | [skp](boosters.skp) | [dwg](boosters.dwg) | [dxf](boosters.dxf) | [glb](boosters.glb) | 1881 × 1881 × 4000 | 2,116 | 118 KB |
+| classic | [skp](classic.skp) | [dwg](classic.dwg) | [dxf](classic.dxf) | [glb](classic.glb) | 1338 × 1338 × 4000 | 947 | 77 KB |
+| tall | [skp](tall.skp) | [dwg](tall.dwg) | [dxf](tall.dxf) | [glb](tall.glb) | 4232 × 4232 × 9000 | 2,446 | 145 KB |
+| model | [skp](model.skp) | [dwg](model.dwg) | [dxf](model.dxf) | [glb](model.glb) | 282 × 282 × 600 | 1,342 | 76 KB |
 
 ```
 python -m exkit build rocket height=4000 stages=2 boosters=4 -f skp,dwg,glb

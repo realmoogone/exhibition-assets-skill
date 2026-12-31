@@ -2,12 +2,16 @@
 
 # arched bridge · 石拱桥
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| garden | [skp](garden.skp) | [dwg](garden.dwg) | [dxf](garden.dxf) | [glb](garden.glb) |
-| wooden | [skp](wooden.skp) | [dwg](wooden.dwg) | [dxf](wooden.dxf) | [glb](wooden.glb) |
-| flat | [skp](flat.skp) | [dwg](flat.dwg) | [dxf](flat.dxf) | [glb](flat.glb) |
-| no-rail | [skp](no-rail.skp) | [dwg](no-rail.dwg) | [dxf](no-rail.dxf) | [glb](no-rail.glb) |
+courtyard · square · park · 庭院 · 广场 · 公园
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| garden | [skp](garden.skp) | [dwg](garden.dwg) | [dxf](garden.dxf) | [glb](garden.glb) | 5000 × 1600 × 1850 | 1,456 | 141 KB |
+| wooden | [skp](wooden.skp) | [dwg](wooden.dwg) | [dxf](wooden.dxf) | [glb](wooden.glb) | 5000 × 1600 × 1850 | 1,456 | 39 KB |
+| flat | [skp](flat.skp) | [dwg](flat.dwg) | [dxf](flat.dxf) | [glb](flat.glb) | 5000 × 1600 × 1350 | 1,387 | 131 KB |
+| no-rail | [skp](no-rail.skp) | [dwg](no-rail.dwg) | [dxf](no-rail.dxf) | [glb](no-rail.glb) | 3000 × 1600 × 960 | 164 | 74 KB |
 
 ```
 python -m exkit build stone-bridge length=5000 width=1600 rise=900 -f skp,dwg,glb

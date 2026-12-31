@@ -1,5 +1,5 @@
 # ExKit for SketchUp. In the Ruby Console:
-#   load 'C:/path/to/exhibition-design-assets/sketchup/exkit.rb'
+#   load 'C:/path/to/exhibition-assets-skill/sketchup/exkit.rb'
 #   ExKit.insert('sofa-modular', seats: 3)
 #   ExKit.update(seats: 4)            # changes the selected component in place
 #   ExKit.params                      # current values of the selected component
@@ -48,7 +48,9 @@ module ExKit
       data = scene(i.definition.get_attribute('exkit', 'id'), old.merge(params.map { |k, v| [k.to_s, v] }.to_h))
       operation('ExKit update') do |model|
         i.make_unique if i.definition.instances.length > 1
+        old = parts_of(i.definition)
         i.definition.entities.clear!
+        old.each { |d| model.definitions.remove(d) if d.instances.empty? } if model.definitions.respond_to?(:remove)
         fill(model, i.definition, data)
         i
       end
@@ -59,6 +61,11 @@ module ExKit
     end
 
     private
+
+    def parts_of(definition)
+      inside = definition.entities.grep(Sketchup::Group).flat_map { |g| g.entities.to_a } + definition.entities.to_a
+      inside.grep(Sketchup::ComponentInstance).map(&:definition).uniq.select { |d| d.get_attribute('exkit', 'mesh') }
+    end
 
     def selected
       i = Sketchup.active_model.selection.find { |e| e.is_a?(Sketchup::ComponentInstance) && e.definition.get_attribute('exkit', 'id') }
@@ -76,23 +83,31 @@ module ExKit
       raise
     end
 
-    def material(model, name, rgba)
-      key = "ex_#{name.delete('#')}"
+    def material(model, name, rgba, tex = nil)
+      key = "ex_#{name.delete('#@')}"
       model.materials[key] || model.materials.add(key).tap do |m|
         m.color = Sketchup::Color.new(*rgba[0, 3].map(&:to_i))
         m.alpha = rgba[3].to_f
+        file = tex && [tex['file'], File.join(ROOT, 'exkit', tex['file'].tr('\\', '/').split('/').last(2).join('/'))].find { |f| File.exist?(f) }
+        m.texture = [file, tex['mm'][0].to_f.mm, tex['mm'][1].to_f.mm] if file
       end
     end
 
     def fill(model, definition, data)
       groups = {}
+      defs = data['meshes'].map do |s|
+        d = model.definitions.add("#{data['id']}/part")
+        d.set_attribute('exkit', 'mesh', data['id'])
+        mesh(d.entities, s, material(model, s['material'], data['materials'][s['material']], (data['textures'] || {})[s['material']]))
+        d
+      end
       data['parts'].each do |p|
         *dir, leaf = p['name'].split('/')
         parent = definition.entities
         parent = (groups[dir[0]] ||= parent.add_group.tap { |x| x.name = dir[0] }).entities unless dir.empty?
-        g = parent.add_group
-        g.name = leaf
-        mesh(g.entities, p, material(model, p['material'], data['materials'][p['material']]))
+        a = p['matrix']
+        t = Geom::Transformation.new([0, 1, 2].flat_map { |j| [a[0][j], a[1][j], a[2][j], 0.0] } + a.map { |r| r[3].to_f.mm.to_f } + [1.0])
+        parent.add_instance(defs[p['mesh']], t).name = leaf
       end
       definition.set_attribute('exkit', 'id', data['id'])
       definition.set_attribute('exkit', 'params', JSON.generate(data['params']))
@@ -100,26 +115,50 @@ module ExKit
 
     def mesh(ents, part, mat)
       pts = part['vertices'].map { |v| Geom::Point3d.new(*v.map { |c| c.to_f.mm }) }
+      hide = (part['hide'] || []).map { |a, b| [key(pts[a]), key(pts[b])].sort }.to_h { |e| [e, true] }
+      add = lambda do |f, uv, face|
+        outer = f[0].map { |i| pts[i] }
+        face.reverse! if face && face.valid? && face.normal.dot(normal(outer)) < 0
+        paint(face, mat, outer, uv && uv[0])
+      end
       if ents.respond_to?(:build)
         ents.build do |b|
-          part['faces'].each { |f| paint(b.add_face(f[0].map { |i| pts[i] }, holes: f[1..-1].map { |h| h.map { |i| pts[i] } }), mat) }
+          part['faces'].each_with_index { |f, k| add.call(f, part['uv'] && part['uv'][k], b.add_face(f[0].map { |i| pts[i] }, holes: f[1..-1].map { |h| h.map { |i| pts[i] } })) }
         end
       else
-        part['faces'].each do |f|
+        part['faces'].each_with_index do |f, k|
           face = ents.add_face(f[0].map { |i| pts[i] })
           f[1..-1].each { |h| ents.add_face(h.map { |i| pts[i] }).erase! }
-          face.reverse! if face.valid? && face.normal.dot(normal(f[0].map { |i| pts[i] })) < 0
-          paint(face, mat)
+          add.call(f, part['uv'] && part['uv'][k], face)
         end
       end
       ents.grep(Sketchup::Edge).each do |e|
-        next unless e.faces.length == 2 && e.faces[0].normal.angle_between(e.faces[1].normal) < 41.degrees
-        e.soft = e.smooth = true
+        if e.faces.length < 2
+          e.hidden = true if hide[[key(e.start.position), key(e.end.position)].sort]
+          next
+        end
+        smooth = e.faces[0].normal.angle_between(e.faces[1].normal) < 41.degrees
+        e.smooth = true if smooth
+        e.soft = true if smooth || hide[[key(e.start.position), key(e.end.position)].sort]
       end
     end
 
-    def paint(face, mat)
-      face.material = face.back_material = mat if face
+    def key(p)
+      p.to_a.map { |c| (c.to_f * 200).round }
+    end
+
+    # Three corners far apart fix the texture on the face.
+    def paint(face, mat, pts, uv)
+      return unless face
+      face.material = face.back_material = mat
+      return unless uv && mat.texture
+      a = (1...pts.length).max_by { |i| pts[i].distance(pts[0]) }
+      b = ((1...pts.length).to_a - [a]).max_by { |i| ((pts[i] - pts[0]) * (pts[a] - pts[0])).length }
+      list = [0, a, b].flat_map { |i| [pts[i], Geom::Point3d.new(uv[i][0], uv[i][1], 1)] }
+      face.position_material(mat, list, true)
+      face.position_material(mat, list, false)
+    rescue ArgumentError
+      nil
     end
 
     def normal(pts)

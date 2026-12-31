@@ -2,10 +2,14 @@
 
 # table lamp · 台灯
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| shade | [skp](shade.skp) | [dwg](shade.dwg) | [dxf](shade.dxf) | [glb](shade.glb) |
-| task | [skp](task.skp) | [dwg](task.dwg) | [dxf](task.dxf) | [glb](task.glb) |
+exhibition hall · restaurant · home · 展厅 · 餐厅 · 住宅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| shade | [skp](shade.skp) | [dwg](shade.dwg) | [dxf](shade.dxf) | [glb](shade.glb) | 300 × 300 × 500 | 1,834 | 191 KB |
+| task | [skp](task.skp) | [dwg](task.dwg) | [dxf](task.dxf) | [glb](task.glb) | 174 × 349 × 592 | 1,110 | 90 KB |
 
 ```
 python -m exkit build desk-lamp style=shade height=500 diameter=300 -f skp,dwg,glb

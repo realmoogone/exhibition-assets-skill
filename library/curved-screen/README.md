@@ -2,12 +2,16 @@
 
 # curved projection screen · 弧幕
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| arc | [skp](arc.skp) | [dwg](arc.dwg) | [dxf](arc.dxf) | [glb](arc.glb) |
-| panorama | [skp](panorama.skp) | [dwg](panorama.dwg) | [dxf](panorama.dxf) | [glb](panorama.glb) |
-| shallow | [skp](shallow.skp) | [dwg](shallow.dwg) | [dxf](shallow.dxf) | [glb](shallow.glb) |
-| projected | [skp](projected.skp) | [dwg](projected.dwg) | [dxf](projected.dxf) | [glb](projected.glb) |
+exhibition hall · lobby · meeting room · 展厅 · 序厅 · 会议室
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| arc | [skp](arc.skp) | [dwg](arc.dwg) | [dxf](arc.dxf) | [glb](arc.glb) | 7101 × 2130 × 3400 | 518 | 44 KB |
+| panorama | [skp](panorama.skp) | [dwg](panorama.dwg) | [dxf](panorama.dxf) | [glb](panorama.glb) | 7200 × 6718 × 3400 | 1,238 | 90 KB |
+| shallow | [skp](shallow.skp) | [dwg](shallow.dwg) | [dxf](shallow.dxf) | [glb](shallow.glb) | 6846 × 904 × 3400 | 278 | 27 KB |
+| projected | [skp](projected.skp) | [dwg](projected.dwg) | [dxf](projected.dxf) | [glb](projected.glb) | 7101 × 5280 × 4070 | 746 | 51 KB |
 
 ```
 python -m exkit build curved-screen radius=4000 angle=120 height=3000 -f skp,dwg,glb

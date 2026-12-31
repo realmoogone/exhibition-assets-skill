@@ -2,12 +2,16 @@
 
 # niche wall · 壁龛展墙
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| grid | [skp](grid.skp) | [dwg](grid.dwg) | [dxf](grid.dxf) | [glb](grid.glb) |
-| arched | [skp](arched.skp) | [dwg](arched.dwg) | [dxf](arched.dxf) | [glb](arched.glb) |
-| sealed | [skp](sealed.skp) | [dwg](sealed.dwg) | [dxf](sealed.dxf) | [glb](sealed.glb) |
-| honeycomb-wall | [skp](honeycomb-wall.skp) | [dwg](honeycomb-wall.dwg) | [dxf](honeycomb-wall.dxf) | [glb](honeycomb-wall.glb) |
+exhibition hall · museum shop · 展厅 · 文创店
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| grid | [skp](grid.skp) | [dwg](grid.dwg) | [dxf](grid.dxf) | [glb](grid.glb) | 2850 × 270 × 2200 | 356 | 89 KB |
+| arched | [skp](arched.skp) | [dwg](arched.dwg) | [dxf](arched.dxf) | [glb](arched.glb) | 3500 × 270 × 1850 | 662 | 123 KB |
+| sealed | [skp](sealed.skp) | [dwg](sealed.dwg) | [dxf](sealed.dxf) | [glb](sealed.glb) | 2850 × 270 × 2200 | 404 | 91 KB |
+| honeycomb-wall | [skp](honeycomb-wall.skp) | [dwg](honeycomb-wall.dwg) | [dxf](honeycomb-wall.dxf) | [glb](honeycomb-wall.glb) | 2720 × 270 × 1820 | 1,268 | 107 KB |
 
 ```
 python -m exkit build niche-wall columns=4 rows=2 niche_width=400 -f skp,dwg,glb

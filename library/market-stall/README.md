@@ -2,11 +2,15 @@
 
 # market stall · 小吃摊
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| food | [skp](food.skp) | [dwg](food.dwg) | [dxf](food.dxf) | [glb](food.glb) |
-| double | [skp](double.skp) | [dwg](double.dwg) | [dxf](double.dxf) | [glb](double.glb) |
-| plain | [skp](plain.skp) | [dwg](plain.dwg) | [dxf](plain.dxf) | [glb](plain.glb) |
+courtyard · square · park · 庭院 · 广场 · 公园
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| food | [skp](food.skp) | [dwg](food.dwg) | [dxf](food.dxf) | [glb](food.glb) | 2120 × 1633 × 2378 | 1,086 | 121 KB |
+| double | [skp](double.skp) | [dwg](double.dwg) | [dxf](double.dxf) | [glb](double.glb) | 4120 × 1633 × 2378 | 1,886 | 122 KB |
+| plain | [skp](plain.skp) | [dwg](plain.dwg) | [dxf](plain.dxf) | [glb](plain.glb) | 2120 × 1633 × 2378 | 607 | 123 KB |
 
 ```
 python -m exkit build market-stall width=2000 depth=1200 height=2400 -f skp,dwg,glb

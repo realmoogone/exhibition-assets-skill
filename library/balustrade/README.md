@@ -2,13 +2,17 @@
 
 # balustrade · 栏杆
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| bars | [skp](bars.skp) | [dwg](bars.dwg) | [dxf](bars.dxf) | [glb](bars.glb) |
-| lattice | [skp](lattice.skp) | [dwg](lattice.dwg) | [dxf](lattice.dxf) | [glb](lattice.glb) |
-| stone | [skp](stone.skp) | [dwg](stone.dwg) | [dxf](stone.dxf) | [glb](stone.glb) |
-| cable | [skp](cable.skp) | [dwg](cable.dwg) | [dxf](cable.dxf) | [glb](cable.glb) |
-| panel | [skp](panel.skp) | [dwg](panel.dwg) | [dxf](panel.dxf) | [glb](panel.glb) |
+exhibition hall · entrance · 展厅 · 入口
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| bars | [skp](bars.skp) | [dwg](bars.dwg) | [dxf](bars.dxf) | [glb](bars.glb) | 3000 × 50 × 1050 | 806 | 14 KB |
+| lattice | [skp](lattice.skp) | [dwg](lattice.dwg) | [dxf](lattice.dxf) | [glb](lattice.glb) | 3000 × 90 × 1050 | 1,118 | 101 KB |
+| stone | [skp](stone.skp) | [dwg](stone.dwg) | [dxf](stone.dxf) | [glb](stone.glb) | 3018 × 198 × 1190 | 644 | 126 KB |
+| cable | [skp](cable.skp) | [dwg](cable.dwg) | [dxf](cable.dxf) | [glb](cable.glb) | 3000 × 50 × 1050 | 830 | 14 KB |
+| panel | [skp](panel.skp) | [dwg](panel.dwg) | [dxf](panel.dxf) | [glb](panel.glb) | 3000 × 70 × 1050 | 182 | 11 KB |
 
 ```
 python -m exkit build balustrade length=3000 height=1050 style=bars -f skp,dwg,glb

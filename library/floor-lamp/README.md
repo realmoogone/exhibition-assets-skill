@@ -2,11 +2,15 @@
 
 # floor lamp · 落地灯
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| tripod | [skp](tripod.skp) | [dwg](tripod.dwg) | [dxf](tripod.dxf) | [glb](tripod.glb) |
-| studio | [skp](studio.skp) | [dwg](studio.dwg) | [dxf](studio.dxf) | [glb](studio.glb) |
-| column | [skp](column.skp) | [dwg](column.dwg) | [dxf](column.dxf) | [glb](column.glb) |
+exhibition hall · restaurant · home · 展厅 · 餐厅 · 住宅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| tripod | [skp](tripod.skp) | [dwg](tripod.dwg) | [dxf](tripod.dxf) | [glb](tripod.glb) | 577 × 531 × 1600 | 682 | 138 KB |
+| studio | [skp](studio.skp) | [dwg](studio.dwg) | [dxf](studio.dxf) | [glb](studio.glb) | 577 × 512 × 1606 | 872 | 158 KB |
+| column | [skp](column.skp) | [dwg](column.dwg) | [dxf](column.dxf) | [glb](column.glb) | 400 × 400 × 1600 | 438 | 38 KB |
 
 ```
 python -m exkit build floor-lamp height=1600 base=tripod head=drum -f skp,dwg,glb

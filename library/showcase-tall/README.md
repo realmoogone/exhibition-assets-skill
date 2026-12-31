@@ -2,12 +2,16 @@
 
 # free-standing showcase · 独立立柜
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| column | [skp](column.skp) | [dwg](column.dwg) | [dxf](column.dxf) | [glb](column.glb) |
-| wide | [skp](wide.skp) | [dwg](wide.dwg) | [dxf](wide.dxf) | [glb](wide.glb) |
-| shelved | [skp](shelved.skp) | [dwg](shelved.dwg) | [dxf](shelved.dxf) | [glb](shelved.glb) |
-| garment | [skp](garment.skp) | [dwg](garment.dwg) | [dxf](garment.dxf) | [glb](garment.glb) |
+exhibition hall · museum shop · 展厅 · 文创店
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| column | [skp](column.skp) | [dwg](column.dwg) | [dxf](column.dxf) | [glb](column.glb) | 800 × 800 × 2200 | 134 | 76 KB |
+| wide | [skp](wide.skp) | [dwg](wide.dwg) | [dxf](wide.dxf) | [glb](wide.glb) | 2000 × 800 × 2200 | 134 | 76 KB |
+| shelved | [skp](shelved.skp) | [dwg](shelved.dwg) | [dxf](shelved.dxf) | [glb](shelved.glb) | 1000 × 500 × 2200 | 152 | 77 KB |
+| garment | [skp](garment.skp) | [dwg](garment.dwg) | [dxf](garment.dxf) | [glb](garment.glb) | 1200 × 1200 × 2600 | 134 | 76 KB |
 
 ```
 python -m exkit build showcase-tall width=800 depth=800 height=2200 -f skp,dwg,glb

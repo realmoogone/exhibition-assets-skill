@@ -2,12 +2,16 @@
 
 # table showcase · 桌式展柜
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| legs | [skp](legs.skp) | [dwg](legs.dwg) | [dxf](legs.dxf) | [glb](legs.glb) |
-| solid | [skp](solid.skp) | [dwg](solid.dwg) | [dxf](solid.dxf) | [glb](solid.glb) |
-| long | [skp](long.skp) | [dwg](long.dwg) | [dxf](long.dxf) | [glb](long.glb) |
-| high-hood | [skp](high-hood.skp) | [dwg](high-hood.dwg) | [dxf](high-hood.dxf) | [glb](high-hood.glb) |
+exhibition hall · museum shop · 展厅 · 文创店
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| legs | [skp](legs.skp) | [dwg](legs.dwg) | [dxf](legs.dxf) | [glb](legs.glb) | 1500 × 700 × 1100 | 270 | 142 KB |
+| solid | [skp](solid.skp) | [dwg](solid.dwg) | [dxf](solid.dxf) | [glb](solid.glb) | 1500 × 700 × 1100 | 114 | 75 KB |
+| long | [skp](long.skp) | [dwg](long.dwg) | [dxf](long.dxf) | [glb](long.glb) | 3000 × 700 × 1100 | 322 | 142 KB |
+| high-hood | [skp](high-hood.skp) | [dwg](high-hood.dwg) | [dxf](high-hood.dxf) | [glb](high-hood.glb) | 1500 × 900 × 1500 | 270 | 142 KB |
 
 ```
 python -m exkit build showcase-table length=1500 depth=700 height=1100 -f skp,dwg,glb

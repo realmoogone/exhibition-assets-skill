@@ -2,12 +2,16 @@
 
 # coffee table · 茶几
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| rounded | [skp](rounded.skp) | [dwg](rounded.dwg) | [dxf](rounded.dxf) | [glb](rounded.glb) |
-| oval | [skp](oval.skp) | [dwg](oval.dwg) | [dxf](oval.dxf) | [glb](oval.glb) |
-| stone | [skp](stone.skp) | [dwg](stone.dwg) | [dxf](stone.dxf) | [glb](stone.glb) |
-| glass | [skp](glass.skp) | [dwg](glass.dwg) | [dxf](glass.dxf) | [glb](glass.glb) |
+lounge · restaurant · office · 休息区 · 餐厅 · 办公
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| rounded | [skp](rounded.skp) | [dwg](rounded.dwg) | [dxf](rounded.dxf) | [glb](rounded.glb) | 1200 × 600 × 380 | 348 | 95 KB |
+| oval | [skp](oval.skp) | [dwg](oval.dwg) | [dxf](oval.dxf) | [glb](oval.glb) | 1200 × 600 × 380 | 286 | 89 KB |
+| stone | [skp](stone.skp) | [dwg](stone.dwg) | [dxf](stone.dxf) | [glb](stone.glb) | 1000 × 1000 × 380 | 348 | 75 KB |
+| glass | [skp](glass.skp) | [dwg](glass.dwg) | [dxf](glass.dxf) | [glb](glass.glb) | 1200 × 600 × 380 | 276 | 19 KB |
 
 ```
 python -m exkit build coffee-table length=1200 depth=600 height=380 -f skp,dwg,glb

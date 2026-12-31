@@ -2,11 +2,15 @@
 
 # glass balustrade · 玻璃护栏
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| frameless | [skp](frameless.skp) | [dwg](frameless.dwg) | [dxf](frameless.dxf) | [glb](frameless.glb) |
-| low-museum | [skp](low-museum.skp) | [dwg](low-museum.dwg) | [dxf](low-museum.dxf) | [glb](low-museum.glb) |
-| posts | [skp](posts.skp) | [dwg](posts.dwg) | [dxf](posts.dxf) | [glb](posts.glb) |
+exhibition hall · entrance · 展厅 · 入口
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| frameless | [skp](frameless.skp) | [dwg](frameless.dwg) | [dxf](frameless.dxf) | [glb](frameless.glb) | 3000 × 60 × 1100 | 70 | 10 KB |
+| low-museum | [skp](low-museum.skp) | [dwg](low-museum.dwg) | [dxf](low-museum.dxf) | [glb](low-museum.glb) | 3000 × 60 × 450 | 44 | 8 KB |
+| posts | [skp](posts.skp) | [dwg](posts.dwg) | [dxf](posts.dxf) | [glb](posts.glb) | 3000 × 60 × 1100 | 174 | 12 KB |
 
 ```
 python -m exkit build glass-barrier length=3000 height=1100 panel=1200 -f skp,dwg,glb

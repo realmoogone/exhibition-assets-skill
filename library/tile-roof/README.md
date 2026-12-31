@@ -2,11 +2,15 @@
 
 # tiled roof · 瓦屋顶
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| gable | [skp](gable.skp) | [dwg](gable.dwg) | [dxf](gable.dxf) | [glb](gable.glb) |
-| eave | [skp](eave.skp) | [dwg](eave.dwg) | [dxf](eave.dxf) | [glb](eave.glb) |
-| wall-coping | [skp](wall-coping.skp) | [dwg](wall-coping.dwg) | [dxf](wall-coping.dxf) | [glb](wall-coping.glb) |
+scene set · courtyard · entrance hall · 场景复原 · 庭院 · 序厅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| gable | [skp](gable.skp) | [dwg](gable.dwg) | [dxf](gable.dxf) | [glb](gable.glb) | 3204 × 1662 × 851 | 952 | 55 KB |
+| eave | [skp](eave.skp) | [dwg](eave.dwg) | [dxf](eave.dxf) | [glb](eave.glb) | 3204 × 947 × 1002 | 848 | 116 KB |
+| wall-coping | [skp](wall-coping.skp) | [dwg](wall-coping.dwg) | [dxf](wall-coping.dxf) | [glb](wall-coping.glb) | 3204 × 662 × 563 | 1,144 | 55 KB |
 
 ```
 python -m exkit build tile-roof length=3000 span=1600 pitch=30 -f skp,dwg,glb

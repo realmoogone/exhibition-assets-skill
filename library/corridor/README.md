@@ -2,12 +2,16 @@
 
 # covered walkway · 连廊
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| open | [skp](open.skp) | [dwg](open.dwg) | [dxf](open.dxf) | [glb](open.glb) |
-| wall-side | [skp](wall-side.skp) | [dwg](wall-side.dwg) | [dxf](wall-side.dxf) | [glb](wall-side.glb) |
-| short | [skp](short.skp) | [dwg](short.dwg) | [dxf](short.dxf) | [glb](short.glb) |
-| red | [skp](red.skp) | [dwg](red.dwg) | [dxf](red.dxf) | [glb](red.glb) |
+scene set · courtyard · entrance hall · 场景复原 · 庭院 · 序厅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| open | [skp](open.skp) | [dwg](open.dwg) | [dxf](open.dxf) | [glb](open.glb) | 10474 × 2762 × 4098 | 8,192 | 338 KB |
+| wall-side | [skp](wall-side.skp) | [dwg](wall-side.dwg) | [dxf](wall-side.dxf) | [glb](wall-side.glb) | 10474 × 2762 × 4098 | 8,010 | 341 KB |
+| short | [skp](short.skp) | [dwg](short.dwg) | [dxf](short.dxf) | [glb](short.glb) | 5674 × 2762 × 4098 | 4,492 | 332 KB |
+| red | [skp](red.skp) | [dwg](red.dwg) | [dxf](red.dxf) | [glb](red.glb) | 11674 × 2762 × 4098 | 8,896 | 274 KB |
 
 ```
 python -m exkit build corridor bays=4 bay=2400 depth=1800 -f skp,dwg,glb

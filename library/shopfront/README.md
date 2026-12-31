@@ -2,11 +2,15 @@
 
 # glass shopfront · 玻璃门面
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| shop | [skp](shop.skp) | [dwg](shop.dwg) | [dxf](shop.dxf) | [glb](shop.glb) |
-| wide | [skp](wide.skp) | [dwg](wide.dwg) | [dxf](wide.dxf) | [glb](wide.glb) |
-| slim | [skp](slim.skp) | [dwg](slim.dwg) | [dxf](slim.dxf) | [glb](slim.glb) |
+shop · home · scene set · 商店 · 住宅 · 场景复原
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| shop | [skp](shop.skp) | [dwg](shop.dwg) | [dxf](shop.dxf) | [glb](shop.glb) | 4800 × 97 × 3000 | 402 | 24 KB |
+| wide | [skp](wide.skp) | [dwg](wide.dwg) | [dxf](wide.dxf) | [glb](wide.glb) | 9600 × 97 × 3600 | 438 | 26 KB |
+| slim | [skp](slim.skp) | [dwg](slim.dwg) | [dxf](slim.dxf) | [glb](slim.glb) | 4800 × 97 × 3000 | 402 | 24 KB |
 
 ```
 python -m exkit build shopfront width=4800 height=3000 door_width=1600 -f skp,dwg,glb

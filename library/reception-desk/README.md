@@ -2,11 +2,15 @@
 
 # reception desk · 接待台
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| standard | [skp](standard.skp) | [dwg](standard.dwg) | [dxf](standard.dxf) | [glb](standard.glb) |
-| accessible | [skp](accessible.skp) | [dwg](accessible.dwg) | [dxf](accessible.dxf) | [glb](accessible.glb) |
-| wood | [skp](wood.skp) | [dwg](wood.dwg) | [dxf](wood.dxf) | [glb](wood.glb) |
+lounge · restaurant · office · 休息区 · 餐厅 · 办公
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| standard | [skp](standard.skp) | [dwg](standard.dwg) | [dxf](standard.dxf) | [glb](standard.glb) | 2400 × 750 × 1080 | 162 | 65 KB |
+| accessible | [skp](accessible.skp) | [dwg](accessible.dwg) | [dxf](accessible.dxf) | [glb](accessible.glb) | 3600 × 750 × 1080 | 298 | 72 KB |
+| wood | [skp](wood.skp) | [dwg](wood.dwg) | [dxf](wood.dxf) | [glb](wood.glb) | 2400 × 750 × 1080 | 162 | 134 KB |
 
 ```
 python -m exkit build reception-desk length=2400 depth=750 height=1080 -f skp,dwg,glb

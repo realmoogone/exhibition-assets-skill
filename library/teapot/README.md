@@ -2,12 +2,16 @@
 
 # teapot · 茶壶
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| side | [skp](side.skp) | [dwg](side.dwg) | [dxf](side.dxf) | [glb](side.glb) |
-| overhead | [skp](overhead.skp) | [dwg](overhead.dwg) | [dxf](overhead.dxf) | [glb](overhead.glb) |
-| set | [skp](set.skp) | [dwg](set.dwg) | [dxf](set.dxf) | [glb](set.glb) |
-| giant | [skp](giant.skp) | [dwg](giant.dwg) | [dxf](giant.dxf) | [glb](giant.glb) |
+scene set · shop window · 场景复原 · 橱窗
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| side | [skp](side.skp) | [dwg](side.dwg) | [dxf](side.dxf) | [glb](side.glb) | 250 × 151 × 134 | 2,551 | 325 KB |
+| overhead | [skp](overhead.skp) | [dwg](overhead.dwg) | [dxf](overhead.dxf) | [glb](overhead.glb) | 203 × 151 × 221 | 2,500 | 316 KB |
+| set | [skp](set.skp) | [dwg](set.dwg) | [dxf](set.dxf) | [glb](set.glb) | 418 × 317 × 152 | 4,827 | 414 KB |
+| giant | [skp](giant.skp) | [dwg](giant.dwg) | [dxf](giant.dxf) | [glb](giant.glb) | 1504 × 904 × 874 | 2,981 | 372 KB |
 
 ```
 python -m exkit build teapot width=150 height=100 handle=side -f skp,dwg,glb

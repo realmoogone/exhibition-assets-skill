@@ -2,13 +2,17 @@
 
 # stele · 石碑
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| round | [skp](round.skp) | [dwg](round.dwg) | [dxf](round.dxf) | [glb](round.glb) |
-| square | [skp](square.skp) | [dwg](square.dwg) | [dxf](square.dxf) | [glb](square.glb) |
-| tortoise | [skp](tortoise.skp) | [dwg](tortoise.dwg) | [dxf](tortoise.dxf) | [glb](tortoise.glb) |
-| slab | [skp](slab.skp) | [dwg](slab.dwg) | [dxf](slab.dxf) | [glb](slab.glb) |
-| obelisk | [skp](obelisk.skp) | [dwg](obelisk.dwg) | [dxf](obelisk.dxf) | [glb](obelisk.glb) |
+scene set · courtyard · entrance hall · 场景复原 · 庭院 · 序厅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| round | [skp](round.skp) | [dwg](round.dwg) | [dxf](round.dxf) | [glb](round.glb) | 1120 × 528 × 2200 | 239 | 82 KB |
+| square | [skp](square.skp) | [dwg](square.dwg) | [dxf](square.dxf) | [glb](square.glb) | 1120 × 528 × 2200 | 116 | 64 KB |
+| tortoise | [skp](tortoise.skp) | [dwg](tortoise.dwg) | [dxf](tortoise.dxf) | [glb](tortoise.glb) | 1152 × 2017 × 2800 | 583 | 121 KB |
+| slab | [skp](slab.skp) | [dwg](slab.dwg) | [dxf](slab.dxf) | [glb](slab.glb) | 800 × 220 × 1400 | 65 | 60 KB |
+| obelisk | [skp](obelisk.skp) | [dwg](obelisk.dwg) | [dxf](obelisk.dxf) | [glb](obelisk.glb) | 1120 × 528 × 2200 | 131 | 67 KB |
 
 ```
 python -m exkit build stele height=2200 width=800 thickness=220 -f skp,dwg,glb

@@ -2,11 +2,15 @@
 
 # fountain · 水景喷泉
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| tiered | [skp](tiered.skp) | [dwg](tiered.dwg) | [dxf](tiered.dxf) | [glb](tiered.glb) |
-| basin | [skp](basin.skp) | [dwg](basin.dwg) | [dxf](basin.dxf) | [glb](basin.glb) |
-| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) |
+courtyard · square · park · 庭院 · 广场 · 公园
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| tiered | [skp](tiered.skp) | [dwg](tiered.dwg) | [dxf](tiered.dxf) | [glb](tiered.glb) | 2496 × 2496 × 1800 | 1,198 | 188 KB |
+| basin | [skp](basin.skp) | [dwg](basin.dwg) | [dxf](basin.dxf) | [glb](basin.glb) | 2496 × 2496 × 941 | 1,272 | 174 KB |
+| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) | 2496 × 2496 × 1200 | 872 | 152 KB |
 
 ```
 python -m exkit build fountain diameter=2400 height=1800 tiers=2 -f skp,dwg,glb

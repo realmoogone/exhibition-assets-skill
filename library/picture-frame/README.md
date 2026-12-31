@@ -2,12 +2,16 @@
 
 # picture frame · 画框
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| print | [skp](print.skp) | [dwg](print.dwg) | [dxf](print.dxf) | [glb](print.glb) |
-| oil | [skp](oil.skp) | [dwg](oil.dwg) | [dxf](oil.dxf) | [glb](oil.glb) |
-| bevel | [skp](bevel.skp) | [dwg](bevel.dwg) | [dxf](bevel.dxf) | [glb](bevel.glb) |
-| large | [skp](large.skp) | [dwg](large.dwg) | [dxf](large.dxf) | [glb](large.glb) |
+exhibition hall · museum shop · 展厅 · 文创店
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| print | [skp](print.skp) | [dwg](print.dwg) | [dxf](print.dxf) | [glb](print.glb) | 780 × 35 × 980 | 82 | 67 KB |
+| oil | [skp](oil.skp) | [dwg](oil.dwg) | [dxf](oil.dxf) | [glb](oil.glb) | 1380 × 60 × 1080 | 74 | 11 KB |
+| bevel | [skp](bevel.skp) | [dwg](bevel.dwg) | [dxf](bevel.dxf) | [glb](bevel.glb) | 820 × 35 × 1020 | 90 | 68 KB |
+| large | [skp](large.skp) | [dwg](large.dwg) | [dxf](large.dxf) | [glb](large.glb) | 2180 × 35 × 1680 | 82 | 67 KB |
 
 ```
 python -m exkit build picture-frame width=600 height=800 frame=30 -f skp,dwg,glb

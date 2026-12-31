@@ -2,12 +2,16 @@
 
 # tea table set · 茶席
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| set | [skp](set.skp) | [dwg](set.dwg) | [dxf](set.dxf) | [glb](set.glb) |
-| low | [skp](low.skp) | [dwg](low.dwg) | [dxf](low.dxf) | [glb](low.glb) |
-| long | [skp](long.skp) | [dwg](long.dwg) | [dxf](long.dxf) | [glb](long.glb) |
-| bare | [skp](bare.skp) | [dwg](bare.dwg) | [dxf](bare.dxf) | [glb](bare.glb) |
+ready to place as a group · 整组摆放
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| set | [skp](set.skp) | [dwg](set.dwg) | [dxf](set.dxf) | [glb](set.glb) | 1800 × 1620 × 1432 | 9,145 | 939 KB |
+| low | [skp](low.skp) | [dwg](low.dwg) | [dxf](low.dxf) | [glb](low.glb) | 1800 × 1780 × 1062 | 6,854 | 682 KB |
+| long | [skp](long.skp) | [dwg](long.dwg) | [dxf](long.dxf) | [glb](long.glb) | 3200 × 1620 × 1432 | 10,678 | 939 KB |
+| bare | [skp](bare.skp) | [dwg](bare.dwg) | [dxf](bare.dxf) | [glb](bare.glb) | 1800 × 1620 × 730 | 3,393 | 428 KB |
 
 ```
 python -m exkit build tea-room length=1800 seats=4 low=false -f skp,dwg,glb

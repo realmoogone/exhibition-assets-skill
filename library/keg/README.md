@@ -2,11 +2,15 @@
 
 # beer keg · 啤酒桶
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) |
-| slim | [skp](slim.skp) | [dwg](slim.dwg) | [dxf](slim.dxf) | [glb](slim.glb) |
-| stack | [skp](stack.skp) | [dwg](stack.dwg) | [dxf](stack.dxf) | [glb](stack.glb) |
+scene set · shop window · 场景复原 · 橱窗
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) | 400 × 400 × 530 | 796 | 50 KB |
+| slim | [skp](slim.skp) | [dwg](slim.dwg) | [dxf](slim.dxf) | [glb](slim.glb) | 240 × 240 × 560 | 796 | 50 KB |
+| stack | [skp](stack.skp) | [dwg](stack.dwg) | [dxf](stack.dxf) | [glb](stack.glb) | 1630 × 400 × 1590 | 9,552 | 53 KB |
 
 ```
 python -m exkit build keg diameter=400 height=530 columns=1 -f skp,dwg,glb

@@ -2,12 +2,16 @@
 
 # workstation cluster · 办公工位
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| four-person | [skp](four-person.skp) | [dwg](four-person.dwg) | [dxf](four-person.dxf) | [glb](four-person.glb) |
-| six-person | [skp](six-person.skp) | [dwg](six-person.dwg) | [dxf](six-person.dxf) | [glb](six-person.glb) |
-| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) |
-| bare-row | [skp](bare-row.skp) | [dwg](bare-row.dwg) | [dxf](bare-row.dxf) | [glb](bare-row.glb) |
+lounge · restaurant · office · 休息区 · 餐厅 · 办公
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| four-person | [skp](four-person.skp) | [dwg](four-person.dwg) | [dxf](four-person.dxf) | [glb](four-person.glb) | 2796 × 2619 × 1200 | 5,760 | 203 KB |
+| six-person | [skp](six-person.skp) | [dwg](six-person.dwg) | [dxf](six-person.dxf) | [glb](six-person.glb) | 4196 × 2619 × 1200 | 8,562 | 206 KB |
+| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) | 1396 × 1323 × 1200 | 1,492 | 192 KB |
+| bare-row | [skp](bare-row.skp) | [dwg](bare-row.dwg) | [dxf](bare-row.dxf) | [glb](bare-row.glb) | 5596 × 728 × 1115 | 598 | 137 KB |
 
 ```
 python -m exkit build workstation columns=2 double=true desk_width=1400 -f skp,dwg,glb

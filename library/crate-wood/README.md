@@ -2,11 +2,15 @@
 
 # wooden crate · 木箱
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| open | [skp](open.skp) | [dwg](open.dwg) | [dxf](open.dxf) | [glb](open.glb) |
-| closed | [skp](closed.skp) | [dwg](closed.dwg) | [dxf](closed.dxf) | [glb](closed.glb) |
-| fruit | [skp](fruit.skp) | [dwg](fruit.dwg) | [dxf](fruit.dxf) | [glb](fruit.glb) |
+scene set · shop window · 场景复原 · 橱窗
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| open | [skp](open.skp) | [dwg](open.dwg) | [dxf](open.dxf) | [glb](open.glb) | 600 × 400 × 350 | 546 | 98 KB |
+| closed | [skp](closed.skp) | [dwg](closed.dwg) | [dxf](closed.dxf) | [glb](closed.glb) | 900 × 630 × 615 | 728 | 116 KB |
+| fruit | [skp](fruit.skp) | [dwg](fruit.dwg) | [dxf](fruit.dxf) | [glb](fruit.glb) | 500 × 350 × 280 | 442 | 98 KB |
 
 ```
 python -m exkit build crate-wood length=600 width=400 height=350 -f skp,dwg,glb

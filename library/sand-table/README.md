@@ -2,12 +2,16 @@
 
 # model table · 沙盘
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| city | [skp](city.skp) | [dwg](city.dwg) | [dxf](city.dxf) | [glb](city.glb) |
-| terrain | [skp](terrain.skp) | [dwg](terrain.dwg) | [dxf](terrain.dxf) | [glb](terrain.glb) |
-| guarded | [skp](guarded.skp) | [dwg](guarded.dwg) | [dxf](guarded.dxf) | [glb](guarded.glb) |
-| blank | [skp](blank.skp) | [dwg](blank.dwg) | [dxf](blank.dxf) | [glb](blank.glb) |
+exhibition hall · museum shop · 展厅 · 文创店
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| city | [skp](city.skp) | [dwg](city.dwg) | [dxf](city.dxf) | [glb](city.glb) | 4000 × 2500 × 976 | 3,814 | 240 KB |
+| terrain | [skp](terrain.skp) | [dwg](terrain.dwg) | [dxf](terrain.dxf) | [glb](terrain.glb) | 4000 × 2500 × 920 | 1,719 | 165 KB |
+| guarded | [skp](guarded.skp) | [dwg](guarded.dwg) | [dxf](guarded.dxf) | [glb](guarded.glb) | 6000 × 4000 × 1050 | 8,994 | 535 KB |
+| blank | [skp](blank.skp) | [dwg](blank.dwg) | [dxf](blank.dxf) | [glb](blank.glb) | 4000 × 2500 × 750 | 90 | 12 KB |
 
 ```
 python -m exkit build sand-table length=4000 width=2500 height=700 -f skp,dwg,glb

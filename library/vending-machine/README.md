@@ -2,11 +2,15 @@
 
 # vending machine · 自动售货机
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| drinks | [skp](drinks.skp) | [dwg](drinks.dwg) | [dxf](drinks.dxf) | [glb](drinks.glb) |
-| snacks | [skp](snacks.skp) | [dwg](snacks.dwg) | [dxf](snacks.dxf) | [glb](snacks.glb) |
-| wide | [skp](wide.skp) | [dwg](wide.dwg) | [dxf](wide.dxf) | [glb](wide.glb) |
+scene set · shop window · 场景复原 · 橱窗
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| drinks | [skp](drinks.skp) | [dwg](drinks.dwg) | [dxf](drinks.dxf) | [glb](drinks.glb) | 1000 × 808 × 1850 | 1,534 | 41 KB |
+| snacks | [skp](snacks.skp) | [dwg](snacks.dwg) | [dxf](snacks.dxf) | [glb](snacks.glb) | 1000 × 808 × 1850 | 898 | 34 KB |
+| wide | [skp](wide.skp) | [dwg](wide.dwg) | [dxf](wide.dxf) | [glb](wide.glb) | 1600 × 808 × 1850 | 2,374 | 42 KB |
 
 ```
 python -m exkit build vending-machine width=1000 depth=800 height=1850 -f skp,dwg,glb

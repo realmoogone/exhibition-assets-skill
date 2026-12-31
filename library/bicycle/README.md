@@ -2,11 +2,15 @@
 
 # bicycle · 自行车
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| classic | [skp](classic.skp) | [dwg](classic.dwg) | [dxf](classic.dxf) | [glb](classic.glb) |
-| basket | [skp](basket.skp) | [dwg](basket.dwg) | [dxf](basket.dxf) | [glb](basket.glb) |
-| bare | [skp](bare.skp) | [dwg](bare.dwg) | [dxf](bare.dxf) | [glb](bare.glb) |
+industry museum · square · 工业博物馆 · 广场
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| classic | [skp](classic.skp) | [dwg](classic.dwg) | [dxf](classic.dxf) | [glb](classic.glb) | 1740 × 599 × 997 | 3,714 | 175 KB |
+| basket | [skp](basket.skp) | [dwg](basket.dwg) | [dxf](basket.dxf) | [glb](basket.glb) | 1740 × 599 × 997 | 3,760 | 192 KB |
+| bare | [skp](bare.skp) | [dwg](bare.dwg) | [dxf](bare.dxf) | [glb](bare.glb) | 1740 × 599 × 997 | 3,076 | 168 KB |
 
 ```
 python -m exkit build bicycle length=1750 spokes=20 basket=false -f skp,dwg,glb

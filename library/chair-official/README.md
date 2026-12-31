@@ -2,12 +2,16 @@
 
 # chinese official chair · 官帽椅
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| yoke | [skp](yoke.skp) | [dwg](yoke.dwg) | [dxf](yoke.dxf) | [glb](yoke.glb) |
-| round | [skp](round.skp) | [dwg](round.dwg) | [dxf](round.dxf) | [glb](round.glb) |
-| side | [skp](side.skp) | [dwg](side.dwg) | [dxf](side.dxf) | [glb](side.glb) |
-| cushion | [skp](cushion.skp) | [dwg](cushion.dwg) | [dxf](cushion.dxf) | [glb](cushion.glb) |
+lounge · lobby · restaurant · 休息区 · 大堂 · 餐厅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| yoke | [skp](yoke.skp) | [dwg](yoke.dwg) | [dxf](yoke.dxf) | [glb](yoke.glb) | 668 × 540 × 1094 | 1,392 | 236 KB |
+| round | [skp](round.skp) | [dwg](round.dwg) | [dxf](round.dxf) | [glb](round.glb) | 652 × 497 × 915 | 1,155 | 218 KB |
+| side | [skp](side.skp) | [dwg](side.dwg) | [dxf](side.dxf) | [glb](side.glb) | 518 × 540 × 1094 | 984 | 179 KB |
+| cushion | [skp](cushion.skp) | [dwg](cushion.dwg) | [dxf](cushion.dxf) | [glb](cushion.glb) | 668 × 540 × 1094 | 1,586 | 328 KB |
 
 ```
 python -m exkit build chair-official width=600 depth=480 seat=480 -f skp,dwg,glb

@@ -2,11 +2,15 @@
 
 # display plinth · 展台
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| small | [skp](small.skp) | [dwg](small.dwg) | [dxf](small.dxf) | [glb](small.glb) |
-| island | [skp](island.skp) | [dwg](island.dwg) | [dxf](island.dxf) | [glb](island.glb) |
-| with-cover | [skp](with-cover.skp) | [dwg](with-cover.dwg) | [dxf](with-cover.dxf) | [glb](with-cover.glb) |
+exhibition hall · museum shop · 展厅 · 文创店
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| small | [skp](small.skp) | [dwg](small.dwg) | [dxf](small.dxf) | [glb](small.glb) | 500 × 500 × 900 | 52 | 9 KB |
+| island | [skp](island.skp) | [dwg](island.dwg) | [dxf](island.dxf) | [glb](island.glb) | 2400 × 1200 × 450 | 52 | 9 KB |
+| with-cover | [skp](with-cover.skp) | [dwg](with-cover.dwg) | [dxf](with-cover.dxf) | [glb](with-cover.glb) | 500 × 500 × 1450 | 82 | 12 KB |
 
 ```
 python -m exkit build plinth width=500 depth=500 height=900 -f skp,dwg,glb

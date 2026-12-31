@@ -17,7 +17,7 @@ META = dict(
 
 def build(m, p):
     def case(w, h, d, flat):
-        q = Model(); q.prism([(x, y+h/2) for x, y in rrect(w, h, 40, 4)], -d/2, d/2, p.material, "body", "xz"); q.prism([(x, y+h/2) for x, y in rrect(w+6, h+.0, 40, 4)], -d*.08, -d*.05, "brass", "rim", "xz")
+        q = Model(); q.prism([(x, y+h/2) for x, y in rrect(w, h, 40, 4)], -d/2, d/2, p.material, "body", "xz"); q.prism([(x, y+h/2) for x, y in rrect(w+6, h-2, 40, 4)], -d*.08, -d*.05, "brass", "rim", "xz")
         if p.straps: [q.prism([(x-22, 0.0), (x+22, 0.0), (x+22, h+5), (x-22, h+5)], -d/2-5, -d/2, "wood_dark", "straps/front", "xz") or q.box(x, 0, h, 44, d, 5, "wood_dark", "straps/top") for x in (-w*.3, w*.3)]
         q.tube([(-70, 0, h), (-62, 0, h+38), (62, 0, h+38), (70, 0, h)], 10, "wood_dark", "handle", 10); [q.box(s*w*.16, -d/2-6, h*.86, 40, 12, 26, "brass", "locks/lock") for s in (-1, 1)]; return q
     if p.stack == 1: m.place(case(p.width, p.height, p.depth, 0))

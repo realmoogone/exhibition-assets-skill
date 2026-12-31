@@ -2,11 +2,15 @@
 
 # slat ceiling · 格栅吊顶
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| standard | [skp](standard.skp) | [dwg](standard.dwg) | [dxf](standard.dxf) | [glb](standard.glb) |
-| wave | [skp](wave.skp) | [dwg](wave.dwg) | [dxf](wave.dxf) | [glb](wave.glb) |
-| dense | [skp](dense.skp) | [dwg](dense.dwg) | [dxf](dense.dxf) | [glb](dense.glb) |
+exhibition hall · office · shop · 展厅 · 办公 · 商店
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| standard | [skp](standard.skp) | [dwg](standard.dwg) | [dxf](standard.dxf) | [glb](standard.glb) | 2400 × 3600 × 300 | 1,120 | 85 KB |
+| wave | [skp](wave.skp) | [dwg](wave.dwg) | [dxf](wave.dxf) | [glb](wave.glb) | 2400 × 3600 × 900 | 2,104 | 95 KB |
+| dense | [skp](dense.skp) | [dwg](dense.dwg) | [dxf](dense.dxf) | [glb](dense.glb) | 2400 × 3600 × 300 | 1,484 | 86 KB |
 
 ```
 python -m exkit build slat-ceiling length=3600 width=2400 slat_width=40 -f skp,dwg,glb

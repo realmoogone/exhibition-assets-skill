@@ -2,11 +2,15 @@
 
 # totem sign · 导视立牌
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| directory | [skp](directory.skp) | [dwg](directory.dwg) | [dxf](directory.dxf) | [glb](directory.glb) |
-| slim | [skp](slim.skp) | [dwg](slim.dwg) | [dxf](slim.dxf) | [glb](slim.glb) |
-| outdoor | [skp](outdoor.skp) | [dwg](outdoor.dwg) | [dxf](outdoor.dxf) | [glb](outdoor.glb) |
+lobby · corridor · outdoor · 序厅 · 走廊 · 室外
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| directory | [skp](directory.skp) | [dwg](directory.dwg) | [dxf](directory.dxf) | [glb](directory.glb) | 600 × 127 × 2200 | 286 | 16 KB |
+| slim | [skp](slim.skp) | [dwg](slim.dwg) | [dxf](slim.dxf) | [glb](slim.glb) | 350 × 127 × 1800 | 182 | 16 KB |
+| outdoor | [skp](outdoor.skp) | [dwg](outdoor.dwg) | [dxf](outdoor.dxf) | [glb](outdoor.glb) | 1200 × 307 × 4500 | 286 | 16 KB |
 
 ```
 python -m exkit build totem-sign width=600 height=2200 thickness=120 -f skp,dwg,glb

@@ -1,7 +1,9 @@
 """Native .skp output through SketchUp's C API (needs SketchUp on Windows, no window opens)."""
-import ctypes as C, json, os
+import ctypes as C, json, math, os
 from pathlib import Path
 from .export import rgba, soft_edges
+from .geom import cross, sub
+from .surface import dress, texture
 
 class Ref(C.Structure): _fields_ = [("ptr", C.c_void_p)]
 class P3(C.Structure): _fields_ = [("x", C.c_double), ("y", C.c_double), ("z", C.c_double)]
@@ -11,7 +13,7 @@ class BB(C.Structure): _fields_ = [("lo", P3), ("hi", P3)]
 class MatIn(C.Structure): _fields_ = [("n", C.c_size_t), ("uv", C.c_double*8), ("vi", C.c_size_t*4), ("material", Ref)]
 R, PR, SZ, S, D, BL, I = Ref, C.POINTER(Ref), C.c_size_t, C.c_char_p, C.c_double, C.c_bool, C.c_int
 SIG = {"SUModelCreate": [PR], "SUModelRelease": [PR], "SUModelGetEntities": [R, PR], "SUModelSaveToFileWithVersion": [R, S, I], "SUModelCreateFromFile": [PR, S],
-       "SUModelAddMaterials": [R, SZ, PR], "SUMaterialCreate": [PR], "SUMaterialSetName": [R, S], "SUMaterialSetColor": [R, C.POINTER(Color)], "SUMaterialSetOpacity": [R, D], "SUMaterialSetUseOpacity": [R, BL],
+       "SUModelAddMaterials": [R, SZ, PR], "SUMaterialCreate": [PR], "SUMaterialSetName": [R, S], "SUMaterialSetColor": [R, C.POINTER(Color)], "SUMaterialSetOpacity": [R, D], "SUTextureCreateFromFile": [PR, S, D, D], "SUTextureSetFileName": [R, S], "SUMaterialSetTexture": [R, R], "SUMaterialSetUseOpacity": [R, BL],
        "SUComponentDefinitionCreate": [PR], "SUComponentDefinitionSetName": [R, S], "SUComponentDefinitionSetDescription": [R, S], "SUComponentDefinitionGetEntities": [R, PR], "SUModelAddComponentDefinitions": [R, SZ, PR],
        "SUComponentDefinitionCreateInstance": [R, PR], "SUComponentInstanceSetTransform": [R, C.POINTER(Tr)], "SUComponentInstanceSetName": [R, S], "SUEntitiesAddInstance": [R, R, PR],
        "SUGroupCreate": [PR], "SUGroupSetName": [R, S], "SUGroupGetEntities": [R, PR], "SUEntitiesAddGroup": [R, R],
@@ -37,26 +39,26 @@ def ok(name, *a):
     e = getattr(api(), name)(*a)
     if e: raise RuntimeError(f"{name} failed with SketchUp error {e}")
 def new(name, *a): r = Ref(); ok(name, *a, C.byref(r)); return r
-def shift(x, y, z): return Tr((C.c_double*16)(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, x/25.4, y/25.4, z/25.4, 1))
+def matrix(A): return Tr((C.c_double*16)(*[x for j in range(3) for x in (A[0][j], A[1][j], A[2][j], 0)], *[A[i][3]/25.4 for i in range(3)], 1))
 
-def write_skp(m, path, version=11):      # 11 = SketchUp 2018 file, readable by every later version
+def write_skp(m, path, version=14):      # 14 = SketchUp 2021 file: half the size of older formats, readable by every later version
     model = new("SUModelCreate"); mats = {}
     try:
         for k in sorted({p.mat for p in m.parts}):
-            r, g, b, a = rgba(k)[:4]; t = new("SUMaterialCreate"); ok("SUMaterialSetName", t, ("ex_"+k.replace("#", "")).encode()); ok("SUMaterialSetColor", t, C.byref(Color(int(r), int(g), int(b), int(a*255))))
+            r, g, b, a = rgba(k)[:4]; t = new("SUMaterialCreate"); ok("SUMaterialSetName", t, ("ex_"+k.strip("#@")).encode()); ok("SUMaterialSetColor", t, C.byref(Color(int(r), int(g), int(b), int(a*255))))
+            if tx := texture(k): x = Ref(); ok("SUTextureCreateFromFile", C.byref(x), str(tx[0]).encode(), tx[1]/25.4/_pixels(tx[0])[0], tx[2]/25.4/_pixels(tx[0])[1]); ok("SUTextureSetFileName", x, tx[0].name.encode()); ok("SUMaterialSetTexture", t, x)     # the name only, so no folder of this computer ends up in the file
             if a < 1: ok("SUMaterialSetUseOpacity", t, True); ok("SUMaterialSetOpacity", t, a)
             ok("SUModelAddMaterials", model, 1, C.byref(t)); mats[k] = t
         def define(name):
             d = new("SUComponentDefinitionCreate"); ok("SUModelAddComponentDefinitions", model, 1, C.byref(d)); ok("SUComponentDefinitionSetName", d, name.encode()); return d
         top = define(m.id); tops = new("SUComponentDefinitionGetEntities", top); groups = {}; defs = {}
-        for p in m.parts:
-            path_, _, leaf = p.name.rpartition("/"); g = path_.split("/")[0] if path_ else ""
+        M, P = dress(m)
+        for name, k, A in P:
+            path_, _, leaf = name.rpartition("/"); g = path_.split("/")[0] if path_ else ""
             if g and g not in groups:
                 q = new("SUGroupCreate"); ok("SUEntitiesAddGroup", tops, q); ok("SUGroupSetName", q, g.encode()); groups[g] = new("SUGroupGetEntities", q)
-            o = tuple(min(v[i] for v in p.verts) for i in range(3)); loc = [tuple(round(v[i]-o[i], 3) for i in range(3)) for v in p.verts]
-            key = (p.mat, tuple(loc), json.dumps(p.faces))
-            if key not in defs: defs[key] = define(f"{m.id}/{p.name}"); _fill(new("SUComponentDefinitionGetEntities", defs[key]), p, loc, mats[p.mat])
-            inst = new("SUComponentDefinitionCreateInstance", defs[key]); ok("SUComponentInstanceSetName", inst, leaf.encode()); ok("SUEntitiesAddInstance", groups.get(g, tops), inst, None); ok("SUComponentInstanceSetTransform", inst, C.byref(shift(*o)))
+            if k not in defs: defs[k] = define(f"{m.id}/{name}"); _fill(new("SUComponentDefinitionGetEntities", defs[k]), M[k], mats[M[k].mat])
+            inst = new("SUComponentDefinitionCreateInstance", defs[k]); ok("SUComponentInstanceSetName", inst, leaf.encode()); ok("SUEntitiesAddInstance", groups.get(g, tops), inst, None); ok("SUComponentInstanceSetTransform", inst, C.byref(matrix(A)))
         dic = new("SUEntityGetAttributeDictionary", api().SUComponentDefinitionToEntity(top), b"exkit")
         for k, v in (("id", m.id), ("params", json.dumps(m.params, ensure_ascii=False))):
             t = new("SUTypedValueCreate"); ok("SUTypedValueSetString", t, v.encode()); ok("SUAttributeDictionarySetValue", dic, k.encode(), t); ok("SUTypedValueRelease", C.byref(t))
@@ -66,18 +68,32 @@ def write_skp(m, path, version=11):      # 11 = SketchUp 2018 file, readable by 
         ok("SUTypedValueRelease", C.byref(t)); path = Path(path).resolve(); ok("SUModelSaveToFileWithVersion", model, str(path).encode(), version)
     finally: ok("SUModelRelease", C.byref(model))
 
-def _fill(ents, p, loc, mat):
-    g = new("SUGeometryInputCreate"); soft = soft_edges(p)
-    ok("SUGeometryInputSetVertices", g, len(loc), (P3*len(loc))(*[P3(*(c/25.4 for c in v)) for v in loc])); mi = MatIn(); mi.material = mat
+def _pixels(f, _c={}):
+    """Width and height of a JPEG."""
+    if f not in _c:
+        b = f.read_bytes(); i = 2
+        while b[i+1] not in (0xC0, 0xC1, 0xC2): i += 2+int.from_bytes(b[i+2:i+4], "big")
+        _c[f] = int.from_bytes(b[i+7:i+9], "big"), int.from_bytes(b[i+5:i+7], "big")
+    return _c[f]
+
+def _fill(ents, q, mat):
+    g = new("SUGeometryInputCreate"); soft = soft_edges(q); V = q.verts
+    ok("SUGeometryInputSetVertices", g, len(V), (P3*len(V))(*[P3(*(c/25.4 for c in v)) for v in V]))
     def loop(l):
-        q = new("SULoopInputCreate")
-        for i in l: ok("SULoopInputAddVertexIndex", q, i)
+        w = new("SULoopInputCreate")
+        for i in l: ok("SULoopInputAddVertexIndex", w, i)
         for k, (a, b) in enumerate(zip(l, l[1:]+l[:1])):
-            if (min(a, b), max(a, b)) in soft: ok("SULoopInputEdgeSetSoft", q, k, True); ok("SULoopInputEdgeSetSmooth", q, k, True)
-        return q
-    for f in p.faces:
-        n = SZ(); q = loop(f[0]); ok("SUGeometryInputAddFace", g, C.byref(q), C.byref(n))
-        for h in f[1:]: q = loop(h); ok("SUGeometryInputFaceAddInnerLoop", g, n.value, C.byref(q))
+            e = (min(a, b), max(a, b))
+            if e in soft: ok("SULoopInputEdgeSetSmooth", w, k, True)
+            if e in soft or e in q.hide: ok("SULoopInputEdgeSetSoft", w, k, True)
+        return w
+    for j, f in enumerate(q.faces):
+        n = SZ(); w = loop(f[0]); ok("SUGeometryInputAddFace", g, C.byref(w), C.byref(n)); mi = MatIn(); mi.material = mat
+        for h in f[1:]: w = loop(h); ok("SUGeometryInputFaceAddInnerLoop", g, n.value, C.byref(w))
+        if q.uv:
+            o = f[0]; t = q.uv[j][0]; m = len(o); a = max(range(1, m), key=lambda i: math.dist(V[o[i]], V[o[0]]))      # three corners far apart fix the texture on the face
+            b = max((i for i in range(1, m) if i != a), key=lambda i: abs(sum(x*x for x in cross(sub(V[o[i]], V[o[0]]), sub(V[o[a]], V[o[0]]))))); mi.n = 3
+            for e, i in enumerate(sorted((0, a, b))): mi.uv[2*e], mi.uv[2*e+1] = t[i]; mi.vi[e] = o[i]
         ok("SUGeometryInputFaceSetFrontMaterial", g, n.value, C.byref(mi)); ok("SUGeometryInputFaceSetBackMaterial", g, n.value, C.byref(mi))
     ok("SUEntitiesFill", ents, g, True); ok("SUGeometryInputRelease", C.byref(g))
 

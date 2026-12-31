@@ -2,13 +2,17 @@
 
 # grid shelf · 格子架
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| bookcase | [skp](bookcase.skp) | [dwg](bookcase.dwg) | [dxf](bookcase.dxf) | [glb](bookcase.glb) |
-| low | [skp](low.skp) | [dwg](low.dwg) | [dxf](low.dxf) | [glb](low.glb) |
-| open-tower | [skp](open-tower.skp) | [dwg](open-tower.dwg) | [dxf](open-tower.dxf) | [glb](open-tower.glb) |
-| wall | [skp](wall.skp) | [dwg](wall.dwg) | [dxf](wall.dxf) | [glb](wall.glb) |
-| square | [skp](square.skp) | [dwg](square.dwg) | [dxf](square.dxf) | [glb](square.glb) |
+museum shop · office · home · 文创店 · 办公 · 住宅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| bookcase | [skp](bookcase.skp) | [dwg](bookcase.dwg) | [dxf](bookcase.dxf) | [glb](bookcase.glb) | 1620 × 320 × 1930 | 806 | 92 KB |
+| low | [skp](low.skp) | [dwg](low.dwg) | [dxf](low.dxf) | [glb](low.glb) | 2420 × 320 × 820 | 702 | 92 KB |
+| open-tower | [skp](open-tower.skp) | [dwg](open-tower.dwg) | [dxf](open-tower.dxf) | [glb](open-tower.glb) | 420 × 320 × 2300 | 260 | 86 KB |
+| wall | [skp](wall.skp) | [dwg](wall.dwg) | [dxf](wall.dxf) | [glb](wall.glb) | 4420 × 320 × 2670 | 2,838 | 99 KB |
+| square | [skp](square.skp) | [dwg](square.dwg) | [dxf](square.dxf) | [glb](square.glb) | 1870 × 320 × 1930 | 962 | 90 KB |
 
 ```
 python -m exkit build shelf-grid columns=4 rows=5 cell_width=380 -f skp,dwg,glb

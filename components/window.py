@@ -11,7 +11,7 @@ def build(m, p):
             s = h-w*math.sqrt(3); R = 2*w-o; e = math.acos(w/R); top = [(-w+R*math.cos(e*k/12), s+R*math.sin(e*k/12)) for k in range(13)]; top += [(-x, y) for x, y in top[-2::-1]]
         if s < z+o+50: raise ValueError("height too small for this head shape and width")
         return [(-a, z+o), (a, z+o)]+top
-    I = shape(f); m.prism(shape(0), -p.depth/2, p.depth/2, p.material, "frame", "xz", [I]); m.prism(I, -4, 4, "glass", "glass", "xz")
+    I = shape(f); m.prism(shape(0), -p.depth/2, p.depth/2, p.material, "frame", "xz", [I]); m.prism(shape(f-5), -4, 4, "glass", "glass", "xz")
     def span(t, ax):
         q = []
         for a, b in zip(I, I[1:]+I[:1]):

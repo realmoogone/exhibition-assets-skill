@@ -2,12 +2,16 @@
 
 # queue barrier · 一米线
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| belt | [skp](belt.skp) | [dwg](belt.dwg) | [dxf](belt.dxf) | [glb](belt.glb) |
-| rope | [skp](rope.skp) | [dwg](rope.dwg) | [dxf](rope.dxf) | [glb](rope.glb) |
-| museum-wire | [skp](museum-wire.skp) | [dwg](museum-wire.dwg) | [dxf](museum-wire.dxf) | [glb](museum-wire.glb) |
-| snake | [skp](snake.skp) | [dwg](snake.dwg) | [dxf](snake.dxf) | [glb](snake.glb) |
+exhibition hall · entrance · 展厅 · 入口
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| belt | [skp](belt.skp) | [dwg](belt.dwg) | [dxf](belt.dxf) | [glb](belt.glb) | 4820 × 320 × 950 | 1,466 | 35 KB |
+| rope | [skp](rope.skp) | [dwg](rope.dwg) | [dxf](rope.dxf) | [glb](rope.glb) | 4820 × 320 × 950 | 1,862 | 55 KB |
+| museum-wire | [skp](museum-wire.skp) | [dwg](museum-wire.dwg) | [dxf](museum-wire.dxf) | [glb](museum-wire.glb) | 3780 × 179 × 450 | 974 | 26 KB |
+| snake | [skp](snake.skp) | [dwg](snake.dwg) | [dxf](snake.dxf) | [glb](snake.glb) | 4820 × 2320 × 950 | 4,410 | 36 KB |
 
 ```
 python -m exkit build stanchion posts=4 spacing=1500 height=950 -f skp,dwg,glb

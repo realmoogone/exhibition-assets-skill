@@ -2,11 +2,15 @@
 
 # stone circle · 石阵
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| circle | [skp](circle.skp) | [dwg](circle.dwg) | [dxf](circle.dxf) | [glb](circle.glb) |
-| standing | [skp](standing.skp) | [dwg](standing.dwg) | [dxf](standing.dxf) | [glb](standing.glb) |
-| low | [skp](low.skp) | [dwg](low.dwg) | [dxf](low.dxf) | [glb](low.glb) |
+scene set · courtyard · entrance hall · 场景复原 · 庭院 · 序厅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| circle | [skp](circle.skp) | [dwg](circle.dwg) | [dxf](circle.dxf) | [glb](circle.glb) | 6456 × 6456 × 2793 | 720 | 101 KB |
+| standing | [skp](standing.skp) | [dwg](standing.dwg) | [dxf](standing.dxf) | [glb](standing.glb) | 6454 × 6467 × 2346 | 216 | 82 KB |
+| low | [skp](low.skp) | [dwg](low.dwg) | [dxf](low.dxf) | [glb](low.glb) | 4178 × 4176 × 880 | 216 | 83 KB |
 
 ```
 python -m exkit build stone-ring diameter=6000 stones=12 height=2400 -f skp,dwg,glb

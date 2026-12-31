@@ -2,11 +2,15 @@
 
 # microscope · 显微镜
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| lab | [skp](lab.skp) | [dwg](lab.dwg) | [dxf](lab.dxf) | [glb](lab.glb) |
-| brass | [skp](brass.skp) | [dwg](brass.dwg) | [dxf](brass.dxf) | [glb](brass.glb) |
-| giant | [skp](giant.skp) | [dwg](giant.dwg) | [dxf](giant.dxf) | [glb](giant.glb) |
+science museum · classroom · 科技馆 · 教室
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| lab | [skp](lab.skp) | [dwg](lab.dwg) | [dxf](lab.dxf) | [glb](lab.glb) | 150 × 204 × 389 | 872 | 75 KB |
+| brass | [skp](brass.skp) | [dwg](brass.dwg) | [dxf](brass.dxf) | [glb](brass.glb) | 150 × 204 × 380 | 795 | 65 KB |
+| giant | [skp](giant.skp) | [dwg](giant.dwg) | [dxf](giant.dxf) | [glb](giant.glb) | 632 × 861 × 1638 | 1,077 | 91 KB |
 
 ```
 python -m exkit build microscope height=380 objectives=3 tilt=30 -f skp,dwg,glb

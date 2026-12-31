@@ -2,12 +2,16 @@
 
 # spiral stair · 旋转楼梯
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| full | [skp](full.skp) | [dwg](full.dwg) | [dxf](full.dxf) | [glb](full.glb) |
-| quarter | [skp](quarter.skp) | [dwg](quarter.dwg) | [dxf](quarter.dxf) | [glb](quarter.glb) |
-| wide | [skp](wide.skp) | [dwg](wide.dwg) | [dxf](wide.dxf) | [glb](wide.glb) |
-| no-rail | [skp](no-rail.skp) | [dwg](no-rail.dwg) | [dxf](no-rail.dxf) | [glb](no-rail.glb) |
+lobby · multi-storey hall · 大堂 · 多层展厅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| full | [skp](full.skp) | [dwg](full.dwg) | [dxf](full.dxf) | [glb](full.glb) | 1799 × 1800 × 4000 | 2,019 | 177 KB |
+| quarter | [skp](quarter.skp) | [dwg](quarter.dwg) | [dxf](quarter.dxf) | [glb](quarter.glb) | 960 × 1799 × 3000 | 1,456 | 166 KB |
+| wide | [skp](wide.skp) | [dwg](wide.dwg) | [dxf](wide.dxf) | [glb](wide.glb) | 2799 × 2800 × 4000 | 2,111 | 171 KB |
+| no-rail | [skp](no-rail.skp) | [dwg](no-rail.dwg) | [dxf](no-rail.dxf) | [glb](no-rail.glb) | 1799 × 1800 × 3000 | 989 | 131 KB |
 
 ```
 python -m exkit build spiral-stair height=3000 diameter=1800 turn=360 -f skp,dwg,glb

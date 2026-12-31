@@ -2,12 +2,16 @@
 
 # stone lantern · 石灯笼
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| hexagonal | [skp](hexagonal.skp) | [dwg](hexagonal.dwg) | [dxf](hexagonal.dxf) | [glb](hexagonal.glb) |
-| square | [skp](square.skp) | [dwg](square.dwg) | [dxf](square.dxf) | [glb](square.glb) |
-| small | [skp](small.skp) | [dwg](small.dwg) | [dxf](small.dxf) | [glb](small.glb) |
-| dark | [skp](dark.skp) | [dwg](dark.dwg) | [dxf](dark.dxf) | [glb](dark.glb) |
+scene set · courtyard · entrance hall · 场景复原 · 庭院 · 序厅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| hexagonal | [skp](hexagonal.skp) | [dwg](hexagonal.dwg) | [dxf](hexagonal.dxf) | [glb](hexagonal.glb) | 676 × 780 × 1500 | 898 | 148 KB |
+| square | [skp](square.skp) | [dwg](square.dwg) | [dxf](square.dxf) | [glb](square.glb) | 552 × 552 × 1500 | 740 | 137 KB |
+| small | [skp](small.skp) | [dwg](small.dwg) | [dxf](small.dxf) | [glb](small.glb) | 270 × 312 × 600 | 864 | 147 KB |
+| dark | [skp](dark.skp) | [dwg](dark.dwg) | [dxf](dark.dxf) | [glb](dark.glb) | 721 × 721 × 1500 | 1,042 | 153 KB |
 
 ```
 python -m exkit build stone-lantern height=1500 sides=6 light=true -f skp,dwg,glb

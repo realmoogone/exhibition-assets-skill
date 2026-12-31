@@ -2,13 +2,17 @@
 
 # garden pavilion · 亭子
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| hexagonal | [skp](hexagonal.skp) | [dwg](hexagonal.dwg) | [dxf](hexagonal.dxf) | [glb](hexagonal.glb) |
-| square | [skp](square.skp) | [dwg](square.dwg) | [dxf](square.dxf) | [glb](square.glb) |
-| octagonal | [skp](octagonal.skp) | [dwg](octagonal.dwg) | [dxf](octagonal.dxf) | [glb](octagonal.glb) |
-| double | [skp](double.skp) | [dwg](double.dwg) | [dxf](double.dxf) | [glb](double.glb) |
-| plain | [skp](plain.skp) | [dwg](plain.dwg) | [dxf](plain.dxf) | [glb](plain.glb) |
+scene set · courtyard · entrance hall · 场景复原 · 庭院 · 序厅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| hexagonal | [skp](hexagonal.skp) | [dwg](hexagonal.dwg) | [dxf](hexagonal.dxf) | [glb](hexagonal.glb) | 5118 × 4455 × 5280 | 3,648 | 303 KB |
+| square | [skp](square.skp) | [dwg](square.dwg) | [dxf](square.dxf) | [glb](square.glb) | 3660 × 3660 × 5280 | 2,836 | 271 KB |
+| octagonal | [skp](octagonal.skp) | [dwg](octagonal.dwg) | [dxf](octagonal.dxf) | [glb](octagonal.glb) | 5851 × 5851 × 5280 | 4,772 | 309 KB |
+| double | [skp](double.skp) | [dwg](double.dwg) | [dxf](double.dxf) | [glb](double.glb) | 6034 × 6034 × 6955 | 5,142 | 320 KB |
+| plain | [skp](plain.skp) | [dwg](plain.dwg) | [dxf](plain.dxf) | [glb](plain.glb) | 5118 × 4455 × 5130 | 3,648 | 400 KB |
 
 ```
 python -m exkit build pavilion sides=6 span=3600 height=3000 -f skp,dwg,glb

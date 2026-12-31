@@ -60,7 +60,7 @@ def make(cid, _depth=0, **given):
     mod.build(m, SimpleNamespace(**p))
     m.id, m.params = cid, p
     lo, hi = m.bbox()
-    m.info = {"size_mm": [round(hi[i]-lo[i], 1) for i in range(3)], "min": [round(c, 1) for c in lo], "max": [round(c, 1) for c in hi], "parts": len(m.parts), **m.info}
+    m.info = {"size_mm": [round(hi[i]-lo[i], 1) for i in range(3)], "min": [round(c, 1) for c in lo], "max": [round(c, 1) for c in hi], "parts": len(m.parts), "faces": sum(len(p.faces) for p in m.parts), **m.info}
     return m
 
 def manifest(mod):

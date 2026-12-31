@@ -2,11 +2,15 @@
 
 # stone mill · 石磨
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| hand | [skp](hand.skp) | [dwg](hand.dwg) | [dxf](hand.dxf) | [glb](hand.glb) |
-| floor | [skp](floor.skp) | [dwg](floor.dwg) | [dxf](floor.dxf) | [glb](floor.glb) |
-| large | [skp](large.skp) | [dwg](large.dwg) | [dxf](large.dxf) | [glb](large.glb) |
+scene set · shop window · 场景复原 · 橱窗
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| hand | [skp](hand.skp) | [dwg](hand.dwg) | [dxf](hand.dxf) | [glb](hand.glb) | 915 × 900 × 1039 | 1,334 | 240 KB |
+| floor | [skp](floor.skp) | [dwg](floor.dwg) | [dxf](floor.dxf) | [glb](floor.glb) | 766 × 603 × 404 | 890 | 193 KB |
+| large | [skp](large.skp) | [dwg](large.dwg) | [dxf](large.dxf) | [glb](large.glb) | 1830 × 1800 × 1491 | 1,388 | 243 KB |
 
 ```
 python -m exkit build stone-mill diameter=600 stone=140 height=600 -f skp,dwg,glb

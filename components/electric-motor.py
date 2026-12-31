@@ -27,5 +27,5 @@ def build(m, p):
             a = 2*math.pi*(i+.5)/p.fins
             if math.sin(a) > -.75: c, s = math.cos(a), math.sin(a); m.bar((-L_*.47, r*.92*c, z+r*.92*s), (L_*.47, r*.92*c, z+r*.92*s), r*.03, r*.16, p.material, "fins/fin", (0, c, s))
         X(-L_/2-r*.12, -L_/2, r, p.material, "ends/drive"); X(L_/2, L_/2+r*.5, r*.96, p.material, "ends/fan"); m.box(0, 0, z+r*.8, L_*.36, r*.7, r*.42, p.material, "terminal box")
-    X(-L_/2-r*.75, -L_/2, r*.16, "metal", "shaft", 20)
+    X(-L_/2-r*.75, -L_/2+5, r*.16, "metal", "shaft", 20)
     for i in (-1, 1): m.box(0, i*r*.72, 0, L_*.8, r*.5, r*.14, p.material, "feet/pad"); m.box(0, i*r*.66, r*.14, L_*.7, r*.14, r*.56, p.material, "feet/web")

@@ -2,13 +2,17 @@
 
 # window · 窗
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| casement | [skp](casement.skp) | [dwg](casement.dwg) | [dxf](casement.dxf) | [glb](casement.glb) |
-| arch | [skp](arch.skp) | [dwg](arch.dwg) | [dxf](arch.dxf) | [glb](arch.glb) |
-| gothic | [skp](gothic.skp) | [dwg](gothic.dwg) | [dxf](gothic.dxf) | [glb](gothic.glb) |
-| grid | [skp](grid.skp) | [dwg](grid.dwg) | [dxf](grid.dxf) | [glb](grid.glb) |
-| picture | [skp](picture.skp) | [dwg](picture.dwg) | [dxf](picture.dxf) | [glb](picture.glb) |
+shop · home · scene set · 商店 · 住宅 · 场景复原
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| casement | [skp](casement.skp) | [dwg](casement.dwg) | [dxf](casement.dxf) | [glb](casement.glb) | 1280 × 150 × 1500 | 148 | 15 KB |
+| arch | [skp](arch.skp) | [dwg](arch.dwg) | [dxf](arch.dxf) | [glb](arch.glb) | 1280 × 150 × 2000 | 303 | 29 KB |
+| gothic | [skp](gothic.skp) | [dwg](gothic.dwg) | [dxf](gothic.dxf) | [glb](gothic.glb) | 980 × 150 × 2200 | 306 | 97 KB |
+| grid | [skp](grid.skp) | [dwg](grid.dwg) | [dxf](grid.dxf) | [glb](grid.glb) | 1280 × 150 × 1500 | 252 | 15 KB |
+| picture | [skp](picture.skp) | [dwg](picture.dwg) | [dxf](picture.dxf) | [glb](picture.glb) | 2480 × 150 × 1500 | 70 | 11 KB |
 
 ```
 python -m exkit build window width=1200 height=1500 columns=2 -f skp,dwg,glb

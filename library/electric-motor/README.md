@@ -2,11 +2,15 @@
 
 # electric motor · 电机
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| motor | [skp](motor.skp) | [dwg](motor.dwg) | [dxf](motor.dxf) | [glb](motor.glb) |
-| cutaway | [skp](cutaway.skp) | [dwg](cutaway.dwg) | [dxf](cutaway.dxf) | [glb](cutaway.glb) |
-| large | [skp](large.skp) | [dwg](large.dwg) | [dxf](large.dxf) | [glb](large.glb) |
+scene set · shop window · 场景复原 · 橱窗
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| motor | [skp](motor.skp) | [dwg](motor.dwg) | [dxf](motor.dxf) | [glb](motor.glb) | 608 × 300 × 356 | 948 | 43 KB |
+| cutaway | [skp](cutaway.skp) | [dwg](cutaway.dwg) | [dxf](cutaway.dxf) | [glb](cutaway.glb) | 532 × 291 × 308 | 1,144 | 49 KB |
+| large | [skp](large.skp) | [dwg](large.dwg) | [dxf](large.dxf) | [glb](large.glb) | 1862 × 900 × 1066 | 1,214 | 44 KB |
 
 ```
 python -m exkit build electric-motor diameter=300 length=420 fins=24 -f skp,dwg,glb

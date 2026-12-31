@@ -2,12 +2,16 @@
 
 # stepped plinth · 阶梯展台
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| tiers | [skp](tiers.skp) | [dwg](tiers.dwg) | [dxf](tiers.dxf) | [glb](tiers.glb) |
-| pyramid | [skp](pyramid.skp) | [dwg](pyramid.dwg) | [dxf](pyramid.dxf) | [glb](pyramid.glb) |
-| round | [skp](round.skp) | [dwg](round.dwg) | [dxf](round.dxf) | [glb](round.glb) |
-| seating | [skp](seating.skp) | [dwg](seating.dwg) | [dxf](seating.dxf) | [glb](seating.glb) |
+exhibition hall · museum shop · 展厅 · 文创店
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| tiers | [skp](tiers.skp) | [dwg](tiers.dwg) | [dxf](tiers.dxf) | [glb](tiers.glb) | 1800 × 1050 × 750 | 78 | 10 KB |
+| pyramid | [skp](pyramid.skp) | [dwg](pyramid.dwg) | [dxf](pyramid.dxf) | [glb](pyramid.glb) | 2400 × 2400 × 750 | 78 | 10 KB |
+| round | [skp](round.skp) | [dwg](round.dwg) | [dxf](round.dxf) | [glb](round.glb) | 1800 × 1800 × 750 | 546 | 48 KB |
+| seating | [skp](seating.skp) | [dwg](seating.dwg) | [dxf](seating.dxf) | [glb](seating.glb) | 4000 × 3200 × 1600 | 104 | 81 KB |
 
 ```
 python -m exkit build plinth-steps levels=3 width=1800 step_depth=350 -f skp,dwg,glb

@@ -19,6 +19,6 @@ META = dict(
 )
 
 def build(m, p):
-    r, H, g = p.size/2, p.height, 12; q = lambda k: circle(k, 48) if p.shape == "round" else circle(k/math.cos(math.pi/8), 8, 0, 0, 22.5, 382.5) if p.shape == "octagon" else [(-k, -k), (k, -k), (k, k), (-k, k)]; m.prism(q(r-20), 0, H, "light" if p.light else "dark", "core"); m.prism(q(r-10), 0, p.base, "metal", "base") if p.base else None; n = p.joints+1; h = (H-p.base-g*p.joints)/n
+    r, H, g = p.size/2, p.height, 12; q = lambda k: circle(k, 48) if p.shape == "round" else circle(k/math.cos(math.pi/8), 8, 0, 0, 22.5, 382.5) if p.shape == "octagon" else [(-k, -k), (k, -k), (k, k), (-k, k)]; m.prism(q(r-20), 0, H-2, "light" if p.light else "dark", "core"); m.prism(q(r-10), 0, p.base, "metal", "base") if p.base else None; n = p.joints+1; h = (H-p.base-g*p.joints)/n
     [m.prism(q(r), p.base+i*(h+g), p.base+i*(h+g)+h, p.material, "panels/panel") for i in range(n)]
     if p.bench: m.prism(q(r+430), p.bench-60, p.bench, "wood", "bench/seat", "xy", [q(r+2)]); m.prism(q(r+350), 0, p.bench-60, "dark", "bench/base", "xy", [q(r+2)])

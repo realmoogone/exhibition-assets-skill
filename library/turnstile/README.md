@@ -2,11 +2,15 @@
 
 # turnstile · 闸机
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| three-lane | [skp](three-lane.skp) | [dwg](three-lane.dwg) | [dxf](three-lane.dxf) | [glb](three-lane.glb) |
-| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) |
-| high | [skp](high.skp) | [dwg](high.dwg) | [dxf](high.dxf) | [glb](high.glb) |
+exhibition hall · entrance · 展厅 · 入口
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| three-lane | [skp](three-lane.skp) | [dwg](three-lane.dwg) | [dxf](three-lane.dxf) | [glb](three-lane.glb) | 2820 × 1400 × 1002 | 556 | 19 KB |
+| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) | 960 × 1400 × 1002 | 272 | 18 KB |
+| high | [skp](high.skp) | [dwg](high.dwg) | [dxf](high.dxf) | [glb](high.glb) | 2820 × 1400 × 1600 | 556 | 19 KB |
 
 ```
 python -m exkit build turnstile lanes=3 lane_width=600 wide_lane=true -f skp,dwg,glb

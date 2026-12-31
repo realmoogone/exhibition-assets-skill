@@ -2,12 +2,16 @@
 
 # sack · 麻袋
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) |
-| pile | [skp](pile.skp) | [dwg](pile.dwg) | [dxf](pile.dxf) | [glb](pile.glb) |
-| row | [skp](row.skp) | [dwg](row.dwg) | [dxf](row.dxf) | [glb](row.glb) |
-| small | [skp](small.skp) | [dwg](small.dwg) | [dxf](small.dxf) | [glb](small.glb) |
+scene set · shop window · 场景复原 · 橱窗
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) | 808 × 473 × 212 | 888 | 249 KB |
+| pile | [skp](pile.skp) | [dwg](pile.dwg) | [dxf](pile.dxf) | [glb](pile.glb) | 867 × 1787 × 584 | 7,986 | 503 KB |
+| row | [skp](row.skp) | [dwg](row.dwg) | [dxf](row.dxf) | [glb](row.glb) | 867 × 2228 × 216 | 4,437 | 492 KB |
+| small | [skp](small.skp) | [dwg](small.dwg) | [dxf](small.dxf) | [glb](small.glb) | 434 × 777 × 244 | 4,437 | 421 KB |
 
 ```
 python -m exkit build grain-sack width=800 depth=450 height=230 -f skp,dwg,glb
@@ -23,4 +27,4 @@ python -m exkit build grain-sack width=800 depth=450 height=230 -f skp,dwg,glb
 | `seed` | 1 | 0–9999 | random seed · 随机种子 |
 | `material` | fabric_warm | #rrggbb or a name | material · 材质 |
 
-Fixed: Stacks in a pyramid; each sack is slightly different by seed.
+Fixed: Filled, slumped and tied at both ends; stacks in a pyramid.

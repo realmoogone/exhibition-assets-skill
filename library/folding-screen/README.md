@@ -2,11 +2,15 @@
 
 # folding screen · 折屏
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| four-fold | [skp](four-fold.skp) | [dwg](four-fold.dwg) | [dxf](four-fold.dxf) | [glb](four-fold.glb) |
-| six-fold | [skp](six-fold.skp) | [dwg](six-fold.dwg) | [dxf](six-fold.dxf) | [glb](six-fold.glb) |
-| fabric | [skp](fabric.skp) | [dwg](fabric.dwg) | [dxf](fabric.dxf) | [glb](fabric.glb) |
+exhibition hall · tea room · office · 展厅 · 茶室 · 办公
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| four-fold | [skp](four-fold.skp) | [dwg](four-fold.dwg) | [dxf](four-fold.dxf) | [glb](four-fold.glb) | 1817 × 230 × 1800 | 176 | 79 KB |
+| six-fold | [skp](six-fold.skp) | [dwg](six-fold.dwg) | [dxf](six-fold.dxf) | [glb](six-fold.glb) | 2289 × 197 × 1800 | 264 | 88 KB |
+| fabric | [skp](fabric.skp) | [dwg](fabric.dwg) | [dxf](fabric.dxf) | [glb](fabric.glb) | 1817 × 230 × 1800 | 256 | 143 KB |
 
 ```
 python -m exkit build folding-screen panels=4 panel_width=500 height=1800 -f skp,dwg,glb

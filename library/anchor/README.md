@@ -2,12 +2,16 @@
 
 # anchor · 船锚
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| anchor | [skp](anchor.skp) | [dwg](anchor.dwg) | [dxf](anchor.dxf) | [glb](anchor.glb) |
-| chain | [skp](chain.skp) | [dwg](chain.dwg) | [dxf](chain.dxf) | [glb](chain.glb) |
-| small | [skp](small.skp) | [dwg](small.dwg) | [dxf](small.dxf) | [glb](small.glb) |
-| loose | [skp](loose.skp) | [dwg](loose.dwg) | [dxf](loose.dxf) | [glb](loose.glb) |
+scene set · shop window · 场景复原 · 橱窗
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| anchor | [skp](anchor.skp) | [dwg](anchor.dwg) | [dxf](anchor.dxf) | [glb](anchor.glb) | 1088 × 1058 × 1564 | 928 | 123 KB |
+| chain | [skp](chain.skp) | [dwg](chain.dwg) | [dxf](chain.dxf) | [glb](chain.glb) | 1384 × 1058 × 1564 | 2,464 | 156 KB |
+| small | [skp](small.skp) | [dwg](small.dwg) | [dxf](small.dxf) | [glb](small.glb) | 290 × 282 × 417 | 884 | 120 KB |
+| loose | [skp](loose.skp) | [dwg](loose.dwg) | [dxf](loose.dxf) | [glb](loose.glb) | 1088 × 1058 × 1471 | 876 | 65 KB |
 
 ```
 python -m exkit build anchor height=1500 stand=true chain=0 -f skp,dwg,glb

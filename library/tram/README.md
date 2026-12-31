@@ -2,12 +2,16 @@
 
 # vintage tram · 老式电车
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| street | [skp](street.skp) | [dwg](street.dwg) | [dxf](street.dxf) | [glb](street.glb) |
-| short | [skp](short.skp) | [dwg](short.dwg) | [dxf](short.dxf) | [glb](short.glb) |
-| photo-prop | [skp](photo-prop.skp) | [dwg](photo-prop.dwg) | [dxf](photo-prop.dxf) | [glb](photo-prop.glb) |
-| red | [skp](red.skp) | [dwg](red.dwg) | [dxf](red.dxf) | [glb](red.glb) |
+industry museum · square · 工业博物馆 · 广场
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| street | [skp](street.skp) | [dwg](street.dwg) | [dxf](street.dxf) | [glb](street.glb) | 9200 × 2280 × 3200 | 1,803 | 82 KB |
+| short | [skp](short.skp) | [dwg](short.dwg) | [dxf](short.dxf) | [glb](short.glb) | 6200 × 2280 × 3200 | 1,793 | 82 KB |
+| photo-prop | [skp](photo-prop.skp) | [dwg](photo-prop.dwg) | [dxf](photo-prop.dxf) | [glb](photo-prop.glb) | 3780 × 1280 × 2300 | 1,810 | 86 KB |
+| red | [skp](red.skp) | [dwg](red.dwg) | [dxf](red.dxf) | [glb](red.glb) | 9200 × 2280 × 3200 | 1,802 | 82 KB |
 
 ```
 python -m exkit build tram length=8000 width=2200 height=3200 -f skp,dwg,glb

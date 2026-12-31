@@ -2,11 +2,15 @@
 
 # windmill · 风车
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| tower | [skp](tower.skp) | [dwg](tower.dwg) | [dxf](tower.dxf) | [glb](tower.glb) |
-| small | [skp](small.skp) | [dwg](small.dwg) | [dxf](small.dxf) | [glb](small.glb) |
-| six | [skp](six.skp) | [dwg](six.dwg) | [dxf](six.dxf) | [glb](six.glb) |
+scene set · shop window · 场景复原 · 橱窗
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| tower | [skp](tower.skp) | [dwg](tower.dwg) | [dxf](tower.dxf) | [glb](tower.glb) | 6050 × 2998 × 8065 | 1,520 | 181 KB |
+| small | [skp](small.skp) | [dwg](small.dwg) | [dxf](small.dxf) | [glb](small.glb) | 1512 × 750 × 2016 | 1,520 | 182 KB |
+| six | [skp](six.skp) | [dwg](six.dwg) | [dxf](six.dxf) | [glb](six.glb) | 6563 × 2998 × 8065 | 2,144 | 186 KB |
 
 ```
 python -m exkit build windmill height=6000 base=3000 sail=3200 -f skp,dwg,glb

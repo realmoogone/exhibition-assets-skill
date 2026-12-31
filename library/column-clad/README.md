@@ -2,13 +2,17 @@
 
 # clad column · 包柱
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| square | [skp](square.skp) | [dwg](square.dwg) | [dxf](square.dxf) | [glb](square.glb) |
-| round | [skp](round.skp) | [dwg](round.dwg) | [dxf](round.dxf) | [glb](round.glb) |
-| lit | [skp](lit.skp) | [dwg](lit.dwg) | [dxf](lit.dxf) | [glb](lit.glb) |
-| bench | [skp](bench.skp) | [dwg](bench.dwg) | [dxf](bench.dxf) | [glb](bench.glb) |
-| octagon | [skp](octagon.skp) | [dwg](octagon.dwg) | [dxf](octagon.dxf) | [glb](octagon.glb) |
+lobby · multi-storey hall · 大堂 · 多层展厅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| square | [skp](square.skp) | [dwg](square.dwg) | [dxf](square.dxf) | [glb](square.glb) | 700 × 700 × 3600 | 156 | 12 KB |
+| round | [skp](round.skp) | [dwg](round.dwg) | [dxf](round.dxf) | [glb](round.glb) | 700 × 700 × 3600 | 876 | 152 KB |
+| lit | [skp](lit.skp) | [dwg](lit.dwg) | [dxf](lit.dxf) | [glb](lit.glb) | 700 × 700 × 3600 | 780 | 33 KB |
+| bench | [skp](bench.skp) | [dwg](bench.dwg) | [dxf](bench.dxf) | [glb](bench.glb) | 1560 × 1560 × 3600 | 232 | 84 KB |
+| octagon | [skp](octagon.skp) | [dwg](octagon.dwg) | [dxf](octagon.dxf) | [glb](octagon.glb) | 700 × 700 × 3600 | 400 | 18 KB |
 
 ```
 python -m exkit build column-clad size=700 height=3600 shape=square -f skp,dwg,glb

@@ -19,5 +19,5 @@ META = dict(
 def build(m, p):
     for j in range(p.layers):
         for i in range(p.count):
-            x, y = (i-(p.count-1)/2)*max(p.spacing, p.width+50), (j-(p.layers-1)/2)*p.spacing; z = -p.drop-30; m.rod((x-p.width/2-15, y, z+15), (x+p.width/2+15, y, z+15), 15, "metal_black", "rails/top"); m.box(x, y, z-p.height, p.width, 3, p.height, p.material, "banners/banner"); m.rod((x-p.width/2, y, z-p.height), (x+p.width/2, y, z-p.height), 10, "metal_black", "rails/bottom")
+            x, y = (i-(p.count-1)/2)*max(p.spacing, p.width+50), (j-(p.layers-1)/2)*p.spacing; z = -p.drop-30; m.rod((x-p.width/2-15, y, z+15), (x+p.width/2+15, y, z+15), 15, "metal_black", "rails/top"); m.box(x, y, z-p.height, p.width, 3, p.height, p.material, "banners/banner"); m.rod((x-p.width/2-5, y, z-p.height), (x+p.width/2+5, y, z-p.height), 10, "metal_black", "rails/bottom")
             if p.drop: [m.rod((x+s*p.width*.4, y, z+30), (x+s*p.width*.4, y, 0), 1.5, "metal", "wires/wire", 6) for s in (-1, 1)]

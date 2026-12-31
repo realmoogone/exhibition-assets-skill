@@ -2,12 +2,16 @@
 
 # rotating platform · 旋转展台
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| car | [skp](car.skp) | [dwg](car.dwg) | [dxf](car.dxf) | [glb](car.glb) |
-| product | [skp](product.skp) | [dwg](product.dwg) | [dxf](product.dxf) | [glb](product.glb) |
-| stage | [skp](stage.skp) | [dwg](stage.dwg) | [dxf](stage.dxf) | [glb](stage.glb) |
-| backdrop | [skp](backdrop.skp) | [dwg](backdrop.dwg) | [dxf](backdrop.dxf) | [glb](backdrop.glb) |
+exhibition hall · museum shop · 展厅 · 文创店
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| car | [skp](car.skp) | [dwg](car.dwg) | [dxf](car.dxf) | [glb](car.glb) | 5620 × 5620 × 250 | 966 | 74 KB |
+| product | [skp](product.skp) | [dwg](product.dwg) | [dxf](product.dxf) | [glb](product.glb) | 900 × 900 × 850 | 454 | 42 KB |
+| stage | [skp](stage.skp) | [dwg](stage.dwg) | [dxf](stage.dxf) | [glb](stage.glb) | 4820 × 4820 × 450 | 1,990 | 137 KB |
+| backdrop | [skp](backdrop.skp) | [dwg](backdrop.dwg) | [dxf](backdrop.dxf) | [glb](backdrop.glb) | 3670 × 4050 × 2600 | 1,176 | 90 KB |
 
 ```
 python -m exkit build turntable diameter=3000 height=250 steps=1 -f skp,dwg,glb

@@ -2,12 +2,16 @@
 
 # globe · 地球仪
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| desk | [skp](desk.skp) | [dwg](desk.dwg) | [dxf](desk.dxf) | [glb](desk.glb) |
-| floor | [skp](floor.skp) | [dwg](floor.dwg) | [dxf](floor.dxf) | [glb](floor.glb) |
-| giant | [skp](giant.skp) | [dwg](giant.dwg) | [dxf](giant.dxf) | [glb](giant.glb) |
-| plain | [skp](plain.skp) | [dwg](plain.dwg) | [dxf](plain.dxf) | [glb](plain.glb) |
+scene set · shop window · 场景复原 · 橱窗
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| desk | [skp](desk.skp) | [dwg](desk.dwg) | [dxf](desk.dxf) | [glb](desk.glb) | 319 × 302 × 367 | 3,167 | 220 KB |
+| floor | [skp](floor.skp) | [dwg](floor.dwg) | [dxf](floor.dxf) | [glb](floor.glb) | 478 × 453 × 1104 | 3,390 | 338 KB |
+| giant | [skp](giant.skp) | [dwg](giant.dwg) | [dxf](giant.dxf) | [glb](giant.glb) | 1914 × 1811 × 2203 | 3,172 | 221 KB |
+| plain | [skp](plain.skp) | [dwg](plain.dwg) | [dxf](plain.dxf) | [glb](plain.glb) | 319 × 300 × 367 | 1,270 | 101 KB |
 
 ```
 python -m exkit build globe diameter=300 stand=desk meridians=8 -f skp,dwg,glb

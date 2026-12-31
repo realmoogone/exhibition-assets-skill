@@ -2,12 +2,16 @@
 
 # traffic light · 红绿灯
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) |
-| cross | [skp](cross.skp) | [dwg](cross.dwg) | [dxf](cross.dxf) | [glb](cross.glb) |
-| pedestrian | [skp](pedestrian.skp) | [dwg](pedestrian.dwg) | [dxf](pedestrian.dxf) | [glb](pedestrian.glb) |
-| model | [skp](model.skp) | [dwg](model.dwg) | [dxf](model.dxf) | [glb](model.glb) |
+courtyard · square · park · 庭院 · 广场 · 公园
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) | 308 × 473 × 3000 | 848 | 59 KB |
+| cross | [skp](cross.skp) | [dwg](cross.dwg) | [dxf](cross.dxf) | [glb](cross.glb) | 713 × 713 × 3000 | 2,822 | 60 KB |
+| pedestrian | [skp](pedestrian.skp) | [dwg](pedestrian.dwg) | [dxf](pedestrian.dxf) | [glb](pedestrian.glb) | 308 × 473 × 3000 | 926 | 64 KB |
+| model | [skp](model.skp) | [dwg](model.dwg) | [dxf](model.dxf) | [glb](model.glb) | 98 × 166 × 700 | 716 | 48 KB |
 
 ```
 python -m exkit build traffic-light height=3000 heads=1 diameter=220 -f skp,dwg,glb

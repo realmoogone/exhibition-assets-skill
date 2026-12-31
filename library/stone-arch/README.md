@@ -2,12 +2,16 @@
 
 # stone arch · 石拱门
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| free | [skp](free.skp) | [dwg](free.dwg) | [dxf](free.dxf) | [glb](free.glb) |
-| city-gate | [skp](city-gate.skp) | [dwg](city-gate.dwg) | [dxf](city-gate.dxf) | [glb](city-gate.glb) |
-| low | [skp](low.skp) | [dwg](low.dwg) | [dxf](low.dxf) | [glb](low.glb) |
-| doorway | [skp](doorway.skp) | [dwg](doorway.dwg) | [dxf](doorway.dxf) | [glb](doorway.glb) |
+scene set · courtyard · entrance hall · 场景复原 · 庭院 · 序厅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| free | [skp](free.skp) | [dwg](free.dwg) | [dxf](free.dxf) | [glb](free.glb) | 2452 × 640 × 2780 | 624 | 109 KB |
+| city-gate | [skp](city-gate.skp) | [dwg](city-gate.dwg) | [dxf](city-gate.dxf) | [glb](city-gate.glb) | 5240 × 2040 × 5220 | 971 | 158 KB |
+| low | [skp](low.skp) | [dwg](low.dwg) | [dxf](low.dxf) | [glb](low.glb) | 3252 × 640 × 1980 | 468 | 99 KB |
+| doorway | [skp](doorway.skp) | [dwg](doorway.dwg) | [dxf](doorway.dxf) | [glb](doorway.glb) | 1452 × 640 × 2480 | 676 | 100 KB |
 
 ```
 python -m exkit build stone-arch span=1800 springing=1500 depth=600 -f skp,dwg,glb

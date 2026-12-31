@@ -2,11 +2,15 @@
 
 # wooden boat · 木船
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| canopy | [skp](canopy.skp) | [dwg](canopy.dwg) | [dxf](canopy.dxf) | [glb](canopy.glb) |
-| rowing | [skp](rowing.skp) | [dwg](rowing.dwg) | [dxf](rowing.dxf) | [glb](rowing.glb) |
-| fishing | [skp](fishing.skp) | [dwg](fishing.dwg) | [dxf](fishing.dxf) | [glb](fishing.glb) |
+scene set · shop window · 场景复原 · 橱窗
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| canopy | [skp](canopy.skp) | [dwg](canopy.dwg) | [dxf](canopy.dxf) | [glb](canopy.glb) | 4997 × 1400 × 1145 | 4,990 | 665 KB |
+| rowing | [skp](rowing.skp) | [dwg](rowing.dwg) | [dxf](rowing.dxf) | [glb](rowing.glb) | 3498 × 1200 × 922 | 4,088 | 562 KB |
+| fishing | [skp](fishing.skp) | [dwg](fishing.dwg) | [dxf](fishing.dxf) | [glb](fishing.glb) | 6996 × 3542 × 4500 | 4,092 | 561 KB |
 
 ```
 python -m exkit build boat length=5000 beam=1400 depth=550 -f skp,dwg,glb

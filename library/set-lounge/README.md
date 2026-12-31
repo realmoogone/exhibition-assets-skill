@@ -2,11 +2,15 @@
 
 # lounge set · 会客沙发组合
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| standard | [skp](standard.skp) | [dwg](standard.dwg) | [dxf](standard.dxf) | [glb](standard.glb) |
-| small | [skp](small.skp) | [dwg](small.dwg) | [dxf](small.dxf) | [glb](small.glb) |
-| vip | [skp](vip.skp) | [dwg](vip.dwg) | [dxf](vip.dxf) | [glb](vip.glb) |
+ready to place as a group · 整组摆放
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| standard | [skp](standard.skp) | [dwg](standard.dwg) | [dxf](standard.dxf) | [glb](standard.glb) | 2870 × 3300 × 834 | 3,678 | 482 KB |
+| small | [skp](small.skp) | [dwg](small.dwg) | [dxf](small.dxf) | [glb](small.glb) | 2220 × 3300 × 834 | 2,490 | 464 KB |
+| vip | [skp](vip.skp) | [dwg](vip.dwg) | [dxf](vip.dxf) | [glb](vip.glb) | 4050 × 3300 × 1309 | 5,502 | 569 KB |
 
 ```
 python -m exkit build set-lounge seats=3 armchairs=2 gap=400 -f skp,dwg,glb

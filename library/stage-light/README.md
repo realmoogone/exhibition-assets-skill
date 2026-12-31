@@ -2,11 +2,15 @@
 
 # stage light · 舞台灯
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| film | [skp](film.skp) | [dwg](film.dwg) | [dxf](film.dxf) | [glb](film.glb) |
-| floor | [skp](floor.skp) | [dwg](floor.dwg) | [dxf](floor.dxf) | [glb](floor.glb) |
-| plain | [skp](plain.skp) | [dwg](plain.dwg) | [dxf](plain.dxf) | [glb](plain.glb) |
+exhibition hall · restaurant · home · 展厅 · 餐厅 · 住宅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| film | [skp](film.skp) | [dwg](film.dwg) | [dxf](film.dxf) | [glb](film.glb) | 751 × 742 × 1940 | 876 | 66 KB |
+| floor | [skp](floor.skp) | [dwg](floor.dwg) | [dxf](floor.dxf) | [glb](floor.glb) | 413 × 527 × 702 | 556 | 50 KB |
+| plain | [skp](plain.skp) | [dwg](plain.dwg) | [dxf](plain.dxf) | [glb](plain.glb) | 751 × 652 × 1964 | 828 | 65 KB |
 
 ```
 python -m exkit build stage-light height=1800 diameter=260 tilt=15 -f skp,dwg,glb

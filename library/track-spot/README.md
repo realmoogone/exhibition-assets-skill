@@ -2,12 +2,16 @@
 
 # track spotlights · 轨道射灯
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| four-head | [skp](four-head.skp) | [dwg](four-head.dwg) | [dxf](four-head.dxf) | [glb](four-head.glb) |
-| wall-wash | [skp](wall-wash.skp) | [dwg](wall-wash.dwg) | [dxf](wall-wash.dxf) | [glb](wall-wash.glb) |
-| suspended | [skp](suspended.skp) | [dwg](suspended.dwg) | [dxf](suspended.dxf) | [glb](suspended.glb) |
-| white | [skp](white.skp) | [dwg](white.dwg) | [dxf](white.dxf) | [glb](white.glb) |
+exhibition hall · restaurant · home · 展厅 · 餐厅 · 住宅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| four-head | [skp](four-head.skp) | [dwg](four-head.dwg) | [dxf](four-head.dxf) | [glb](four-head.glb) | 2000 × 132 × 211 | 1,058 | 32 KB |
+| wall-wash | [skp](wall-wash.skp) | [dwg](wall-wash.dwg) | [dxf](wall-wash.dxf) | [glb](wall-wash.glb) | 3000 × 139 × 209 | 1,574 | 32 KB |
+| suspended | [skp](suspended.skp) | [dwg](suspended.dwg) | [dxf](suspended.dxf) | [glb](suspended.glb) | 2000 × 132 × 811 | 1,208 | 36 KB |
+| white | [skp](white.skp) | [dwg](white.dwg) | [dxf](white.dxf) | [glb](white.glb) | 2000 × 132 × 211 | 1,058 | 32 KB |
 
 ```
 python -m exkit build track-spot length=2000 heads=4 diameter=75 -f skp,dwg,glb

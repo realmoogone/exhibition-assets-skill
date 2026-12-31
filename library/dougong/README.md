@@ -2,14 +2,18 @@
 
 # bracket set · 斗拱
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| three | [skp](three.skp) | [dwg](three.dwg) | [dxf](three.dxf) | [glb](three.glb) |
-| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) |
-| five | [skp](five.skp) | [dwg](five.dwg) | [dxf](five.dxf) | [glb](five.glb) |
-| corner | [skp](corner.skp) | [dwg](corner.dwg) | [dxf](corner.dxf) | [glb](corner.glb) |
-| wall | [skp](wall.skp) | [dwg](wall.dwg) | [dxf](wall.dxf) | [glb](wall.glb) |
-| painted | [skp](painted.skp) | [dwg](painted.dwg) | [dxf](painted.dxf) | [glb](painted.glb) |
+scene set · courtyard · entrance hall · 场景复原 · 庭院 · 序厅
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| three | [skp](three.skp) | [dwg](three.dwg) | [dxf](three.dxf) | [glb](three.glb) | 948 × 948 × 732 | 940 | 109 KB |
+| single | [skp](single.skp) | [dwg](single.dwg) | [dxf](single.dxf) | [glb](single.glb) | 492 × 492 × 456 | 368 | 90 KB |
+| five | [skp](five.skp) | [dwg](five.dwg) | [dxf](five.dxf) | [glb](five.glb) | 1404 × 1404 × 1008 | 1,512 | 129 KB |
+| corner | [skp](corner.skp) | [dwg](corner.dwg) | [dxf](corner.dxf) | [glb](corner.glb) | 948 × 948 × 732 | 1,660 | 125 KB |
+| wall | [skp](wall.skp) | [dwg](wall.dwg) | [dxf](wall.dxf) | [glb](wall.glb) | 720 × 180 × 498 | 390 | 88 KB |
+| painted | [skp](painted.skp) | [dwg](painted.dwg) | [dxf](painted.dxf) | [glb](painted.glb) | 948 × 948 × 732 | 940 | 24 KB |
 
 ```
 python -m exkit build dougong module=60 tiers=3 arms=cross -f skp,dwg,glb

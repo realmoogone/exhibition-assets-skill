@@ -2,12 +2,16 @@
 
 # woven basket · 箩筐
 
-| | SKP | DWG | DXF | GLB |
-|---|---|---|---|---|
-| empty | [skp](empty.skp) | [dwg](empty.dwg) | [dxf](empty.dxf) | [glb](empty.glb) |
-| grain | [skp](grain.skp) | [dwg](grain.dwg) | [dxf](grain.dxf) | [glb](grain.glb) |
-| handle | [skp](handle.skp) | [dwg](handle.dwg) | [dxf](handle.dxf) | [glb](handle.glb) |
-| fruit | [skp](fruit.skp) | [dwg](fruit.dwg) | [dxf](fruit.dxf) | [glb](fruit.glb) |
+scene set · shop window · 场景复原 · 橱窗
+
+![every version, rendered](preview.jpg)
+
+| | SKP | DWG | DXF | GLB | mm | faces | SKP size |
+|---|---|---|---|---|---|---|---|
+| empty | [skp](empty.skp) | [dwg](empty.dwg) | [dxf](empty.dxf) | [glb](empty.glb) | 472 × 472 × 381 | 3,798 | 435 KB |
+| grain | [skp](grain.skp) | [dwg](grain.dwg) | [dxf](grain.dxf) | [glb](grain.glb) | 472 × 472 × 395 | 3,950 | 516 KB |
+| handle | [skp](handle.skp) | [dwg](handle.dwg) | [dxf](handle.dxf) | [glb](handle.glb) | 342 × 342 × 396 | 3,992 | 463 KB |
+| fruit | [skp](fruit.skp) | [dwg](fruit.dwg) | [dxf](fruit.dxf) | [glb](fruit.glb) | 472 × 472 × 428 | 4,358 | 480 KB |
 
 ```
 python -m exkit build woven-basket diameter=450 height=380 taper=78 -f skp,dwg,glb
